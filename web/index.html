@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>29N: ¿quién llega a 176?</title>
+<meta name="description" content="Estimación en directo del resultado final de las elecciones generales del 29 de noviembre de 2026 a partir del escrutinio provisional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<style>
+:root {
+  --bg: #ffffff; --fg: #111111; --muted: #555555; --faint: #8a8a8a; --rule: #e2e2e2; --grid: #ececec; --panel: #f6f6f6;
+  --der: #1f5fbf; --izq: #d1352b; --blq: #0e9aa7; --acento: #F03C00;
+  --font: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #191919; --fg: #efefef; --muted: #a8a8a8; --faint: #7d7d7d; --rule: #333333; --grid: #2a2a2a; --panel: #222222;
+    --der: #5b9bf0; --izq: #ef6a60; --blq: #2fc0cc; --acento: #FF6B3D; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--font); }
+main {
+  max-width: 980px; margin: 0 auto; padding-block: 24px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.barra { height: 10px; background: var(--acento); margin-bottom: 22px; }
+h1 { font-weight: 800; font-size: clamp(34px, 6.5vw, 60px); line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 10px; }
+h2 { font-weight: 800; font-size: clamp(21px, 3vw, 26px); letter-spacing: -0.01em; margin: 0 0 6px; }
+p { margin: 0; }
+.sub { font-size: clamp(16px, 2vw, 19px); color: var(--muted); max-width: 60ch; }
+.estado { margin-top: 14px; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.estado .vivo::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--acento); margin-right: 6px; vertical-align: 1px; }
+.aviso { border-left: 4px solid var(--acento); padding: 8px 0 8px 14px; margin-top: 18px; max-width: 70ch; }
+section { padding-top: 30px; margin-top: 30px; border-top: 1px solid var(--rule); }
+.probs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; margin-top: 26px; }
+.prob { border-left: 5px solid; padding-left: 12px; min-width: 0; }
+.prob.der { border-color: var(--der); } .prob.blq { border-color: var(--blq); } .prob.izq { border-color: var(--izq); }
+.prob .v { font-weight: 800; font-size: clamp(40px, 8vw, 72px); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.prob .l { font-weight: 600; margin-top: 6px; }
+.prob .d { font-size: 14px; color: var(--muted); }
+@media (max-width: 620px) { .probs { grid-template-columns: 1fr; } }
+.hemi { margin-top: 18px; }
+.hemi svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bloques { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px; margin-top: 14px; }
+.bloque .v { font-weight: 800; font-size: 34px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.bloque .l { font-size: 14px; color: var(--muted); }
+.bloque.der .v { color: var(--der); } .bloque.izq .v { color: var(--izq); } .bloque.otros .v { color: var(--blq); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.leyenda i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+.grafico svg { display: block; width: 100%; height: auto; overflow: visible; }
+.grafico text { font-family: var(--font); }
+.tablewrap { overflow-x: auto; margin-top: 12px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 15px; }
+th, td { padding: 7px 8px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; }
+th { color: var(--muted); font-weight: 600; font-size: 13px; white-space: normal; vertical-align: bottom; }
+th:first-child, td:first-child { text-align: left; }
+td .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: 0; }
+td.est { font-weight: 800; }
+td .rng { color: var(--muted); font-weight: 400; font-size: 13px; margin-left: 6px; }
+details.desplegable { margin-top: 18px; border-top: 1px solid var(--rule); padding-top: 12px; }
+details.desplegable summary { cursor: pointer; font-weight: 600; font-size: 17px; }
+details.desplegable summary:focus-visible { outline: 2px solid var(--der); outline-offset: 2px; }
+.trio { display: grid; grid-template-columns: 1fr; gap: 26px; margin-top: 16px; }
+@media (min-width: 900px) { .trio { grid-template-columns: 1fr 1fr; } }
+figure { margin: 0; min-width: 0; }
+figcaption h3 { font-weight: 600; font-size: 16px; margin: 0 0 2px; }
+.nota { font-size: 13px; color: var(--muted); }
+.metodo p { color: var(--muted); max-width: 72ch; margin-bottom: 10px; }
+.metodo b { color: var(--fg); }
+footer { margin-top: 36px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+.firma { margin-top: 12px; color: var(--fg); font-weight: 600; }
+footer a, .metodo a { color: inherit; text-underline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="barra" aria-hidden="true"></div>
+  <h1>29N: ¿quién llega a 176 escaños?</h1>
+  <p class="sub">Estimación en directo del resultado final de las elecciones generales, corrigiendo el escrutinio provisional del Ministerio del Interior.</p>
+  <p class="estado" id="estado">Cargando…</p>
+  <p class="aviso" id="aviso" hidden></p>
+
+  <div class="probs">
+    <div class="prob der"><div class="v" id="p-der">–</div><div class="l">Suma la derecha</div><div class="d">PP, Vox, UPN-PP y SALF llegan a 176</div></div>
+    <div class="prob blq"><div class="v" id="p-blq">–</div><div class="l">Bloqueo: deciden Junts y CC</div><div class="d">Ningún bloque llega a 176</div></div>
+    <div class="prob izq"><div class="v" id="p-izq">–</div><div class="l">Mayoría progresista</div><div class="d">Todos salvo la derecha, Junts y Coalición Canaria llegan a 176</div></div>
+  </div>
+
+  <section>
+    <h2>Escaños estimados al final</h2>
+    <p class="sub" id="t-hemi"></p>
+    <div class="hemi" id="hemi" role="img" aria-label="Reparto estimado de los 350 escaños"></div>
+    <div class="bloques">
+      <div class="bloque der"><div class="v" id="b-der">–</div><div class="l" id="bl-der">Derecha</div></div>
+      <div class="bloque izq"><div class="v" id="b-izq">–</div><div class="l" id="bl-izq">Bloque progresista</div></div>
+      <div class="bloque otros"><div class="v" id="b-otr">–</div><div class="l">Bisagra: deciden si no hay mayoría</div></div>
+    </div>
+    <details class="desplegable">
+      <summary>Escaños por partido</summary>
+      <div class="tablewrap"><table id="tabla"></table></div>
+    </details>
+  </section>
+
+  <section>
+    <h2>Cómo cambia la probabilidad con el escrutinio</h2>
+    <p class="sub" id="t-graf"></p>
+    <div class="leyenda"><span><i style="background:var(--der)"></i>Suma la derecha</span><span><i style="background:var(--blq)"></i>Bloqueo</span><span><i style="background:var(--izq)"></i>Mayoría progresista</span></div>
+    <div class="grafico" id="graf"></div>
+  </section>
+
+  <section id="sec-envios">
+    <h2>El escrutinio, envío a envío</h2>
+    <p class="sub">Lo que publica Interior en cada envío y cómo se mueve la estimación final. Partidos con 6 o más escaños estimados.</p>
+    <div class="trio">
+      <figure><figcaption><h3>Porcentaje de voto en el recuento</h3></figcaption><div class="grafico" id="g-voto"></div></figure>
+      <figure><figcaption><h3>Escaños en el recuento</h3></figcaption><div class="grafico" id="g-esc"></div></figure>
+      <figure><figcaption><h3>Estimación final de escaños</h3><p class="nota" id="n-est"></p></figcaption><div class="grafico" id="g-est"></div></figure>
+    </div>
+  </section>
+
+  <section class="metodo">
+    <h2>Cómo se calcula</h2>
+    <p>El recuento provisional engaña: los pueblos llegan antes que las ciudades y unas comunidades antes que otras. En 2023, con el 6 % escrutado la derecha tenía 156 escaños y acabó con 170.</p>
+    <p><b>El modelo</b> sigue la idea de <a href="https://jordi-munoz.github.io/escrutini/informe_escrutini_es.html">Jordi Muñoz (<i>Leer bien el escrutinio</i>)</a>: dentro de cada provincia, da más peso a los municipios ya contados que se parecen a los que faltan, hasta que juntos reproducen el resultado de 2023 de la provincia, y con esos pesos suma los votos de esta noche. Las provincias que aún no escrutan se estiman con el cambio que ya se ve en su comunidad o en toda España. Después se reparten los escaños con d'Hondt en miles de simulaciones; las probabilidades salen de ahí. Mientras no hay municipios contados se corrige con el sesgo de orden del recuento de 2023.</p>
+    <p><b>Antes del primer envío</b> se muestra el punto de partida: el promedio de encuestas de noviembre llevado a cada provincia.</p>
+    <p><b>Cuándo fiarse.</b> Por debajo del 10 % escrutado ninguna estimación es fiable. Los escaños que se deciden por pocos votos siguen inciertos hasta tarde: por eso hay probabilidades e intervalos. Es el resultado provisional de la noche: el voto exterior se cuenta días después y puede mover algún escaño.</p>
+    <p><b>Bloques.</b> La derecha es PP, Vox, UPN-PP y SALF. El progresista suma a todos los demás salvo Junts y Coalición Canaria, que forman la bisagra (incluye al PNV). Es aritmética, no una predicción de investidura.</p>
+  </section>
+
+  <footer>Datos: escrutinio provisional del Ministerio del Interior. Promedio de encuestas: Wikipedia, «Opinion polling for the 2026 Spanish general election» (CC BY-SA 4.0). Método: corrección municipal inspirada en <a href="https://jordi-munoz.github.io/escrutini/informe_escrutini_es.html">Jordi Muñoz</a>; sesgo de orden del 23J a partir de los envíos publicados por Héctor Meleiro (github.com/hmeleiro/visor-29n).
+    <p class="firma">Hecho por Héctor Tejero con Claude Opus 5.5 · 29 de noviembre de 2026</p>
+  </footer>
+</main>
+<script>
+(() => {
+  "use strict";
+  const LBL = { PP: "PP", PSOE: "PSOE", VOX: "Vox", FA: "Frente Amplio", PODEMOS: "Podemos", COMPROMIS: "Compromís", SALF: "SALF",
+    JUNTS: "Junts", ERC: "ERC", BILDU: "EH Bildu", PNV: "PNV", UPN: "UPN-PP", CC: "Coalición Canaria", BNG: "BNG", UPC: "UPC", ADEAND: "Adelante Andalucía" };
+  const COL = { PP: "#2B7BD6", VOX: "#1F7A3A", UPN: "#3557B0", SALF: "#00897B", JUNTS: "#00A0B0", PSOE: "#D7191C", FA: "#D6338A",
+    PODEMOS: "#6A3D9A", COMPROMIS: "#E8901A", ERC: "#C99700", BILDU: "#6D4C9F", PNV: "#2E7D32", BNG: "#4FA3D9", CC: "#D9A400", UPC: "#7B4FA8", ADEAND: "#3A9A35" };
+  const ORDEN = ["PP", "VOX", "UPN", "SALF", "JUNTS", "CC", "PNV", "ADEAND", "BNG", "BILDU", "ERC", "COMPROMIS", "PODEMOS", "FA", "PSOE"];
+  const DER = ["PP", "VOX", "UPN", "SALF"], BISAGRA = ["JUNTS", "CC"];
+  const NS = "http://www.w3.org/2000/svg";
+  const $ = (id) => document.getElementById(id);
+  const f1 = (v) => v.toLocaleString("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const f2 = (v) => v.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const pct = (p) => (p >= 0.995 ? ">99" : p <= 0.005 ? "<1" : Math.round(p * 100)) + " %";
+  const el = (tag, at, par) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (par) par.appendChild(e); return e; };
+
+  // posiciones fijas de las filas de probabilidad (ver poller.probabilidad_derecha)
+  const POS = { B: [5, 6, 7, 8, 12, 13, 24], C: [14, 15, 16, 17, 18, 19, 27] };
+  function fila(r) {
+    // modelo municipal; si en ese envío no hay estimación municipal, el de solo datos reales
+    for (const m of ["C", "B"]) {
+      const k = POS[m];
+      if (r[k[0]] == null) continue;
+      return { m, x: r[0], pDer: r[k[0]], med: r[k[1]], p10: r[k[2]], p90: r[k[3]], pIzq: r[k[4]], pBlq: r[k[5]],
+        medI: r[k[6]], p10I: r[k[6] + 1], p90I: r[k[6] + 2], rec: r[9] };
+    }
+    return null;
+  }
+  function estm(d, m, x) {
+    const e = d.estm && d.estm[m]; if (!e || !e.length) return null;
+    let best = e[e.length - 1];
+    for (const r of e) if (Math.abs(r[0] - x) < 1e-6) best = r;
+    return best;
+  }
+
+  let PREVIA = null, DATOS = null;
+  function datos() {
+    if (DATOS && DATOS.prob && DATOS.prob.length) {
+      const pre = PREVIA && DATOS.prob[0][0] > 0;
+      return { real: true, d: DATOS, prob: pre ? PREVIA.prob.concat(DATOS.prob) : DATOS.prob };
+    }
+    return PREVIA ? { real: false, d: PREVIA, prob: PREVIA.prob } : null;
+  }
+
+  function pinta() {
+    const D = datos();
+    if (!D) { $("estado").textContent = "Aún no hay datos."; return; }
+    const filas = D.prob.map(fila).filter(Boolean);
+    const u = filas[filas.length - 1];
+    if (!u) return;
+    if (D.real) {
+      const hora = D.d.ts ? new Date(D.d.ts).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" }) : "";
+      $("estado").innerHTML = "";
+      const s = document.createElement("span"); s.className = "vivo";
+      s.textContent = `${f2(u.x)} % escrutado${hora ? ` · último dato ${hora}` : ""}`;
+      $("estado").appendChild(s);
+      $("aviso").hidden = u.x >= 10;
+      $("aviso").textContent = "Con menos del 10 % escrutado la estimación todavía es poco fiable.";
+    } else {
+      $("estado").textContent = "0 % escrutado · punto de partida";
+      $("aviso").hidden = false;
+      $("aviso").textContent = "Todavía no hay datos del escrutinio. Lo que ves es el punto de partida: el promedio de encuestas de noviembre llevado a cada provincia, con su incertidumbre. En cuanto Interior publique el primer envío (hacia las 21:00) se sustituye por la estimación con datos reales.";
+    }
+    $("p-der").textContent = pct(u.pDer);
+    $("p-blq").textContent = pct(u.pBlq);
+    $("p-izq").textContent = pct(u.pIzq);
+    $("b-der").textContent = u.med;
+    $("bl-der").textContent = `Derecha (PP, Vox, UPN-PP, SALF) · 80 %: ${u.p10}–${u.p90}`;
+    $("b-izq").textContent = u.medI != null ? u.medI : "–";
+    $("bl-izq").textContent = u.medI != null ? `Bloque progresista · 80 %: ${u.p10I}–${u.p90I}` : "Bloque progresista";
+
+    // escaños por partido: estimación final (mediana e intervalo) y recuento
+    const P = D.d.partidos;
+    const e = estm(D.d, u.m, u.x) || estm(D.d, "B", u.x);
+    const es = D.real && DATOS.t && DATOS.t.ES && DATOS.t.ES.s.length ? DATOS.t.ES.s[DATOS.t.ES.s.length - 1] : null;
+    const n = P.length;
+    const med = {}, lo = {}, hi = {};
+    if (e) P.forEach((p, i) => { med[p] = e[1][i]; lo[p] = e[2][i]; hi[p] = e[3][i]; });
+    $("b-otr").textContent = e ? `Junts ${med.JUNTS || 0} + CC ${med.CC || 0}` : "–";
+    $("t-hemi").textContent = D.real
+      ? `Mediana de las simulaciones con el ${f2(u.x)} % escrutado. La línea marca la mayoría absoluta (176).`
+      : "Con el promedio de encuestas (0 % escrutado). La línea marca la mayoría absoluta (176).";
+    barra(med);
+    tabla(P, med, lo, hi, es, n, D.real);
+    grafico(filas);
+    envios(D, u, med);
+    $("t-graf").textContent = D.real
+      ? "El primer punto (0 %) es el promedio de encuestas; después, la estimación con cada envío."
+      : "Se irá dibujando con cada envío del escrutinio.";
+  }
+
+  function barra(med) {
+    const host = $("hemi"); host.textContent = "";
+    const W = Math.max(300, host.clientWidth || 900), H = 74, y0 = 22, h = 34;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}` }, host);
+    let x = 0;
+    for (const p of ORDEN) {
+      const v = med[p] || 0; if (!v) continue;
+      const w = (v / 350) * W;
+      const r = el("rect", { x: x.toFixed(2), y: y0, width: Math.max(0, w - 1).toFixed(2), height: h, fill: COL[p] || "#999" }, svg);
+      el("title", {}, r).textContent = `${LBL[p] || p}: ${v}`;
+      if (w > 26) { const t = el("text", { x: (x + w / 2).toFixed(1), y: y0 + h / 2 + 5, "text-anchor": "middle", fill: "#fff", "font-size": 14, "font-weight": 700 }, svg); t.textContent = v; }
+      x += w;
+    }
+    const xm = (176 / 350) * W;
+    el("line", { x1: xm, x2: xm, y1: 8, y2: y0 + h + 8, stroke: "var(--fg)", "stroke-width": 2 }, svg);
+    const t = el("text", { x: xm, y: 12, "text-anchor": "middle", fill: "var(--fg)", "font-size": 13, "font-weight": 700 }, svg); t.textContent = "176";
+  }
+
+  function tabla(P, med, lo, hi, es, n, real) {
+    const tb = $("tabla"); tb.textContent = "";
+    const h = tb.insertRow();
+    for (const c of real ? ["Partido", "Estimación final (80 %)", "Escaños en el recuento", "% voto en el recuento"] : ["Partido", "Escaños (intervalo 80 %)"]) { const th = document.createElement("th"); th.textContent = c; h.appendChild(th); }
+    const lista = P.filter((p) => (med[p] || 0) > 0 || (es && es[1 + n + P.indexOf(p)] > 0))
+      .sort((a, b) => (med[b] || 0) - (med[a] || 0));
+    for (const p of lista) {
+      const i = P.indexOf(p), r = tb.insertRow();
+      const c0 = r.insertCell(); const sw = document.createElement("span"); sw.className = "sw"; sw.style.background = COL[p] || "#999"; c0.append(sw, LBL[p] || p);
+      const c1 = r.insertCell(); c1.className = "est"; c1.textContent = med[p] != null ? med[p] : "–";
+      if (lo[p] != null && hi[p] !== lo[p]) { const s = document.createElement("span"); s.className = "rng"; s.textContent = `${lo[p]}–${hi[p]}`; c1.appendChild(s); }
+      if (!real) continue;
+      r.insertCell().textContent = es ? es[1 + n + i] : "–";
+      r.insertCell().textContent = es ? f1(es[1 + i]) + " %" : "–";
+    }
+  }
+
+  // etiquetas al final de las líneas sin solaparse y dentro del gráfico: solo se mueven las que chocan
+  function reparte(etq, gap, arriba, abajo) {
+    etq.sort((a, b) => a.y - b.y);
+    for (let i = 0; i < etq.length; i++) etq[i].y = Math.max(etq[i].y, arriba, i ? etq[i - 1].y + gap : -Infinity);
+    for (let i = etq.length - 1; i >= 0; i--) etq[i].y = Math.min(etq[i].y, i < etq.length - 1 ? etq[i + 1].y - gap : abajo);
+  }
+  // ---- gráficos envío a envío (solo España)
+  function lineas(host, series, opts) {
+    host.textContent = "";
+    series = series.filter((s) => s.pts.length);
+    if (!series.length) { const p = document.createElement("p"); p.className = "nota"; p.textContent = "Sin datos todavía."; host.appendChild(p); return; }
+    const W = Math.max(300, host.clientWidth || 460), H = Math.round(Math.min(300, Math.max(220, W * 0.6)));
+    const m = { t: 10, r: 92, b: 28, l: 34 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const ymax = Math.max(1, ...series.flatMap((s) => s.pts.map((p) => p[1]))) * 1.08;
+    const X = (x) => m.l + (x / 100) * iw, Y = (y) => m.t + (1 - y / ymax) * ih;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria }, host);
+    const paso = ymax > 100 ? 25 : ymax > 40 ? 10 : ymax > 15 ? 5 : 2;
+    for (let v = 0; v <= ymax; v += paso) {
+      el("line", { x1: m.l, x2: m.l + iw, y1: Y(v), y2: Y(v), stroke: "var(--grid)" }, svg);
+      const t = el("text", { x: m.l - 6, y: Y(v) + 4, "text-anchor": "end", fill: "var(--muted)", "font-size": 11 }, svg); t.textContent = v + (opts.pct ? " %" : "");
+    }
+    for (const xv of [0, 25, 50, 75, 100]) { const t = el("text", { x: X(xv), y: H - 8, "text-anchor": xv === 0 ? "start" : xv === 100 ? "end" : "middle", fill: "var(--muted)", "font-size": 11 }, svg); t.textContent = xv + " %"; }
+    const etq = [];
+    for (const s of series) {
+      const d = s.pts.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join(" ");
+      el("path", { d, fill: "none", stroke: COL[s.p] || "#999", "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+      const u = s.pts[s.pts.length - 1];
+      el("circle", { cx: X(u[0]), cy: Y(u[1]), r: 3.5, fill: COL[s.p] || "#999" }, svg);
+      etq.push({ x: X(u[0]), y: Y(u[1]), txt: `${LBL[s.p] || s.p} ${opts.pct ? f1(u[1]) + " %" : u[1]}` });
+    }
+    etq.sort((a, b) => a.y - b.y);
+    reparte(etq, 13, m.t + 4, m.t + ih);
+    for (const e of etq) { const t = el("text", { x: e.x + 7, y: e.y + 4, fill: "var(--fg)", "font-size": 11, "font-weight": 700 }, svg); t.textContent = e.txt; }
+  }
+  function envios(D, u, med) {
+    const sec = $("sec-envios");
+    sec.hidden = !D.real;
+    if (!D.real) return;
+    const P = DATOS.partidos, n = P.length;
+    const sel = P.filter((p) => (med[p] || 0) >= 6).sort((a, b) => (med[b] || 0) - (med[a] || 0)).slice(0, 7);
+    const s = (DATOS.t && DATOS.t.ES && DATOS.t.ES.s) || [];
+    lineas($("g-voto"), sel.map((p) => ({ p, pts: s.map((r) => [r[0], r[1 + P.indexOf(p)]]) })), { pct: true, aria: "Porcentaje de voto en el recuento según el porcentaje escrutado" });
+    lineas($("g-esc"), sel.map((p) => ({ p, pts: s.map((r) => [r[0], r[1 + n + P.indexOf(p)]]) })), { aria: "Escaños en el recuento según el porcentaje escrutado" });
+    let e = (DATOS.estm && DATOS.estm[u.m]) || [];
+    if (PREVIA && PREVIA.estm && PREVIA.estm[u.m] && (!e.length || e[0][0] > 0)) e = PREVIA.estm[u.m].concat(e);
+    lineas($("g-est"), sel.map((p) => ({ p, pts: e.map((r) => [r[0], r[1][P.indexOf(p)]]) })), { aria: "Estimación final de escaños según el porcentaje escrutado" });
+    $("n-est").textContent = `Mediana de las simulaciones con el modelo ${u.m === "C" ? "municipal" : "de solo datos reales (aún sin municipios contados)"}; el punto del 0 % es el promedio de encuestas.`;
+  }
+
+  function grafico(filas) {
+    const host = $("graf"); host.textContent = "";
+    const W = Math.max(300, host.clientWidth || 700), H = Math.round(Math.min(320, Math.max(240, W * 0.42)));
+    const m = { t: 14, r: 96, b: 30, l: 40 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const X = (x) => m.l + (x / 100) * iw, Y = (y) => m.t + (1 - y) * ih;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Probabilidad de cada resultado según el porcentaje escrutado" }, host);
+    for (const v of [0, 0.25, 0.5, 0.75, 1]) {
+      el("line", { x1: m.l, x2: m.l + iw, y1: Y(v), y2: Y(v), stroke: v === 0.5 ? "var(--fg)" : "var(--grid)", "stroke-dasharray": v === 0.5 ? "4 4" : "" }, svg);
+      const t = el("text", { x: m.l - 8, y: Y(v) + 4, "text-anchor": "end", fill: "var(--muted)", "font-size": 12 }, svg); t.textContent = Math.round(v * 100) + " %";
+    }
+    for (const xv of [0, 25, 50, 75, 100]) { const t = el("text", { x: X(xv), y: H - 8, "text-anchor": xv === 0 ? "start" : xv === 100 ? "end" : "middle", fill: "var(--muted)", "font-size": 12 }, svg); t.textContent = xv + " %"; }
+    const series = [["pDer", "var(--der)", "Derecha"], ["pBlq", "var(--blq)", "Bloqueo"], ["pIzq", "var(--izq)", "Progresista"]];
+    const etq = [];
+    for (const [k, col, nom] of series) {
+      const d = filas.map((f, i) => `${i ? "L" : "M"}${X(f.x).toFixed(1)} ${Y(f[k]).toFixed(1)}`).join(" ");
+      el("path", { d, fill: "none", stroke: col, "stroke-width": 2.5, "stroke-linejoin": "round" }, svg);
+      const u = filas[filas.length - 1];
+      el("circle", { cx: X(u.x), cy: Y(u[k]), r: 4, fill: col }, svg);
+      etq.push({ y: Y(u[k]), x: X(u.x), txt: `${nom} ${pct(u[k])}`, col });
+    }
+    etq.sort((a, b) => a.y - b.y);
+    reparte(etq, 15, m.t + 4, m.t + ih - 6);
+    for (const e of etq) { const t = el("text", { x: e.x + 8, y: e.y + 4, fill: "var(--fg)", "font-size": 12, "font-weight": 700 }, svg); t.textContent = e.txt; }
+  }
+
+  const carga = (u) => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  async function actualiza() {
+    const d = await carga("datos.json");
+    if (d && d.prob && d.prob.length) DATOS = d;
+    pinta();
+  }
+  carga("previa.json").then((p) => { PREVIA = p; return actualiza(); });
+  setInterval(actualiza, 60000);
+  let rt = null;
+  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(pinta, 120); });
+})();
+</script>
+</body>
+</html>
