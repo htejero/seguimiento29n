@@ -71,6 +71,15 @@ details.desplegable summary:focus-visible { outline: 2px solid var(--der); outli
 figure { margin: 0; min-width: 0; }
 figcaption h3 { font-weight: 600; font-size: 16px; margin: 0 0 2px; }
 .nota { font-size: 13px; color: var(--muted); }
+.campo { display: flex; flex-direction: column; gap: 4px; margin-top: 14px; max-width: 360px; }
+.campo span { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.campo select { font: 500 16px var(--font); color: var(--fg); background: var(--bg); border: 1px solid var(--faint); border-radius: 6px; padding: 8px 10px; }
+.campo select:focus-visible { outline: 2px solid var(--der); outline-offset: 2px; }
+.probs-prov { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 14px; }
+.probs-prov .prob .v { font-size: clamp(34px, 6vw, 52px); }
+.prob.fa { border-color: #D6338A; } .prob.pod { border-color: #6A3D9A; }
+.prob.apagado .v { color: var(--faint); }
+.h3prov { font-weight: 600; font-size: 16px; margin: 22px 0 0; }
 .metodo p { color: var(--muted); max-width: 72ch; margin-bottom: 10px; }
 .metodo b { color: var(--fg); }
 footer { margin-top: 36px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
@@ -121,6 +130,21 @@ footer a, .metodo a { color: inherit; text-underline-offset: 3px; }
       <figure><figcaption><h3>Porcentaje de voto en el recuento</h3></figcaption><div class="grafico" id="g-voto"></div></figure>
       <figure><figcaption><h3>Escaños en el recuento</h3></figcaption><div class="grafico" id="g-esc"></div></figure>
       <figure><figcaption><h3>Estimación final de escaños</h3><p class="nota" id="n-est"></p></figcaption><div class="grafico" id="g-est"></div></figure>
+    </div>
+  </section>
+
+  <section id="sec-prov">
+    <h2>Por provincia</h2>
+    <p class="sub">Su recuento envío a envío y cómo quedaría con el modelo provincial: solo el recuento de esa provincia, corregido con su curva de 2023, sin encuestas. La parte de arriba es siempre el total de España.</p>
+    <label class="campo"><span>Provincia</span><select id="sel-prov"></select></label>
+    <p class="estado" id="p-estado"></p>
+    <div class="probs probs-prov" id="p-fa"></div>
+    <h3 class="h3prov" id="p-h-est">Escaños estimados al final en la provincia</h3>
+    <div class="hemi" id="p-hemi"></div>
+    <div class="tablewrap"><table id="p-tabla"></table></div>
+    <div class="trio" id="p-graf">
+      <figure><figcaption><h3>Porcentaje de voto en el recuento</h3></figcaption><div class="grafico" id="p-g-voto"></div></figure>
+      <figure><figcaption><h3>Escaños en el recuento</h3></figcaption><div class="grafico" id="p-g-esc"></div></figure>
     </div>
   </section>
 
@@ -219,35 +243,37 @@ footer a, .metodo a { color: inherit; text-underline-offset: 3px; }
     $("t-hemi").textContent = D.real
       ? `Mediana de las simulaciones con el ${f2(u.x)} % escrutado. La línea marca la mayoría absoluta (176).`
       : "Con el promedio de encuestas (0 % escrutado). La línea marca la mayoría absoluta (176).";
-    barra(med);
+    barra($("hemi"), med, 350, 176);
     tabla(P, med, lo, hi, es, n, D.real);
     grafico(filas);
     envios(D, u, med);
+    pintaProv();
     $("t-graf").textContent = D.real
       ? "El primer punto (0 %) es el promedio de encuestas; después, la estimación con cada envío."
       : "Se irá dibujando con cada envío del escrutinio.";
   }
 
-  function barra(med) {
-    const host = $("hemi"); host.textContent = "";
+  function barra(host, med, total, mayoria) {
+    host.textContent = "";
     const W = Math.max(300, host.clientWidth || 900), H = 74, y0 = 22, h = 34;
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}` }, host);
     let x = 0;
     for (const p of ORDEN) {
       const v = med[p] || 0; if (!v) continue;
-      const w = (v / 350) * W;
+      const w = (v / total) * W;
       const r = el("rect", { x: x.toFixed(2), y: y0, width: Math.max(0, w - 1).toFixed(2), height: h, fill: COL[p] || "#999" }, svg);
       el("title", {}, r).textContent = `${LBL[p] || p}: ${v}`;
       if (w > 26) { const t = el("text", { x: (x + w / 2).toFixed(1), y: y0 + h / 2 + 5, "text-anchor": "middle", fill: "#fff", "font-size": 14, "font-weight": 700 }, svg); t.textContent = v; }
       x += w;
     }
-    const xm = (176 / 350) * W;
+    if (!mayoria) return;
+    const xm = (mayoria / total) * W;
     el("line", { x1: xm, x2: xm, y1: 8, y2: y0 + h + 8, stroke: "var(--fg)", "stroke-width": 2 }, svg);
-    const t = el("text", { x: xm, y: 12, "text-anchor": "middle", fill: "var(--fg)", "font-size": 13, "font-weight": 700 }, svg); t.textContent = "176";
+    const t = el("text", { x: xm, y: 12, "text-anchor": "middle", fill: "var(--fg)", "font-size": 13, "font-weight": 700 }, svg); t.textContent = String(mayoria);
   }
 
-  function tabla(P, med, lo, hi, es, n, real) {
-    const tb = $("tabla"); tb.textContent = "";
+  function tabla(P, med, lo, hi, es, n, real, tb = $("tabla")) {
+    tb.textContent = "";
     const h = tb.insertRow();
     for (const c of real ? ["Partido", "Estimación final (80 %)", "Escaños en el recuento", "% voto en el recuento"] : ["Partido", "Escaños (intervalo 80 %)"]) { const th = document.createElement("th"); th.textContent = c; h.appendChild(th); }
     const lista = P.filter((p) => (med[p] || 0) > 0 || (es && es[1 + n + P.indexOf(p)] > 0))
@@ -310,6 +336,63 @@ footer a, .metodo a { color: inherit; text-underline-offset: 3px; }
     if (PREVIA && PREVIA.estm && PREVIA.estm[u.m] && (!e.length || e[0][0] > 0)) e = PREVIA.estm[u.m].concat(e);
     lineas($("g-est"), sel.map((p) => ({ p, pts: e.map((r) => [r[0], r[1][P.indexOf(p)]]) })), { aria: "Estimación final de escaños según el porcentaje escrutado" });
     $("n-est").textContent = `Mediana de las simulaciones con el modelo ${u.m === "C" ? "municipal" : "de solo datos reales (aún sin municipios contados)"}; el punto del 0 % es el promedio de encuestas.`;
+  }
+
+  // ---- por provincia: recuento y modelo provincial (sin encuestas)
+  const PROVS = {"01":["Araba/Álava",4,1],"02":["Albacete",4,1],"03":["Alacant/Alicante",12,0],"04":["Almería",6,1],"05":["Ávila",3,1],"06":["Badajoz",5,1],"07":["Illes Balears",8,1],"08":["Barcelona",32,1],"09":["Burgos",4,1],"10":["Cáceres",4,1],"11":["Cádiz",8,1],"12":["Castelló/Castellón",5,0],"13":["Ciudad Real",5,1],"14":["Córdoba",6,1],"15":["A Coruña",8,1],"16":["Cuenca",3,1],"17":["Girona",6,1],"18":["Granada",7,1],"19":["Guadalajara",3,1],"20":["Gipuzkoa",6,1],"21":["Huelva",5,1],"22":["Huesca",3,1],"23":["Jaén",5,1],"24":["León",4,1],"25":["Lleida",4,1],"26":["La Rioja",4,1],"27":["Lugo",4,1],"28":["Madrid",38,1],"29":["Málaga",11,1],"30":["Murcia",10,1],"31":["Navarra",5,1],"32":["Ourense",4,1],"33":["Asturias",7,1],"34":["Palencia",3,1],"35":["Las Palmas",8,0],"36":["Pontevedra",7,1],"37":["Salamanca",4,1],"38":["Santa Cruz de Tenerife",7,0],"39":["Cantabria",5,1],"40":["Segovia",3,1],"41":["Sevilla",12,1],"42":["Soria",2,1],"43":["Tarragona",6,1],"44":["Teruel",3,0],"45":["Toledo",6,1],"46":["València/Valencia",16,0],"47":["Valladolid",5,1],"48":["Bizkaia",8,1],"49":["Zamora",3,1],"50":["Zaragoza",7,1],"51":["Ceuta",1,0],"52":["Melilla",1,0]};   // código: [nombre, escaños 2026, ¿se presenta Frente Amplio?]
+  const FA_ESC = { "28": [4, 5], "08": [3, 4] };
+  let PROV = "28";
+  try { const h = /prov=(\d{2})/.exec(location.hash); if (h && PROVS[h[1]]) PROV = h[1]; } catch (e) { /* sin hash */ }
+  function selectorProv() {
+    const sel = $("sel-prov"); if (sel.options.length) return;
+    for (const c of Object.keys(PROVS).sort((a, b) => PROVS[a][0].localeCompare(PROVS[b][0], "es"))) {
+      const o = document.createElement("option"); o.value = c; o.textContent = `${PROVS[c][0]} (${PROVS[c][1]})`; sel.appendChild(o);
+    }
+    sel.value = PROV;
+    sel.addEventListener("change", () => {
+      PROV = sel.value;
+      try { history.replaceState(null, "", "#prov=" + PROV); } catch (e) { /* sin historial */ }
+      pintaProv();
+    });
+  }
+  function tarjeta(cont, v, l, cls) {
+    const d = document.createElement("div"); d.className = "prob " + cls;
+    const a = document.createElement("div"); a.className = "v"; a.textContent = v;
+    const b = document.createElement("div"); b.className = "l"; b.textContent = l;
+    d.append(a, b); cont.appendChild(d);
+  }
+  function pintaProv() {
+    selectorProv();
+    const c = PROV, info = PROVS[c], d = DATOS;
+    const t = d && d.t && d.t[c], est = d && d.prov_est && d.prov_est[c], fa = d && d.fa_prov && d.fa_prov.p ? d.fa_prov.p[c] : null;
+    const hora = d && d.ts ? new Date(d.ts).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" }) : "";
+    $("p-estado").textContent = t
+      ? `${info[0]}: ${info[1]} escaños · ${f2(t.s[t.s.length - 1][0])} % escrutado${hora ? ` · último dato ${hora}` : ""}`
+      : d ? `${info[0]}: ${info[1]} escaños · aún no ha empezado a escrutar` : `${info[0]}: ${info[1]} escaños · todavía no hay datos del escrutinio`;
+    // Frente Amplio (y Podemos en Madrid)
+    const cfa = $("p-fa"); cfa.textContent = "";
+    if (info[2]) {
+      for (const k of FA_ESC[c] || [1]) {
+        tarjeta(cfa, fa ? pct(fa[k]) : "–", k === 1 ? "Frente Amplio saca escaño" : `Frente Amplio saca el ${k}.º escaño`, fa ? "fa" : "fa apagado");
+      }
+      if (c === "28") tarjeta(cfa, fa ? pct(fa[6]) : "–", "Podemos saca escaño", fa ? "pod" : "pod apagado");
+    }
+    // estimación final de la provincia
+    const P = d ? d.partidos : null, n = P ? P.length : 0;
+    const med = {}, lo = {}, hi = {};
+    if (est) P.forEach((p, i) => { med[p] = est.med[i]; lo[p] = est.p10[i]; hi[p] = est.p90[i]; });
+    $("p-h-est").hidden = !est; $("p-hemi").hidden = !est;
+    if (est) barra($("p-hemi"), med, info[1], null); else $("p-hemi").textContent = "";
+    const ult = t ? t.s[t.s.length - 1] : null;
+    if (est) tabla(P, med, lo, hi, ult, n, true, $("p-tabla")); else $("p-tabla").textContent = "";
+    // recuento envío a envío
+    $("p-graf").hidden = !t;
+    if (t) {
+      const sel = P.filter((p) => (med[p] || 0) >= 1 || ult[1 + P.indexOf(p)] >= 3)
+        .sort((a, b) => ult[1 + P.indexOf(b)] - ult[1 + P.indexOf(a)]).slice(0, 7);
+      lineas($("p-g-voto"), sel.map((p) => ({ p, pts: t.s.map((r) => [r[0], r[1 + P.indexOf(p)]]) })), { pct: true, aria: `Porcentaje de voto en el recuento de ${info[0]}` });
+      lineas($("p-g-esc"), sel.map((p) => ({ p, pts: t.s.map((r) => [r[0], r[1 + n + P.indexOf(p)]]) })), { aria: `Escaños en el recuento de ${info[0]}` });
+    }
   }
 
   function grafico(filas) {
