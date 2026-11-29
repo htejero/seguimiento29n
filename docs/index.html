@@ -392,7 +392,6 @@ footer a, .metodo a { color: inherit; text-underline-offset: 3px; }
       for (const k of FA_ESC[c] || [1]) {
         tarjeta(cfa, fa ? pct(fa[k]) : "–", k === 1 ? "Frente Amplio saca escaño" : `Frente Amplio saca el ${k}.º escaño`, fa ? "fa" : "fa apagado");
       }
-      if (c === "28") tarjeta(cfa, fa ? pct(fa[6]) : "–", "Podemos saca escaño", fa ? "pod" : "pod apagado");
     }
     // estimación final de la provincia
     const P = d ? d.partidos : null, n = P ? P.length : 0;
