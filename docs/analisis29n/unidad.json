@@ -1,0 +1,5944 @@
+{
+ "mayoria": 176,
+ "espacios": {
+  "IZQ": [
+   "Izquierda plurinacional y soberanista",
+   "#0E8A73"
+  ],
+  "PSOE": [
+   "PSOE",
+   "#D8231F"
+  ],
+  "NAC": [
+   "Derecha regionalista e independentista",
+   "#8C6A3F"
+  ],
+  "OTROS": [
+   "Otros y en blanco",
+   "#D9D9D9"
+  ],
+  "PP": [
+   "PP y UPN-PP",
+   "#1D84CE"
+  ],
+  "SALF": [
+   "SALF",
+   "#555555"
+  ],
+  "VOX": [
+   "Vox",
+   "#63BE21"
+  ],
+  "U_PSOE": [
+   "PSOE + FA + Podemos",
+   "#D8231F"
+  ],
+  "U_IZQPSOE": [
+   "PSOE + izquierdas",
+   "#B5302A"
+  ],
+  "U_INV": [
+   "Lista única de investidura",
+   "#9B1F45"
+  ],
+  "U_DER": [
+   "Lista única de la derecha",
+   "#1F5FBF"
+  ],
+  "JCC": [
+   "Junts y CC (fuera de los bloques)",
+   "#A8A8A8"
+  ]
+ },
+ "variantes": {
+  "sin": {
+   "pct": {
+    "INV": 44.62,
+    "OTROS": 1.45,
+    "DER": 50.69
+   },
+   "ref": {
+    "INV": 157,
+    "NEU": 7,
+    "OTROS": 0,
+    "DER": 186
+   },
+   "salf": false,
+   "escenarios": [
+    {
+     "k": "real",
+     "t": "Resultado real del 29N",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "FA",
+       "n": "FA",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "COMPROMIS",
+       "n": "Compromís",
+       "c": "#E26A12",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 11,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 116,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 132,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 52,
+       "dif": 0,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 157,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": []
+    },
+    {
+     "k": "fapod",
+     "t": "FA + Podemos",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_FAPOD",
+       "n": "FA + Podemos (con Compromís y UPC)",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 14,
+       "dif": 1,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 11,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 115,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 132,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 52,
+       "dif": 0,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 157,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": [
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "FA + Podemos (con Compromís y UPC)",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izq",
+     "t": "FA + Podemos + izquierda plurinacional y soberanista",
+     "listas": [
+      {
+       "k": "U_IZQ",
+       "n": "Izquierda plurinacional y soberanista unida",
+       "c": "#0E8A73",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 42,
+       "dif": 4,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante"
+       ]
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 114,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 131,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 51,
+       "dif": -1,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 159,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 184
+     },
+     "cambios": [
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Bizkaia",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "psoe",
+     "t": "Herederos de Sumar + PSOE",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_PSOE",
+       "n": "PSOE + FA + Podemos",
+       "c": "#D8231F",
+       "e": "U_PSOE",
+       "b": "INV",
+       "esc": 136,
+       "dif": 7,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 2,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 9,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 50,
+       "dif": -2,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 161,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 182
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "A Coruña",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "BNG",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Tarragona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izqpsoe",
+     "t": "PSOE + todas las izquierdas (sin la derecha regionalista)",
+     "listas": [
+      {
+       "k": "U_IZQPSOE",
+       "n": "PSOE + izquierdas",
+       "c": "#B5302A",
+       "e": "U_IZQPSOE",
+       "b": "INV",
+       "esc": 165,
+       "dif": 11,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 127,
+       "dif": -5,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 47,
+       "dif": -5,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 168,
+      "NEU": 6,
+      "OTROS": 0,
+      "DER": 176
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Málaga",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "inv",
+     "t": "Una única lista de investidura",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 168,
+       "dif": 11,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 127,
+       "dif": -5,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 47,
+       "dif": -5,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 168,
+      "NEU": 6,
+      "OTROS": 0,
+      "DER": 176
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Málaga",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "dos",
+     "t": "Dos listas únicas: investidura y derecha",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 162,
+       "dif": 5,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "U_DER",
+       "n": "Lista única de la derecha",
+       "c": "#1F5FBF",
+       "e": "U_DER",
+       "b": "DER",
+       "esc": 183,
+       "dif": -3,
+       "ps": [
+        "PP",
+        "UPN-PP",
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 162,
+      "NEU": 5,
+      "OTROS": 0,
+      "DER": 183
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "sin_salf": {
+   "pct": {
+    "INV": 44.62,
+    "OTROS": 1.45,
+    "DER": 50.69
+   },
+   "ref": {
+    "INV": 157,
+    "NEU": 7,
+    "OTROS": 0,
+    "DER": 186
+   },
+   "salf": true,
+   "escenarios": [
+    {
+     "k": "real",
+     "t": "29N con los votos de SALF en Vox",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "FA",
+       "n": "FA",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "COMPROMIS",
+       "n": "Compromís",
+       "c": "#E26A12",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 112,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 152,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 191
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "fapod",
+     "t": "FA + Podemos",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_FAPOD",
+       "n": "FA + Podemos (con Compromís y UPC)",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 14,
+       "dif": 1,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 111,
+       "dif": -5,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 152,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 191
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "FA + Podemos (con Compromís y UPC)",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izq",
+     "t": "FA + Podemos + izquierda plurinacional y soberanista",
+     "listas": [
+      {
+       "k": "U_IZQ",
+       "n": "Izquierda plurinacional y soberanista unida",
+       "c": "#0E8A73",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 41,
+       "dif": 3,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante"
+       ]
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 110,
+       "dif": -6,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 128,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 154,
+      "NEU": 7,
+      "OTROS": 0,
+      "DER": 189
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Bizkaia",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "psoe",
+     "t": "Herederos de Sumar + PSOE",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_PSOE",
+       "n": "PSOE + FA + Podemos",
+       "c": "#D8231F",
+       "e": "U_PSOE",
+       "b": "INV",
+       "esc": 133,
+       "dif": 4,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 2,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 9,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 128,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 56,
+       "dif": 4,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 158,
+      "NEU": 6,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "A Coruña",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "BNG",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Tarragona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izqpsoe",
+     "t": "PSOE + todas las izquierdas (sin la derecha regionalista)",
+     "listas": [
+      {
+       "k": "U_IZQPSOE",
+       "n": "PSOE + izquierdas",
+       "c": "#B5302A",
+       "e": "U_IZQPSOE",
+       "b": "INV",
+       "esc": 163,
+       "dif": 9,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 123,
+       "dif": -9,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 54,
+       "dif": 2,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 166,
+      "NEU": 5,
+      "OTROS": 0,
+      "DER": 179
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "inv",
+     "t": "Una única lista de investidura",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 166,
+       "dif": 9,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 123,
+       "dif": -9,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 54,
+       "dif": 2,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 166,
+      "NEU": 5,
+      "OTROS": 0,
+      "DER": 179
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "dos",
+     "t": "Dos listas únicas: investidura y derecha",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 162,
+       "dif": 5,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#9A9A9A",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#C4C4C4",
+       "e": "JCC",
+       "b": "NEU",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "U_DER",
+       "n": "Lista única de la derecha",
+       "c": "#1F5FBF",
+       "e": "U_DER",
+       "b": "DER",
+       "esc": 183,
+       "dif": -3,
+       "ps": [
+        "PP",
+        "UPN-PP",
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 162,
+      "NEU": 5,
+      "OTROS": 0,
+      "DER": 183
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "con": {
+   "pct": {
+    "INV": 46.6,
+    "OTROS": 1.45,
+    "DER": 50.69
+   },
+   "ref": {
+    "INV": 164,
+    "NEU": 0,
+    "OTROS": 0,
+    "DER": 186
+   },
+   "salf": false,
+   "escenarios": [
+    {
+     "k": "real",
+     "t": "Resultado real del 29N",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "FA",
+       "n": "FA",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "COMPROMIS",
+       "n": "Compromís",
+       "c": "#E26A12",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 11,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 116,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 132,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 52,
+       "dif": 0,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 164,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": []
+    },
+    {
+     "k": "fapod",
+     "t": "FA + Podemos",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_FAPOD",
+       "n": "FA + Podemos (con Compromís y UPC)",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 14,
+       "dif": 1,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 11,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 115,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 132,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 52,
+       "dif": 0,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 164,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": [
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "FA + Podemos (con Compromís y UPC)",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izq",
+     "t": "FA + Podemos + izquierda plurinacional y soberanista",
+     "listas": [
+      {
+       "k": "U_IZQ",
+       "n": "Izquierda plurinacional y soberanista unida",
+       "c": "#0E8A73",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 42,
+       "dif": 4,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante"
+       ]
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 114,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 131,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 51,
+       "dif": -1,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 166,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 184
+     },
+     "cambios": [
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Bizkaia",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "psoe",
+     "t": "Herederos de Sumar + PSOE",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_PSOE",
+       "n": "PSOE + FA + Podemos",
+       "c": "#D8231F",
+       "e": "U_PSOE",
+       "b": "INV",
+       "esc": 136,
+       "dif": 7,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 2,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 9,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 50,
+       "dif": -2,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 168,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 182
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "A Coruña",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "BNG",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Tarragona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izqpsoe",
+     "t": "PSOE + todas las izquierdas (sin la derecha regionalista)",
+     "listas": [
+      {
+       "k": "U_IZQPSOE",
+       "n": "PSOE + izquierdas",
+       "c": "#B5302A",
+       "e": "U_IZQPSOE",
+       "b": "INV",
+       "esc": 165,
+       "dif": 11,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 127,
+       "dif": -5,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 47,
+       "dif": -5,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 174,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 176
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Málaga",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "inv",
+     "t": "Una única lista de investidura",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 175,
+       "dif": 11,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Junts",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "CC",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 126,
+       "dif": -6,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 47,
+       "dif": -5,
+       "ps": []
+      }
+     ],
+     "bloques": {
+      "INV": 175,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 175
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Málaga",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "dos",
+     "t": "Dos listas únicas: investidura y derecha",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 167,
+       "dif": 3,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Junts",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "CC",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "U_DER",
+       "n": "Lista única de la derecha",
+       "c": "#1F5FBF",
+       "e": "U_DER",
+       "b": "DER",
+       "esc": 183,
+       "dif": -3,
+       "ps": [
+        "PP",
+        "UPN-PP",
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 167,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 183
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "con_salf": {
+   "pct": {
+    "INV": 46.6,
+    "OTROS": 1.45,
+    "DER": 50.69
+   },
+   "ref": {
+    "INV": 164,
+    "NEU": 0,
+    "OTROS": 0,
+    "DER": 186
+   },
+   "salf": true,
+   "escenarios": [
+    {
+     "k": "real",
+     "t": "29N con los votos de SALF en Vox",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "FA",
+       "n": "FA",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "COMPROMIS",
+       "n": "Compromís",
+       "c": "#E26A12",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 112,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 159,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 191
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "fapod",
+     "t": "FA + Podemos",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_FAPOD",
+       "n": "FA + Podemos (con Compromís y UPC)",
+       "c": "#EF4F23",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 14,
+       "dif": 1,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 10,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 111,
+       "dif": -5,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 130,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 159,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 191
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "FA + Podemos (con Compromís y UPC)",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izq",
+     "t": "FA + Podemos + izquierda plurinacional y soberanista",
+     "listas": [
+      {
+       "k": "U_IZQ",
+       "n": "Izquierda plurinacional y soberanista unida",
+       "c": "#0E8A73",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 41,
+       "dif": 3,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante"
+       ]
+      },
+      {
+       "k": "PSOE",
+       "n": "PSOE",
+       "c": "#D8231F",
+       "e": "PSOE",
+       "b": "INV",
+       "esc": 110,
+       "dif": -6,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 128,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 59,
+       "dif": 7,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 161,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 189
+     },
+     "cambios": [
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "La Rioja",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Asturias",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "València/Valencia",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Bizkaia",
+       "d": [
+        [
+         "Izquierda plurinacional y soberanista unida",
+         1
+        ],
+        [
+         "PSOE",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "psoe",
+     "t": "Herederos de Sumar + PSOE",
+     "listas": [
+      {
+       "k": "BILDU",
+       "n": "Bildu",
+       "c": "#00B59D",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 7,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "U_PSOE",
+       "n": "PSOE + FA + Podemos",
+       "c": "#D8231F",
+       "e": "U_PSOE",
+       "b": "INV",
+       "esc": 133,
+       "dif": 4,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "BNG",
+       "n": "BNG",
+       "c": "#8EC3EC",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 2,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "ERC",
+       "n": "ERC",
+       "c": "#E09A00",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 9,
+       "dif": -2,
+       "ps": []
+      },
+      {
+       "k": "ADEAND",
+       "n": "Adelante",
+       "c": "#24C87F",
+       "e": "IZQ",
+       "b": "INV",
+       "esc": 4,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 5,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 128,
+       "dif": -4,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 56,
+       "dif": 4,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 164,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 186
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "A Coruña",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "BNG",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Tarragona",
+       "d": [
+        [
+         "PSOE + FA + Podemos",
+         1
+        ],
+        [
+         "ERC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "izqpsoe",
+     "t": "PSOE + todas las izquierdas (sin la derecha regionalista)",
+     "listas": [
+      {
+       "k": "U_IZQPSOE",
+       "n": "PSOE + izquierdas",
+       "c": "#B5302A",
+       "e": "U_IZQPSOE",
+       "b": "INV",
+       "esc": 163,
+       "dif": 9,
+       "ps": [
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Bildu",
+        "BNG",
+        "Adelante",
+        "PSOE"
+       ]
+      },
+      {
+       "k": "PNV",
+       "n": "PNV",
+       "c": "#1B6B3A",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 3,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "JUNTS",
+       "n": "Junts",
+       "c": "#16A3B8",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 4,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "CC",
+       "n": "CC",
+       "c": "#F2C500",
+       "e": "NAC",
+       "b": "INV",
+       "esc": 1,
+       "dif": -1,
+       "ps": []
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 123,
+       "dif": -9,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 54,
+       "dif": 2,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 171,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 179
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "Junts",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "PSOE + izquierdas",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "CC",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "inv",
+     "t": "Una única lista de investidura",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 173,
+       "dif": 9,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Junts",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "CC",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "UPN",
+       "n": "UPN-PP",
+       "c": "#0A3372",
+       "e": "PP",
+       "b": "DER",
+       "esc": 2,
+       "dif": 0,
+       "ps": []
+      },
+      {
+       "k": "PP",
+       "n": "PP",
+       "c": "#1D84CE",
+       "e": "PP",
+       "b": "DER",
+       "esc": 122,
+       "dif": -10,
+       "ps": []
+      },
+      {
+       "k": "VOX",
+       "n": "Vox + SALF",
+       "c": "#63BE21",
+       "e": "VOX",
+       "b": "DER",
+       "esc": 53,
+       "dif": 1,
+       "ps": [
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 173,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 177
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Barcelona",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Cádiz",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Córdoba",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Vox + SALF",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Huesca",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lleida",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Madrid",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Toledo",
+       "d": [
+        [
+         "Vox + SALF",
+         1
+        ],
+        [
+         "PP",
+         -1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "dos",
+     "t": "Dos listas únicas: investidura y derecha",
+     "listas": [
+      {
+       "k": "U_INV",
+       "n": "Lista única de investidura",
+       "c": "#9B1F45",
+       "e": "U_INV",
+       "b": "INV",
+       "esc": 167,
+       "dif": 3,
+       "ps": [
+        "PSOE",
+        "FA",
+        "Compromís",
+        "UPC",
+        "Podemos",
+        "ERC",
+        "Junts",
+        "Bildu",
+        "PNV",
+        "BNG",
+        "CC",
+        "Adelante",
+        "Geroa Bai"
+       ]
+      },
+      {
+       "k": "U_DER",
+       "n": "Lista única de la derecha",
+       "c": "#1F5FBF",
+       "e": "U_DER",
+       "b": "DER",
+       "esc": 183,
+       "dif": -3,
+       "ps": [
+        "PP",
+        "UPN-PP",
+        "Vox",
+        "SALF"
+       ]
+      }
+     ],
+     "bloques": {
+      "INV": 167,
+      "NEU": 0,
+      "OTROS": 0,
+      "DER": 183
+     },
+     "cambios": [
+      {
+       "prov": "Alacant/Alicante",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Burgos",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Girona",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Granada",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Lugo",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Ourense",
+       "d": [
+        [
+         "Lista única de investidura",
+         1
+        ],
+        [
+         "Lista única de la derecha",
+         -1
+        ]
+       ]
+      },
+      {
+       "prov": "Santa Cruz De Tenerife",
+       "d": [
+        [
+         "Lista única de la derecha",
+         1
+        ],
+        [
+         "Lista única de investidura",
+         -1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

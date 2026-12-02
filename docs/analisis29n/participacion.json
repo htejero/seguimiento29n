@@ -1,0 +1,1914 @@
+{
+ "2026_espana": {
+  "total": {
+   "municipios": 8130,
+   "electores": 35958826,
+   "votantes_23": 24744129,
+   "votantes_26": 28593848,
+   "efecto_censo": 576051,
+   "subida": 9.103935194428537,
+   "ejemplos": [
+    "Madrid",
+    "Barcelona",
+    "València"
+   ]
+  },
+  "tramos": [
+   {
+    "tramo": "Bloque de investidura +30",
+    "municipios": 1331,
+    "electores": 6289403,
+    "votantes_23": 4092546,
+    "votantes_26": 4918714,
+    "efecto_censo": 90429,
+    "subida": 11.698068203960188,
+    "ejemplos": [
+     "Barcelona",
+     "Bilbao",
+     "Vitoria-Gasteiz"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 15-30",
+    "municipios": 439,
+    "electores": 2088783,
+    "votantes_23": 1379426,
+    "votantes_26": 1625522,
+    "efecto_censo": 30426,
+    "subida": 10.325151129525256,
+    "ejemplos": [
+     "Vigo",
+     "Badalona",
+     "Pamplona/Iruña"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 5-15",
+    "municipios": 430,
+    "electores": 1042145,
+    "votantes_23": 729050,
+    "votantes_26": 822620,
+    "efecto_censo": 8781,
+    "subida": 8.135985334132311,
+    "ejemplos": [
+     "Cádiz",
+     "Ferrol",
+     "Arucas"
+    ]
+   },
+   {
+    "tramo": "Empate ±5",
+    "municipios": 689,
+    "electores": 3298869,
+    "votantes_23": 2274543,
+    "votantes_26": 2593275,
+    "efecto_censo": 42843,
+    "subida": 8.36312392833156,
+    "ejemplos": [
+     "Las Palmas de Gran Canaria",
+     "A Coruña",
+     "Leganés"
+    ]
+   },
+   {
+    "tramo": "Derecha 5-15",
+    "municipios": 1002,
+    "electores": 6399088,
+    "votantes_23": 4489577,
+    "votantes_26": 5124437,
+    "efecto_censo": 91534,
+    "subida": 8.490673313252806,
+    "ejemplos": [
+     "València",
+     "Sevilla",
+     "Zaragoza"
+    ]
+   },
+   {
+    "tramo": "Derecha 15-30",
+    "municipios": 1816,
+    "electores": 12233047,
+    "votantes_23": 8523315,
+    "votantes_26": 9779218,
+    "efecto_censo": 212989,
+    "subida": 8.525380653487524,
+    "ejemplos": [
+     "Madrid",
+     "Málaga",
+     "Palma"
+    ]
+   },
+   {
+    "tramo": "Derecha +30",
+    "municipios": 2423,
+    "electores": 4607491,
+    "votantes_23": 3255672,
+    "votantes_26": 3730062,
+    "efecto_censo": 100186,
+    "subida": 8.121649052717094,
+    "ejemplos": [
+     "Murcia",
+     "Cartagena",
+     "Almería"
+    ]
+   }
+  ],
+  "paneles": {
+   "PSOE": [
+    {
+     "rango": [
+      0.0,
+      21.875
+     ],
+     "municipios": 1626,
+     "electores": 2572963,
+     "votantes_23": 1793636,
+     "votantes_26": 2096794,
+     "efecto_censo": 68605,
+     "subida": 9.116066215366569,
+     "ejemplos": [
+      "Las Rozas de Madrid",
+      "Sant Cugat del Vallès",
+      "Pozuelo de Alarcón"
+     ]
+    },
+    {
+     "rango": [
+      21.875,
+      27.083333333333332
+     ],
+     "municipios": 1626,
+     "electores": 12303145,
+     "votantes_23": 8511002,
+     "votantes_26": 9889059,
+     "efecto_censo": 251059,
+     "subida": 9.160246421072138,
+     "ejemplos": [
+      "Madrid",
+      "València",
+      "Sevilla"
+     ]
+    },
+    {
+     "rango": [
+      27.086383601756953,
+      32.0
+     ],
+     "municipios": 1626,
+     "electores": 12016836,
+     "votantes_23": 8086852,
+     "votantes_26": 9427510,
+     "efecto_censo": 195931,
+     "subida": 9.526025598672948,
+     "ejemplos": [
+      "Barcelona",
+      "Las Palmas de Gran Canaria",
+      "Palma"
+     ]
+    },
+    {
+     "rango": [
+      32.01667035479826,
+      38.3177570093458
+     ],
+     "municipios": 1626,
+     "electores": 6851547,
+     "votantes_23": 4787743,
+     "votantes_26": 5435516,
+     "efecto_censo": 61967,
+     "subida": 8.549985695764196,
+     "ejemplos": [
+      "Valladolid",
+      "Vigo",
+      "Gijón"
+     ]
+    },
+    {
+     "rango": [
+      38.318670576735094,
+      83.33333333333333
+     ],
+     "municipios": 1626,
+     "electores": 2214335,
+     "votantes_23": 1564896,
+     "votantes_26": 1744969,
+     "efecto_censo": -726,
+     "subida": 8.164941722840425,
+     "ejemplos": [
+      "L'Hospitalet de Llobregat",
+      "Barakaldo",
+      "Santa Coloma de Gramenet"
+     ]
+    }
+   ],
+   "SUMAR": [
+    {
+     "rango": [
+      0.0,
+      0.8678881388621023
+     ],
+     "municipios": 1626,
+     "electores": 897826,
+     "votantes_23": 657795,
+     "votantes_26": 705987,
+     "efecto_censo": -13293,
+     "subida": 6.848219472609829,
+     "ejemplos": [
+      "Ceuta",
+      "Melilla",
+      "Teruel"
+     ]
+    },
+    {
+     "rango": [
+      0.8695652173913043,
+      1.9607843137254901
+     ],
+     "municipios": 1626,
+     "electores": 3566449,
+     "votantes_23": 2513986,
+     "votantes_26": 2813664,
+     "efecto_censo": 16724,
+     "subida": 7.933785930256931,
+     "ejemplos": [
+      "Jerez de la Frontera",
+      "Almería",
+      "Algeciras"
+     ]
+    },
+    {
+     "rango": [
+      1.9607843137254901,
+      3.3298647242455774
+     ],
+     "municipios": 1626,
+     "electores": 9513337,
+     "votantes_23": 6594150,
+     "votantes_26": 7570383,
+     "efecto_censo": 115512,
+     "subida": 9.047522493082393,
+     "ejemplos": [
+      "Sevilla",
+      "Málaga",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      3.3333333333333335,
+      6.666666666666667
+     ],
+     "municipios": 1626,
+     "electores": 6430149,
+     "votantes_23": 4285753,
+     "votantes_26": 5042156,
+     "efecto_censo": 128740,
+     "subida": 9.761258295573839,
+     "ejemplos": [
+      "Murcia",
+      "Bilbao",
+      "Valladolid"
+     ]
+    },
+    {
+     "rango": [
+      6.67433831990794,
+      81.9672131147541
+     ],
+     "municipios": 1626,
+     "electores": 15551065,
+     "votantes_23": 10692445,
+     "votantes_26": 12461658,
+     "efecto_censo": 327191,
+     "subida": 9.272820789926971,
+     "ejemplos": [
+      "Madrid",
+      "Barcelona",
+      "València"
+     ]
+    }
+   ],
+   "PP": [
+    {
+     "rango": [
+      0.0,
+      24.229979466119097
+     ],
+     "municipios": 1626,
+     "electores": 7848535,
+     "votantes_23": 5064505,
+     "votantes_26": 6106681,
+     "efecto_censo": 124569,
+     "subida": 11.691443628135156,
+     "ejemplos": [
+      "Barcelona",
+      "Bilbao",
+      "Vitoria-Gasteiz"
+     ]
+    },
+    {
+     "rango": [
+      24.232428317685866,
+      33.69486623282719
+     ],
+     "municipios": 1626,
+     "electores": 7835697,
+     "votantes_23": 5272469,
+     "votantes_26": 6150204,
+     "efecto_censo": 154427,
+     "subida": 9.23092928054169,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Vigo",
+      "Gijón"
+     ]
+    },
+    {
+     "rango": [
+      33.69541603302194,
+      39.666666666666664
+     ],
+     "municipios": 1626,
+     "electores": 10303884,
+     "votantes_23": 7162347,
+     "votantes_26": 8213225,
+     "efecto_censo": 173424,
+     "subida": 8.515758061445045,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Zaragoza"
+     ]
+    },
+    {
+     "rango": [
+      39.67699322452806,
+      47.5609756097561
+     ],
+     "municipios": 1626,
+     "electores": 8659862,
+     "votantes_23": 6235615,
+     "votantes_26": 7050604,
+     "efecto_censo": 124284,
+     "subida": 7.975939413056388,
+     "ejemplos": [
+      "Madrid",
+      "Murcia",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      47.567567567567565,
+      100.0
+     ],
+     "municipios": 1626,
+     "electores": 1310848,
+     "votantes_23": 1009193,
+     "votantes_26": 1073134,
+     "efecto_censo": -4689,
+     "subida": 5.23554181867908,
+     "ejemplos": [
+      "Lugo",
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón"
+     ]
+    }
+   ],
+   "VOX": [
+    {
+     "rango": [
+      0.0,
+      8.955223880597014
+     ],
+     "municipios": 1626,
+     "electores": 5867814,
+     "votantes_23": 4057357,
+     "votantes_26": 4653483,
+     "efecto_censo": 33107,
+     "subida": 9.595030416053351,
+     "ejemplos": [
+      "Barcelona",
+      "Bilbao",
+      "Vigo"
+     ]
+    },
+    {
+     "rango": [
+      8.955223880597014,
+      14.285714285714286
+     ],
+     "municipios": 1626,
+     "electores": 7390141,
+     "votantes_23": 5046972,
+     "votantes_26": 5876698,
+     "efecto_censo": 109786,
+     "subida": 9.741899251831132,
+     "ejemplos": [
+      "Madrid",
+      "Valladolid",
+      "L'Hospitalet de Llobregat"
+     ]
+    },
+    {
+     "rango": [
+      14.290837367760444,
+      18.275418275418275
+     ],
+     "municipios": 1626,
+     "electores": 9241908,
+     "votantes_23": 6522484,
+     "votantes_26": 7431182,
+     "efecto_censo": 130349,
+     "subida": 8.421949516781634,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Zaragoza"
+     ]
+    },
+    {
+     "rango": [
+      18.277310924369747,
+      22.352941176470587
+     ],
+     "municipios": 1626,
+     "electores": 8026989,
+     "votantes_23": 5492007,
+     "votantes_26": 6342267,
+     "efecto_censo": 146785,
+     "subida": 8.763870011023789,
+     "ejemplos": [
+      "Málaga",
+      "Palma",
+      "Alicante/Alacant"
+     ]
+    },
+    {
+     "rango": [
+      22.352941176470587,
+      61.904761904761905
+     ],
+     "municipios": 1626,
+     "electores": 5431974,
+     "votantes_23": 3625309,
+     "votantes_26": 4290218,
+     "efecto_censo": 155369,
+     "subida": 9.38038228370105,
+     "ejemplos": [
+      "Murcia",
+      "Cartagena",
+      "Algeciras"
+     ]
+    }
+   ]
+  },
+  "dentro_provincia": [
+   7.705093428131571,
+   8.254915677822094,
+   8.581353819181924,
+   9.811964514106242,
+   10.172532939229384
+  ],
+  "cat_eus": {
+   "pct_votos_nuevos_inv": 84.59060209257922,
+   "pct_electores_inv": 77.54687176066318
+  },
+  "titulo": "La participación subió más en los municipios más del bloque de investidura, casi todos de Catalunya y Euskadi; pero dentro de cada provincia subió más donde gana la derecha",
+  "titulo_votos": "Votaron 3,85 M de personas más que en 2023; 2,37 M donde gana la derecha, 1,17 M donde gana el bloque de investidura (85 % en Catalunya y Euskadi) y 0,32 M donde empatan"
+ },
+ "2026_sin_cat_eus_nav": {
+  "total": {
+   "municipios": 6661,
+   "electores": 28148151,
+   "votantes_23": 19698806,
+   "votantes_26": 22503887,
+   "efecto_censo": 449612,
+   "subida": 8.368112867820521,
+   "ejemplos": [
+    "Madrid",
+    "València",
+    "Sevilla"
+   ]
+  },
+  "tramos": [
+   {
+    "tramo": "Bloque de investidura +30",
+    "municipios": 130,
+    "electores": 136482,
+    "votantes_23": 99033,
+    "votantes_26": 110171,
+    "efecto_censo": 180,
+    "subida": 8.028692866738607,
+    "ejemplos": [
+     "Puerto Real",
+     "Gáldar",
+     "Trebujena"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 15-30",
+    "municipios": 271,
+    "electores": 644961,
+    "votantes_23": 468190,
+    "votantes_26": 512993,
+    "efecto_censo": -796,
+    "subida": 7.070106383198304,
+    "ejemplos": [
+     "Vigo",
+     "Mieres",
+     "Redondela"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 5-15",
+    "municipios": 382,
+    "electores": 915390,
+    "votantes_23": 649039,
+    "votantes_26": 724385,
+    "efecto_censo": 4715,
+    "subida": 7.715943797599478,
+    "ejemplos": [
+     "Cádiz",
+     "Ferrol",
+     "Arucas"
+    ]
+   },
+   {
+    "tramo": "Empate ±5",
+    "municipios": 667,
+    "electores": 3268277,
+    "votantes_23": 2253662,
+    "votantes_26": 2568332,
+    "efecto_censo": 42176,
+    "subida": 8.337528128307014,
+    "ejemplos": [
+     "Las Palmas de Gran Canaria",
+     "A Coruña",
+     "Leganés"
+    ]
+   },
+   {
+    "tramo": "Derecha 5-15",
+    "municipios": 985,
+    "electores": 6348614,
+    "votantes_23": 4454372,
+    "votantes_26": 5083867,
+    "efecto_censo": 90698,
+    "subida": 8.486846465350983,
+    "ejemplos": [
+     "València",
+     "Sevilla",
+     "Zaragoza"
+    ]
+   },
+   {
+    "tramo": "Derecha 15-30",
+    "municipios": 1810,
+    "electores": 12231783,
+    "votantes_23": 8522353,
+    "votantes_26": 9778169,
+    "efecto_censo": 212980,
+    "subida": 8.525628327651724,
+    "ejemplos": [
+     "Madrid",
+     "Málaga",
+     "Palma"
+    ]
+   },
+   {
+    "tramo": "Derecha +30",
+    "municipios": 2416,
+    "electores": 4602644,
+    "votantes_23": 3252157,
+    "votantes_26": 3725970,
+    "efecto_censo": 100086,
+    "subida": 8.119841127258754,
+    "ejemplos": [
+     "Murcia",
+     "Cartagena",
+     "Almería"
+    ]
+   }
+  ],
+  "paneles": {
+   "PSOE": [
+    {
+     "rango": [
+      0.0,
+      23.24455205811138
+     ],
+     "municipios": 1333,
+     "electores": 3244861,
+     "votantes_23": 2237767,
+     "votantes_26": 2614076,
+     "efecto_censo": 89862,
+     "subida": 8.82771873492757,
+     "ejemplos": [
+      "Málaga",
+      "Algeciras",
+      "Las Rozas de Madrid"
+     ]
+    },
+    {
+     "rango": [
+      23.246878001921228,
+      28.571428571428573
+     ],
+     "municipios": 1332,
+     "electores": 12318585,
+     "votantes_23": 8572697,
+     "votantes_26": 9895562,
+     "efecto_censo": 244253,
+     "subida": 8.755970898514054,
+     "ejemplos": [
+      "Madrid",
+      "València",
+      "Sevilla"
+     ]
+    },
+    {
+     "rango": [
+      28.571428571428573,
+      33.333333333333336
+     ],
+     "municipios": 1332,
+     "electores": 7301896,
+     "votantes_23": 5072126,
+     "votantes_26": 5784826,
+     "efecto_censo": 102593,
+     "subida": 8.355460093756973,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Gijón",
+      "A Coruña"
+     ]
+    },
+    {
+     "rango": [
+      33.333333333333336,
+      39.551308683007896
+     ],
+     "municipios": 1332,
+     "electores": 4006903,
+     "votantes_23": 2879753,
+     "votantes_26": 3198376,
+     "efecto_censo": 20996,
+     "subida": 7.42786524118022,
+     "ejemplos": [
+      "Valladolid",
+      "Vigo",
+      "Burgos"
+     ]
+    },
+    {
+     "rango": [
+      39.55613577023499,
+      83.33333333333333
+     ],
+     "municipios": 1332,
+     "electores": 1275906,
+     "votantes_23": 936463,
+     "votantes_26": 1011047,
+     "efecto_censo": -8850,
+     "subida": 6.539200413129931,
+     "ejemplos": [
+      "Melilla",
+      "Ponferrada",
+      "Torrelavega"
+     ]
+    }
+   ],
+   "SUMAR": [
+    {
+     "rango": [
+      0.0,
+      0.6730769230769231
+     ],
+     "municipios": 1333,
+     "electores": 577458,
+     "votantes_23": 421301,
+     "votantes_26": 451462,
+     "efecto_censo": -10339,
+     "subida": 7.013411290263171,
+     "ejemplos": [
+      "Ceuta",
+      "Melilla",
+      "Teruel"
+     ]
+    },
+    {
+     "rango": [
+      0.6741573033707865,
+      1.7142857142857142
+     ],
+     "municipios": 1332,
+     "electores": 2666530,
+     "votantes_23": 1902678,
+     "votantes_26": 2102492,
+     "efecto_censo": 3781,
+     "subida": 7.351598603978571,
+     "ejemplos": [
+      "Jerez de la Frontera",
+      "Algeciras",
+      "Ourense"
+     ]
+    },
+    {
+     "rango": [
+      1.7142857142857142,
+      2.9953917050691246
+     ],
+     "municipios": 1332,
+     "electores": 6459999,
+     "votantes_23": 4533289,
+     "votantes_26": 5140259,
+     "efecto_censo": 72927,
+     "subida": 8.2669280874756,
+     "ejemplos": [
+      "Vigo",
+      "A Coruña",
+      "Granada"
+     ]
+    },
+    {
+     "rango": [
+      2.997905078378964,
+      6.666666666666667
+     ],
+     "municipios": 1332,
+     "electores": 6629639,
+     "votantes_23": 4573529,
+     "votantes_26": 5282349,
+     "efecto_censo": 119575,
+     "subida": 8.888037540851467,
+     "ejemplos": [
+      "Sevilla",
+      "Málaga",
+      "Murcia"
+     ]
+    },
+    {
+     "rango": [
+      6.666666666666667,
+      81.9672131147541
+     ],
+     "municipios": 1332,
+     "electores": 11814525,
+     "votantes_23": 8268009,
+     "votantes_26": 9527325,
+     "efecto_censo": 264450,
+     "subida": 8.420705114262239,
+     "ejemplos": [
+      "Madrid",
+      "València",
+      "Zaragoza"
+     ]
+    }
+   ],
+   "PP": [
+    {
+     "rango": [
+      0.0,
+      31.401869158878505
+     ],
+     "municipios": 1333,
+     "electores": 4739437,
+     "votantes_23": 3132813,
+     "votantes_26": 3672072,
+     "efecto_censo": 93305,
+     "subida": 9.409427546707672,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Santa Cruz de Tenerife",
+      "Fuenlabrada"
+     ]
+    },
+    {
+     "rango": [
+      31.403508771929825,
+      36.69064748201439
+     ],
+     "municipios": 1332,
+     "electores": 8570601,
+     "votantes_23": 5920959,
+     "votantes_26": 6812454,
+     "efecto_censo": 145551,
+     "subida": 8.703524641708238,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Málaga"
+     ]
+    },
+    {
+     "rango": [
+      36.69429097605893,
+      41.94481530930129
+     ],
+     "municipios": 1332,
+     "electores": 10209233,
+     "votantes_23": 7216629,
+     "votantes_26": 8248395,
+     "efecto_censo": 178846,
+     "subida": 8.354395339582844,
+     "ejemplos": [
+      "Madrid",
+      "Zaragoza",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      41.95084778052963,
+      49.51456310679612
+     ],
+     "municipios": 1332,
+     "electores": 3730251,
+     "votantes_23": 2727929,
+     "votantes_26": 3031028,
+     "efecto_censo": 32392,
+     "subida": 7.257071969471229,
+     "ejemplos": [
+      "Murcia",
+      "Valladolid",
+      "Santander"
+     ]
+    },
+    {
+     "rango": [
+      49.53858236795602,
+      100.0
+     ],
+     "municipios": 1332,
+     "electores": 898629,
+     "votantes_23": 700476,
+     "votantes_26": 739938,
+     "efecto_censo": -4063,
+     "subida": 4.84350951784529,
+     "ejemplos": [
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón",
+      "Majadahonda"
+     ]
+    }
+   ],
+   "VOX": [
+    {
+     "rango": [
+      0.0,
+      12.244897959183673
+     ],
+     "municipios": 1333,
+     "electores": 2855436,
+     "votantes_23": 2089560,
+     "votantes_26": 2273946,
+     "efecto_censo": -4201,
+     "subida": 6.604481934226714,
+     "ejemplos": [
+      "Vigo",
+      "A Coruña",
+      "Cádiz"
+     ]
+    },
+    {
+     "rango": [
+      12.244897959183673,
+      16.41025641025641
+     ],
+     "municipios": 1332,
+     "electores": 6507057,
+     "votantes_23": 4690404,
+     "votantes_26": 5296191,
+     "efecto_censo": 74205,
+     "subida": 8.169318034185347,
+     "ejemplos": [
+      "Madrid",
+      "Sevilla",
+      "Valladolid"
+     ]
+    },
+    {
+     "rango": [
+      16.41025641025641,
+      19.545093890505157
+     ],
+     "municipios": 1332,
+     "electores": 7723991,
+     "votantes_23": 5458085,
+     "votantes_26": 6205646,
+     "efecto_censo": 116038,
+     "subida": 8.176116962154445,
+     "ejemplos": [
+      "València",
+      "Zaragoza",
+      "Las Palmas de Gran Canaria"
+     ]
+    },
+    {
+     "rango": [
+      19.549668874172184,
+      23.224261771747805
+     ],
+     "municipios": 1332,
+     "electores": 6688863,
+     "votantes_23": 4557522,
+     "votantes_26": 5277221,
+     "efecto_censo": 129292,
+     "subida": 8.82671888462948,
+     "ejemplos": [
+      "Málaga",
+      "Palma",
+      "Alicante/Alacant"
+     ]
+    },
+    {
+     "rango": [
+      23.243243243243242,
+      61.904761904761905
+     ],
+     "municipios": 1332,
+     "electores": 4372804,
+     "votantes_23": 2903235,
+     "votantes_26": 3450883,
+     "efecto_censo": 129862,
+     "subida": 9.55418222029677,
+     "ejemplos": [
+      "Murcia",
+      "Cartagena",
+      "Algeciras"
+     ]
+    }
+   ]
+  },
+  "dentro_provincia": [
+   7.584769126068391,
+   8.074875673680893,
+   8.224556484547508,
+   8.770964931410951,
+   9.011680431760439
+  ],
+  "cat_eus": {
+   "pct_votos_nuevos_inv": 0.0,
+   "pct_electores_inv": 0.0
+  },
+  "titulo": "La participación subió casi igual en todos los tramos de bloque; pero dentro de cada provincia subió más donde gana la derecha",
+  "titulo_votos": "Votaron 2,81 M de personas más que en 2023; 2,36 M donde gana la derecha, 0,13 M donde gana el bloque de investidura y 0,31 M donde empatan"
+ },
+ "2023_espana": {
+  "total": {
+   "municipios": 8130,
+   "electores": 35958826,
+   "votantes_23": 24744129,
+   "votantes_26": 28593848,
+   "efecto_censo": 576051,
+   "subida": 9.103935194428537,
+   "ejemplos": [
+    "Madrid",
+    "Barcelona",
+    "València"
+   ]
+  },
+  "tramos": [
+   {
+    "tramo": "Bloque de investidura +30",
+    "municipios": 1576,
+    "electores": 8003639,
+    "votantes_23": 5180094,
+    "votantes_26": 6231705,
+    "efecto_censo": 124051,
+    "subida": 11.589224730223503,
+    "ejemplos": [
+     "Barcelona",
+     "Bilbao",
+     "Vitoria-Gasteiz"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 15-30",
+    "municipios": 589,
+    "electores": 2456466,
+    "votantes_23": 1649339,
+    "votantes_26": 1902737,
+    "efecto_censo": 37768,
+    "subida": 8.77805939483407,
+    "ejemplos": [
+     "Vigo",
+     "Santa Cruz de Tenerife",
+     "Pamplona/Iruña"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 5-15",
+    "municipios": 659,
+    "electores": 3430476,
+    "votantes_23": 2387707,
+    "votantes_26": 2728287,
+    "efecto_censo": 48039,
+    "subida": 8.5276994479354,
+    "ejemplos": [
+     "Las Palmas de Gran Canaria",
+     "A Coruña",
+     "Fuenlabrada"
+    ]
+   },
+   {
+    "tramo": "Empate ±5",
+    "municipios": 952,
+    "electores": 5380532,
+    "votantes_23": 3816260,
+    "votantes_26": 4322797,
+    "efecto_censo": 66731,
+    "subida": 8.174023556033184,
+    "ejemplos": [
+     "València",
+     "Sevilla",
+     "Gijón"
+    ]
+   },
+   {
+    "tramo": "Derecha 5-15",
+    "municipios": 1096,
+    "electores": 8958966,
+    "votantes_23": 6279828,
+    "votantes_26": 7186118,
+    "efecto_censo": 148986,
+    "subida": 8.45303380694441,
+    "ejemplos": [
+     "Madrid",
+     "Zaragoza",
+     "Málaga"
+    ]
+   },
+   {
+    "tramo": "Derecha 15-30",
+    "municipios": 1558,
+    "electores": 5859965,
+    "votantes_23": 4090224,
+    "votantes_26": 4698425,
+    "efecto_censo": 113716,
+    "subida": 8.438364112536668,
+    "ejemplos": [
+     "Córdoba",
+     "Granada",
+     "Cartagena"
+    ]
+   },
+   {
+    "tramo": "Derecha +30",
+    "municipios": 1700,
+    "electores": 1868782,
+    "votantes_23": 1340677,
+    "votantes_26": 1523779,
+    "efecto_censo": 36594,
+    "subida": 7.8397755428977085,
+    "ejemplos": [
+     "Murcia",
+     "Las Rozas de Madrid",
+     "Pozuelo de Alarcón"
+    ]
+   }
+  ],
+  "paneles": {
+   "PSOE": [
+    {
+     "rango": [
+      0.0,
+      21.21212121212121
+     ],
+     "municipios": 1626,
+     "electores": 1413794,
+     "votantes_23": 1012901,
+     "votantes_26": 1159533,
+     "efecto_censo": 24680,
+     "subida": 8.625901629949217,
+     "ejemplos": [
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón",
+      "Getxo"
+     ]
+    },
+    {
+     "rango": [
+      21.21212121212121,
+      27.81954887218045
+     ],
+     "municipios": 1626,
+     "electores": 8620817,
+     "votantes_23": 5982098,
+     "votantes_26": 6944960,
+     "efecto_censo": 178716,
+     "subida": 9.095959301414036,
+     "ejemplos": [
+      "Madrid",
+      "Murcia",
+      "Bilbao"
+     ]
+    },
+    {
+     "rango": [
+      27.82185820322498,
+      32.930672268907564
+     ],
+     "municipios": 1626,
+     "electores": 10825729,
+     "votantes_23": 7400887,
+     "votantes_26": 8563080,
+     "efecto_censo": 200418,
+     "subida": 8.88415926549111,
+     "ejemplos": [
+      "València",
+      "Zaragoza",
+      "Málaga"
+     ]
+    },
+    {
+     "rango": [
+      32.93269230769231,
+      39.473684210526315
+     ],
+     "municipios": 1626,
+     "electores": 11572449,
+     "votantes_23": 7913069,
+     "votantes_26": 9149660,
+     "efecto_censo": 149582,
+     "subida": 9.39307282064461,
+     "ejemplos": [
+      "Barcelona",
+      "Sevilla",
+      "Las Palmas de Gran Canaria"
+     ]
+    },
+    {
+     "rango": [
+      39.473684210526315,
+      83.33333333333333
+     ],
+     "municipios": 1626,
+     "electores": 3526037,
+     "votantes_23": 2435174,
+     "votantes_26": 2776615,
+     "efecto_censo": 23886,
+     "subida": 9.006003988953992,
+     "ejemplos": [
+      "L'Hospitalet de Llobregat",
+      "Badalona",
+      "Santa Coloma de Gramenet"
+     ]
+    }
+   ],
+   "SUMAR": [
+    {
+     "rango": [
+      0.0,
+      3.521842194378598
+     ],
+     "municipios": 1626,
+     "electores": 712930,
+     "votantes_23": 533507,
+     "votantes_26": 566232,
+     "efecto_censo": -12020,
+     "subida": 6.2762463424279495,
+     "ejemplos": [
+      "Ceuta",
+      "Melilla",
+      "Soria"
+     ]
+    },
+    {
+     "rango": [
+      3.52260778128286,
+      5.945945945945946
+     ],
+     "municipios": 1626,
+     "electores": 2038631,
+     "votantes_23": 1504268,
+     "votantes_26": 1628150,
+     "efecto_censo": -5201,
+     "subida": 6.331846751156711,
+     "ejemplos": [
+      "León",
+      "Lugo",
+      "El Ejido"
+     ]
+    },
+    {
+     "rango": [
+      5.94679186228482,
+      8.692307692307692
+     ],
+     "municipios": 1626,
+     "electores": 4928142,
+     "votantes_23": 3503363,
+     "votantes_26": 3943631,
+     "efecto_censo": 50007,
+     "subida": 7.919019182043707,
+     "ejemplos": [
+      "Santander",
+      "Burgos",
+      "Albacete"
+     ]
+    },
+    {
+     "rango": [
+      8.695652173913043,
+      12.67605633802817
+     ],
+     "municipios": 1626,
+     "electores": 9466175,
+     "votantes_23": 6314661,
+     "votantes_26": 7425894,
+     "efecto_censo": 188087,
+     "subida": 9.752047649451423,
+     "ejemplos": [
+      "Murcia",
+      "Bilbao",
+      "Alicante/Alacant"
+     ]
+    },
+    {
+     "rango": [
+      12.682090831191088,
+      67.6923076923077
+     ],
+     "municipios": 1626,
+     "electores": 18812948,
+     "votantes_23": 12888330,
+     "votantes_26": 15029941,
+     "efecto_censo": 350761,
+     "subida": 9.519244328443799,
+     "ejemplos": [
+      "Madrid",
+      "Barcelona",
+      "València"
+     ]
+    }
+   ],
+   "PP": [
+    {
+     "rango": [
+      0.0,
+      24.324324324324323
+     ],
+     "municipios": 1626,
+     "electores": 8037276,
+     "votantes_23": 5180502,
+     "votantes_26": 6247280,
+     "efecto_censo": 130082,
+     "subida": 11.654395774334603,
+     "ejemplos": [
+      "Barcelona",
+      "Bilbao",
+      "Vitoria-Gasteiz"
+     ]
+    },
+    {
+     "rango": [
+      24.324324324324323,
+      34.73053892215569
+     ],
+     "municipios": 1626,
+     "electores": 7308872,
+     "votantes_23": 5005904,
+     "votantes_26": 5782129,
+     "efecto_censo": 129810,
+     "subida": 8.844247375799341,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Palma",
+      "Vigo"
+     ]
+    },
+    {
+     "rango": [
+      34.730642646804085,
+      40.706605222734254
+     ],
+     "municipios": 1626,
+     "electores": 10694252,
+     "votantes_23": 7420522,
+     "votantes_26": 8523158,
+     "efecto_censo": 184808,
+     "subida": 8.582443510553684,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Zaragoza"
+     ]
+    },
+    {
+     "rango": [
+      40.70796460176991,
+      48.59943977591036
+     ],
+     "municipios": 1626,
+     "electores": 8602353,
+     "votantes_23": 6143595,
+     "votantes_26": 6972885,
+     "efecto_censo": 129730,
+     "subida": 8.13219725597657,
+     "ejemplos": [
+      "Madrid",
+      "Murcia",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      48.63013698630137,
+      100.0
+     ],
+     "municipios": 1626,
+     "electores": 1316073,
+     "votantes_23": 993606,
+     "votantes_26": 1068396,
+     "efecto_censo": -969,
+     "subida": 5.7564588176613025,
+     "ejemplos": [
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón",
+      "Melilla"
+     ]
+    }
+   ],
+   "VOX": [
+    {
+     "rango": [
+      0.0,
+      5.660377358490566
+     ],
+     "municipios": 1626,
+     "electores": 5538003,
+     "votantes_23": 3787520,
+     "votantes_26": 4351014,
+     "efecto_censo": 46168,
+     "subida": 9.341388990535526,
+     "ejemplos": [
+      "Bilbao",
+      "Vigo",
+      "A Coruña"
+     ]
+    },
+    {
+     "rango": [
+      5.66651184393869,
+      10.365853658536585
+     ],
+     "municipios": 1626,
+     "electores": 5778274,
+     "votantes_23": 3855610,
+     "votantes_26": 4522135,
+     "efecto_censo": 70145,
+     "subida": 10.321082602758825,
+     "ejemplos": [
+      "Barcelona",
+      "L'Hospitalet de Llobregat",
+      "Terrassa"
+     ]
+    },
+    {
+     "rango": [
+      10.365853658536585,
+      13.88888888888889
+     ],
+     "municipios": 1626,
+     "electores": 9514060,
+     "votantes_23": 6699588,
+     "votantes_26": 7640218,
+     "efecto_censo": 126206,
+     "subida": 8.560214200766048,
+     "ejemplos": [
+      "Madrid",
+      "Sevilla",
+      "Las Palmas de Gran Canaria"
+     ]
+    },
+    {
+     "rango": [
+      13.88888888888889,
+      17.81506604784006
+     ],
+     "municipios": 1626,
+     "electores": 9892391,
+     "votantes_23": 6877476,
+     "votantes_26": 7908712,
+     "efecto_censo": 176122,
+     "subida": 8.6441597340018,
+     "ejemplos": [
+      "València",
+      "Zaragoza",
+      "Málaga"
+     ]
+    },
+    {
+     "rango": [
+      17.815758980301275,
+      100.0
+     ],
+     "municipios": 1626,
+     "electores": 5236098,
+     "votantes_23": 3523935,
+     "votantes_26": 4171769,
+     "efecto_censo": 158399,
+     "subida": 9.347331481829901,
+     "ejemplos": [
+      "Murcia",
+      "Cartagena",
+      "Almería"
+     ]
+    }
+   ]
+  },
+  "dentro_provincia": [
+   7.930287304459027,
+   8.2520098500384,
+   8.725753775056155,
+   9.56622671867442,
+   10.29882164213779
+  ],
+  "cat_eus": {
+   "pct_votos_nuevos_inv": 59.968558370285656,
+   "pct_electores_inv": 52.627712260559875
+  },
+  "titulo": "La participación subió más en los municipios más del bloque de investidura, sobre todo de Catalunya y Euskadi; pero dentro de cada provincia subió más donde gana la derecha",
+  "titulo_votos": "Votaron 3,85 M de personas más que en 2023; 1,70 M donde gana la derecha, 1,65 M donde gana el bloque de investidura (60 % en Catalunya y Euskadi) y 0,51 M donde empatan"
+ },
+ "2023_sin_cat_eus_nav": {
+  "total": {
+   "municipios": 6661,
+   "electores": 28148151,
+   "votantes_23": 19698806,
+   "votantes_26": 22503887,
+   "efecto_censo": 449612,
+   "subida": 8.368112867820521,
+   "ejemplos": [
+    "Madrid",
+    "València",
+    "Sevilla"
+   ]
+  },
+  "tramos": [
+   {
+    "tramo": "Bloque de investidura +30",
+    "municipios": 264,
+    "electores": 618644,
+    "votantes_23": 424743,
+    "votantes_26": 481259,
+    "efecto_censo": 5129,
+    "subida": 8.306429671794191,
+    "ejemplos": [
+     "San Cristóbal de La Laguna",
+     "La Orotava",
+     "Puerto Real"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 15-30",
+    "municipios": 524,
+    "electores": 2167047,
+    "votantes_23": 1454105,
+    "votantes_26": 1673509,
+    "efecto_censo": 33051,
+    "subida": 8.599401440048737,
+    "ejemplos": [
+     "Vigo",
+     "Santa Cruz de Tenerife",
+     "Santa Lucía de Tirajana"
+    ]
+   },
+   {
+    "tramo": "Bloque de investidura 5-15",
+    "municipios": 621,
+    "electores": 3377680,
+    "votantes_23": 2351138,
+    "votantes_26": 2685828,
+    "efecto_censo": 47255,
+    "subida": 8.509828127421981,
+    "ejemplos": [
+     "Las Palmas de Gran Canaria",
+     "A Coruña",
+     "Fuenlabrada"
+    ]
+   },
+   {
+    "tramo": "Empate ±5",
+    "municipios": 925,
+    "electores": 5344741,
+    "votantes_23": 3791436,
+    "votantes_26": 4293500,
+    "efecto_censo": 65919,
+    "subida": 8.160267119573284,
+    "ejemplos": [
+     "València",
+     "Sevilla",
+     "Gijón"
+    ]
+   },
+   {
+    "tramo": "Derecha 5-15",
+    "municipios": 1085,
+    "electores": 8918149,
+    "votantes_23": 6251560,
+    "votantes_26": 7153359,
+    "efecto_censo": 148254,
+    "subida": 8.449568424218256,
+    "ejemplos": [
+     "Madrid",
+     "Zaragoza",
+     "Málaga"
+    ]
+   },
+   {
+    "tramo": "Derecha 15-30",
+    "municipios": 1547,
+    "electores": 5857877,
+    "votantes_23": 4088602,
+    "votantes_26": 4696691,
+    "efecto_censo": 113776,
+    "subida": 8.438436362101198,
+    "ejemplos": [
+     "Córdoba",
+     "Granada",
+     "Cartagena"
+    ]
+   },
+   {
+    "tramo": "Derecha +30",
+    "municipios": 1695,
+    "electores": 1864013,
+    "votantes_23": 1337222,
+    "votantes_26": 1519741,
+    "efecto_censo": 36486,
+    "subida": 7.834358687349852,
+    "ejemplos": [
+     "Murcia",
+     "Las Rozas de Madrid",
+     "Pozuelo de Alarcón"
+    ]
+   }
+  ],
+  "paneles": {
+   "PSOE": [
+    {
+     "rango": [
+      0.0,
+      23.728813559322035
+     ],
+     "municipios": 1333,
+     "electores": 1635964,
+     "votantes_23": 1189071,
+     "votantes_26": 1349521,
+     "efecto_censo": 39947,
+     "subida": 7.365873092565678,
+     "ejemplos": [
+      "Murcia",
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón"
+     ]
+    },
+    {
+     "rango": [
+      23.728813559322035,
+      29.420731707317074
+     ],
+     "municipios": 1332,
+     "electores": 8003186,
+     "votantes_23": 5582868,
+     "votantes_26": 6451329,
+     "efecto_censo": 176749,
+     "subida": 8.64295624551572,
+     "ejemplos": [
+      "Madrid",
+      "Córdoba",
+      "Granada"
+     ]
+    },
+    {
+     "rango": [
+      29.42332896461337,
+      34.16842740718382
+     ],
+     "municipios": 1332,
+     "electores": 10606162,
+     "votantes_23": 7313662,
+     "votantes_26": 8408861,
+     "efecto_censo": 174198,
+     "subida": 8.683643115961859,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Zaragoza"
+     ]
+    },
+    {
+     "rango": [
+      34.183673469387756,
+      40.74074074074074
+     ],
+     "municipios": 1332,
+     "electores": 6091744,
+     "votantes_23": 4305578,
+     "votantes_26": 4861029,
+     "efecto_censo": 60954,
+     "subida": 8.117493071447601,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Valladolid",
+      "Vigo"
+     ]
+    },
+    {
+     "rango": [
+      40.74074074074074,
+      83.33333333333333
+     ],
+     "municipios": 1332,
+     "electores": 1811095,
+     "votantes_23": 1307627,
+     "votantes_26": 1433147,
+     "efecto_censo": -1749,
+     "subida": 7.02719906040945,
+     "ejemplos": [
+      "Ponferrada",
+      "Arrecife",
+      "Torrelavega"
+     ]
+    }
+   ],
+   "SUMAR": [
+    {
+     "rango": [
+      0.0,
+      3.1496062992125986
+     ],
+     "municipios": 1333,
+     "electores": 509598,
+     "votantes_23": 376802,
+     "votantes_26": 402539,
+     "efecto_censo": -8820,
+     "subida": 6.781181596678998,
+     "ejemplos": [
+      "Ceuta",
+      "Melilla",
+      "Bolaños de Calatrava"
+     ]
+    },
+    {
+     "rango": [
+      3.1496062992125986,
+      5.319148936170213
+     ],
+     "municipios": 1332,
+     "electores": 1443156,
+     "votantes_23": 1084293,
+     "votantes_26": 1155516,
+     "efecto_censo": -10226,
+     "subida": 5.643809648540731,
+     "ejemplos": [
+      "El Ejido",
+      "Ávila",
+      "Soria"
+     ]
+    },
+    {
+     "rango": [
+      5.319148936170213,
+      8.0
+     ],
+     "municipios": 1332,
+     "electores": 4062623,
+     "votantes_23": 2932769,
+     "votantes_26": 3264784,
+     "efecto_censo": 32032,
+     "subida": 7.383972928148341,
+     "ejemplos": [
+      "Santander",
+      "Burgos",
+      "Albacete"
+     ]
+    },
+    {
+     "rango": [
+      8.0,
+      12.36872812135356
+     ],
+     "municipios": 1332,
+     "electores": 7140605,
+     "votantes_23": 4883074,
+     "votantes_26": 5653711,
+     "efecto_censo": 141759,
+     "subida": 8.807063704669481,
+     "ejemplos": [
+      "Murcia",
+      "Valladolid",
+      "Elche/Elx"
+     ]
+    },
+    {
+     "rango": [
+      12.371134020618557,
+      67.6923076923077
+     ],
+     "municipios": 1332,
+     "electores": 14992169,
+     "votantes_23": 10421868,
+     "votantes_26": 12027337,
+     "efecto_censo": 292100,
+     "subida": 8.760369899003473,
+     "ejemplos": [
+      "Madrid",
+      "València",
+      "Sevilla"
+     ]
+    }
+   ],
+   "PP": [
+    {
+     "rango": [
+      0.0,
+      32.28438228438228
+     ],
+     "municipios": 1333,
+     "electores": 4627698,
+     "votantes_23": 3154328,
+     "votantes_26": 3647218,
+     "efecto_censo": 82537,
+     "subida": 8.867323410756045,
+     "ejemplos": [
+      "Las Palmas de Gran Canaria",
+      "Vigo",
+      "Fuenlabrada"
+     ]
+    },
+    {
+     "rango": [
+      32.28621291448517,
+      37.698139214334944
+     ],
+     "municipios": 1332,
+     "electores": 8727714,
+     "votantes_23": 6031555,
+     "votantes_26": 6941730,
+     "efecto_censo": 152589,
+     "subida": 8.680230981886695,
+     "ejemplos": [
+      "València",
+      "Sevilla",
+      "Zaragoza"
+     ]
+    },
+    {
+     "rango": [
+      37.704918032786885,
+      42.852125043905865
+     ],
+     "municipios": 1332,
+     "electores": 10272837,
+     "votantes_23": 7210809,
+     "votantes_26": 8255272,
+     "efecto_censo": 172146,
+     "subida": 8.491493967859798,
+     "ejemplos": [
+      "Madrid",
+      "Málaga",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      42.8539847002194,
+      50.61409179056238
+     ],
+     "municipios": 1332,
+     "electores": 3580615,
+     "votantes_23": 2573458,
+     "votantes_26": 2889425,
+     "efecto_censo": 44626,
+     "subida": 7.578047823454604,
+     "ejemplos": [
+      "Murcia",
+      "Granada",
+      "Santander"
+     ]
+    },
+    {
+     "rango": [
+      50.642373277271666,
+      100.0
+     ],
+     "municipios": 1332,
+     "electores": 939287,
+     "votantes_23": 728656,
+     "votantes_26": 770242,
+     "efecto_censo": -4462,
+     "subida": 4.902420789669215,
+     "ejemplos": [
+      "Las Rozas de Madrid",
+      "Pozuelo de Alarcón",
+      "Majadahonda"
+     ]
+    }
+   ],
+   "VOX": [
+    {
+     "rango": [
+      0.0,
+      8.571428571428571
+     ],
+     "municipios": 1333,
+     "electores": 3609805,
+     "votantes_23": 2562155,
+     "votantes_26": 2833805,
+     "efecto_censo": 15290,
+     "subida": 7.101772601704681,
+     "ejemplos": [
+      "Vigo",
+      "A Coruña",
+      "Santa Cruz de Tenerife"
+     ]
+    },
+    {
+     "rango": [
+      8.571428571428571,
+      12.275449101796408
+     ],
+     "municipios": 1332,
+     "electores": 2550950,
+     "votantes_23": 1848911,
+     "votantes_26": 2048012,
+     "efecto_censo": 13412,
+     "subida": 7.2791902532056145,
+     "ejemplos": [
+      "Leganés",
+      "Alcorcón",
+      "Logroño"
+     ]
+    },
+    {
+     "rango": [
+      12.279355333844974,
+      15.075376884422111
+     ],
+     "municipios": 1332,
+     "electores": 10458292,
+     "votantes_23": 7445174,
+     "votantes_26": 8458411,
+     "efecto_censo": 145874,
+     "subida": 8.293547998491634,
+     "ejemplos": [
+      "Madrid",
+      "València",
+      "Sevilla"
+     ]
+    },
+    {
+     "rango": [
+      15.075376884422111,
+      18.666666666666668
+     ],
+     "municipios": 1332,
+     "electores": 7407992,
+     "votantes_23": 5086587,
+     "votantes_26": 5885763,
+     "efecto_censo": 143032,
+     "subida": 8.85724793978817,
+     "ejemplos": [
+      "Málaga",
+      "Palma",
+      "Córdoba"
+     ]
+    },
+    {
+     "rango": [
+      18.67080745341615,
+      100.0
+     ],
+     "municipios": 1332,
+     "electores": 4121112,
+     "votantes_23": 2755979,
+     "votantes_26": 3277896,
+     "efecto_censo": 129355,
+     "subida": 9.525637750670779,
+     "ejemplos": [
+      "Murcia",
+      "Cartagena",
+      "Algeciras"
+     ]
+    }
+   ]
+  },
+  "dentro_provincia": [
+   7.819799154651863,
+   8.057075310254236,
+   8.31257532750299,
+   8.752905305933655,
+   8.823021932019948
+  ],
+  "cat_eus": {
+   "pct_votos_nuevos_inv": 0.0,
+   "pct_electores_inv": 0.0
+  },
+  "titulo": "La participación subió casi igual en todos los tramos de bloque; pero dentro de cada provincia subió más donde gana la derecha",
+  "titulo_votos": "Votaron 2,81 M de personas más que en 2023; 1,69 M donde gana la derecha, 0,61 M donde gana el bloque de investidura y 0,50 M donde empatan"
+ }
+}

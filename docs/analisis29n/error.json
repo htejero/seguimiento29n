@@ -1,0 +1,253 @@
+{
+ "filas": [
+  {
+   "k": "DER",
+   "nombre": "Derecha",
+   "color": "#1F5FBF",
+   "bloque": true,
+   "encuesta": 51.1,
+   "resultado": 50.69,
+   "error": -0.41
+  },
+  {
+   "k": "INV",
+   "nombre": "Bloque de investidura",
+   "color": "#9B1F45",
+   "bloque": true,
+   "encuesta": 46.23,
+   "resultado": 46.32,
+   "error": 0.09
+  },
+  {
+   "k": "PP",
+   "nombre": "PP (con UPN)",
+   "color": "#1D84CE",
+   "bloque": false,
+   "encuesta": 31.23,
+   "resultado": 32.95,
+   "error": 1.72
+  },
+  {
+   "k": "ERC",
+   "nombre": "ERC",
+   "color": "#E09A00",
+   "bloque": false,
+   "encuesta": 2.65,
+   "resultado": 3.0,
+   "error": 0.35
+  },
+  {
+   "k": "BILDU",
+   "nombre": "Bildu",
+   "color": "#00B59D",
+   "bloque": false,
+   "encuesta": 1.49,
+   "resultado": 1.82,
+   "error": 0.33
+  },
+  {
+   "k": "JUNTS",
+   "nombre": "Junts",
+   "color": "#16A3B8",
+   "bloque": false,
+   "encuesta": 1.25,
+   "resultado": 1.52,
+   "error": 0.27
+  },
+  {
+   "k": "ADEAND",
+   "nombre": "Adelante",
+   "color": "#24C87F",
+   "bloque": false,
+   "encuesta": 1.81,
+   "resultado": 1.91,
+   "error": 0.1
+  },
+  {
+   "k": "BNG",
+   "nombre": "BNG",
+   "color": "#8EC3EC",
+   "bloque": false,
+   "encuesta": 0.92,
+   "resultado": 1.01,
+   "error": 0.09
+  },
+  {
+   "k": "PNV",
+   "nombre": "PNV",
+   "color": "#1B6B3A",
+   "bloque": false,
+   "encuesta": 0.84,
+   "resultado": 0.91,
+   "error": 0.07
+  },
+  {
+   "k": "CC",
+   "nombre": "CC",
+   "color": "#D4AC00",
+   "bloque": false,
+   "encuesta": 0.39,
+   "resultado": 0.46,
+   "error": 0.07
+  },
+  {
+   "k": "PSOE",
+   "nombre": "PSOE",
+   "color": "#D8231F",
+   "bloque": false,
+   "encuesta": 28.92,
+   "resultado": 28.88,
+   "error": -0.04
+  },
+  {
+   "k": "SALF",
+   "nombre": "SALF",
+   "color": "#666666",
+   "bloque": false,
+   "encuesta": 1.85,
+   "resultado": 1.64,
+   "error": -0.21
+  },
+  {
+   "k": "SUMAR",
+   "nombre": "FA y Compromís",
+   "color": "#EF4F23",
+   "bloque": false,
+   "encuesta": 6.87,
+   "resultado": 6.47,
+   "error": -0.4
+  },
+  {
+   "k": "PODEMOS",
+   "nombre": "Podemos",
+   "color": "#7A3FA3",
+   "bloque": false,
+   "encuesta": 1.09,
+   "resultado": 0.32,
+   "error": -0.77
+  },
+  {
+   "k": "VOX",
+   "nombre": "Vox",
+   "color": "#3E9B1E",
+   "bloque": false,
+   "encuesta": 18.02,
+   "resultado": 16.1,
+   "error": -1.92
+  }
+ ],
+ "error_medio": 0.49,
+ "empresas": 26,
+ "escanos": {
+  "filas": [
+   {
+    "k": "DER",
+    "nombre": "Derecha",
+    "color": "#1F5FBF",
+    "bloque": true,
+    "encuesta": 190,
+    "media": 190.4,
+    "resultado": 186,
+    "error": -4
+   },
+   {
+    "k": "INV",
+    "nombre": "Bloque de investidura",
+    "color": "#9B1F45",
+    "bloque": true,
+    "encuesta": 160,
+    "media": 160.2,
+    "resultado": 164,
+    "error": 4
+   },
+   {
+    "k": "PP",
+    "nombre": "PP (con UPN)",
+    "color": "#1D84CE",
+    "bloque": false,
+    "encuesta": 130,
+    "media": 129.8,
+    "resultado": 134,
+    "error": 4
+   },
+   {
+    "k": "SUMAR",
+    "nombre": "FA y Compromís",
+    "color": "#EF4F23",
+    "bloque": false,
+    "encuesta": 11,
+    "media": 11.4,
+    "resultado": 13,
+    "error": 2
+   },
+   {
+    "k": "ERC",
+    "nombre": "ERC",
+    "color": "#E09A00",
+    "bloque": false,
+    "encuesta": 10,
+    "media": 10.2,
+    "resultado": 11,
+    "error": 1
+   },
+   {
+    "k": "BNG",
+    "nombre": "BNG",
+    "color": "#8EC3EC",
+    "bloque": false,
+    "encuesta": 2,
+    "media": 2.1,
+    "resultado": 3,
+    "error": 1
+   },
+   {
+    "k": "CC",
+    "nombre": "CC",
+    "color": "#D4AC00",
+    "bloque": false,
+    "encuesta": 1,
+    "media": 1.0,
+    "resultado": 2,
+    "error": 1
+   },
+   {
+    "k": "PSOE",
+    "nombre": "PSOE",
+    "color": "#D8231F",
+    "bloque": false,
+    "encuesta": 117,
+    "media": 116.5,
+    "resultado": 116,
+    "error": -1
+   },
+   {
+    "k": "PNV",
+    "nombre": "PNV",
+    "color": "#1B6B3A",
+    "bloque": false,
+    "encuesta": 4,
+    "media": 3.5,
+    "resultado": 3,
+    "error": -1
+   },
+   {
+    "k": "VOX",
+    "nombre": "Vox",
+    "color": "#3E9B1E",
+    "bloque": false,
+    "encuesta": 61,
+    "media": 60.5,
+    "resultado": 52,
+    "error": -9
+   }
+  ],
+  "sin_error": [
+   "Bildu",
+   "Junts",
+   "Adelante",
+   "Podemos",
+   "SALF"
+  ],
+  "empresas": 22
+ }
+}
