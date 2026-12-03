@@ -552,11 +552,14 @@ footer .cred{margin:10px 0 0}
   <h2 data-txt="sumarvoto.titulo" id="su-h">El voto de Sumar se territorializa: se queda donde lidera una fuerza territorial, va a los soberanistas donde compiten y al PSOE en las provincias pequeñas</h2>
   <p class="h2b" id="sv-h2">Voto de Sumar (con NC) en 2023 según lo que votó en 2026: encuestas (CIS y 40dB) e inferencia ecológica por sección censal</p>
   <div class="ctrl">
-    <div class="dl"><button class="btn dlb" id="dl-sv" type="button" hidden>Descargar el reparto</button><button class="btn dlb" id="dl-svm" type="button" hidden>Descargar los mapas</button><span class="msg" id="msg-sv" role="status"></span></div>
+    <div class="dl"><button class="btn dlb" id="dl-sv" type="button" hidden>Descargar el reparto</button><span class="msg" id="msg-sv" role="status"></span></div>
   </div>
   <div class="gley" id="sv-ley"></div>
   <div id="sv-g"><p class="nota">Cargando…</p></div>
   <h3 class="mtit" data-txt="sumarvoto.mapas" id="sv-mh">Dónde se quedó en el Frente Amplio, dónde fue al PSOE y dónde a los soberanistas el voto de Sumar de 2023</h3>
+  <div class="ctrl">
+    <div class="dl"><button class="btn dlb" id="dl-svm" type="button" hidden>Descargar los mapas</button><span class="msg" id="msg-svm" role="status"></span></div>
+  </div>
   <div class="sv-mapas" id="sv-m"></div>
   <p class="lemas" id="sv-l"></p>
   <div class="lede pol pold" data-txt="sumarvoto.explicacion" hidden></div>
@@ -2758,7 +2761,7 @@ $("dl-error").onclick = e => guardar(e.currentTarget, "msg-error", () => blobs.e
 $("dl-error-esc").onclick = e => guardar(e.currentTarget, "msg-error-esc", () => blobs.error_escanos, IMGS.error_escanos);
 $("dl-od").onclick = e => guardar(e.currentTarget, "msg-od", odPNG, "11_origen_votos_derecha.png");
 $("dl-sv").onclick = e => guardar(e.currentTarget, "msg-sv", svPNG, "8_voto_sumar_reparto.png");
-$("dl-svm").onclick = e => guardar(e.currentTarget, "msg-sv", svMapasPNG, "8_voto_sumar_mapas.png");
+$("dl-svm").onclick = e => guardar(e.currentTarget, "msg-svm", svMapasPNG, "8_voto_sumar_mapas.png");
 $("dl-un").onclick = e => guardar(e.currentTarget, "msg-un", unidadPNG, `9_unidad_de_listas_${unV}${unA ? "_con_junts_cc" : ""}${unS ? "_salf_a_vox" : ""}.png`);
 for (const r of ["bloque", "partido"]) $("td-" + r).onclick = () => { trR = r; pulsado(["td-bloque", "td-partido"], "td-" + r); if (MI) trIdeologia(); };
 for (const u of ["pct", "votos"]) $("tu-" + u).onclick = () => { trU = u; pulsado(["tu-pct", "tu-votos"], "tu-" + u); if (MI) trIdeologia(); };
