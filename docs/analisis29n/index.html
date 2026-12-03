@@ -1653,14 +1653,13 @@ function svLemas() {
 function sumarVoto() {
   const S = TW.sumar;
   $("sv-ley").innerHTML = TW.destinos.map(d => `<span><i style="background:${d.c}"></i>${esc(d.n)}</span>`).join("");
-  let h = `<h3 class="od-grupo">España</h3>` + TW_F.map(f => `<div class="sv-l" data-sv="es:${f}"><span class="od-f">${TW_FN[f]}</span>${svBarra(S.espana[f])}<span class="sv-n"></span></div>`).join("");
+  let h = `<h3 class="od-grupo">España</h3>` + TW_F.map(f => `<div class="sv-l" data-sv="es|${f}"><span class="od-f">${TW_FN[f]}</span>${svBarra(S.espana[f])}<span class="sv-n"></span></div>`).join("");
   h += `<h3 class="od-grupo">Por zona y tamaño de provincia <small>(secciones censales; a la derecha, votos de Sumar en 2023)</small></h3>`;
   for (const z of Object.keys(TW.zonas)) {
     const [zn, zd] = TW.zonas[z];
-    h += `<div class="sv-zona"><h4>${esc(zn)}<small>${esc(zd)}</small></h4>` + ["todas", ...Object.keys(TW.tams)].map(t => {
-      const c = svQ(z, t); if (!c) return "";
-      return `<div class="sv-l${t === "todas" ? " sv-tot" : ""}" data-sv="${z}:${t}"><span class="od-f">${t === "todas" ? "Todas" : TW.tams[t][1]}</span>${svBarra(c.pct)}<span class="sv-n">${twMil(c.sumar23)}</span></div>`;
-    }).join("") + `</div>`;
+    h += `<div class="sv-zona"><h4>${esc(zn)}<small>${esc(zd)}</small></h4>` + S.cuadricula.filter(c => c.zona === z).map(c =>   // filas en el orden de los datos (Barcelona aparte, REQ-9)
+      `<div class="sv-l${c.tam === "todas" ? " sv-tot" : ""}" data-sv="${z}|${c.tam}"><span class="od-f">${esc(c.et)}</span>${svBarra(c.pct)}<span class="sv-n">${twMil(c.sumar23)}</span></div>`
+    ).join("") + `</div>`;
   }
   $("sv-g").innerHTML = h;
   $("sv-l").innerHTML = svLemas().map(esc).join("<br>");
@@ -1682,10 +1681,12 @@ function svMapas() {
       + `</svg><div class="sv-esc">0 %<span style="background:linear-gradient(90deg,var(--land),${col})"></span>${SV_MAX} % o más</div></figure>`;
   }).join("");
 }
+// el FA se presentó como Compromís en la Comunitat Valenciana y como UPC en Canarias: solo allí se nombran (REQ-10)
+const svNomDest = (d, p) => d.k !== "FA" ? d.n : p.ccaa === "Comunitat Valenciana" ? "Frente Amplio (Compromís)" : p.ccaa === "Canarias" ? "Frente Amplio (UPC)" : "Frente Amplio";
 function svFicha(p) {
   return `<b>${esc(p.n)}</b> · ${p.escanos} escaños<div class="cmp">${esc(TW.zonas[p.zona][0])}</div>`
     + `<div>Voto de Sumar en 2023: <b>${twMil(p.sumar23)}</b>. En 2026:</div><div>`
-    + TW.destinos.map(d => `<span class="sw" style="background:${d.c}"></span>${esc(d.n)}: ${fmt(p.pct[d.k], 0)} %`).join("<br>") + `</div>`;
+    + TW.destinos.map(d => `<span class="sw" style="background:${d.c}"></span>${esc(svNomDest(d, p))}: ${fmt(p.pct[d.k], 0)} %`).join("<br>") + `</div>`;
 }
 $("sv-m").addEventListener("pointermove", ev => {
   const el = ev.target.closest && ev.target.closest("[data-sp]");
@@ -1700,13 +1701,13 @@ $("sv-g").addEventListener("pointermove", ev => {
   document.querySelectorAll("#sv-g .on").forEach(x => x !== el && x.classList.remove("on"));
   if (!el || !TW) { btip.hidden = true; return; }
   el.classList.add("on");
-  const [z, t] = el.dataset.sv.split(":"), es = z === "es", c = es ? {pct: TW.sumar.espana[t]} : svQ(z, t);
-  twTip(ev, `<b>${es ? `España · ${TW_FN[t]}` : `${esc(TW.zonas[z][0])} · ${t === "todas" ? "todas las provincias" : esc(TW.tams[t][0])}`}</b>`
+  const [z, t] = el.dataset.sv.split("|"), es = z === "es", c = es ? {pct: TW.sumar.espana[t]} : svQ(z, t);
+  twTip(ev, `<b>${es ? `España · ${TW_FN[t]}` : `${esc(TW.zonas[z][0])} · ${t === "todas" ? "todas las provincias" : esc(c.et)}`}</b>`
     + (c.sumar23 ? `<div class="cmp">Voto de Sumar en 2023: ${twMil(c.sumar23)}${c.provs ? ` (${esc(c.provs.join(", "))})` : ""}</div>` : "")
     + `<div>${TW.destinos.map(d => `<span class="sw" style="background:${d.c}"></span>${esc(d.n)}: ${fmt(c.pct[d.k], 0)} %`).join("<br>")}</div>`);
 });
 for (const id of ["sv-m", "sv-g"]) $(id).addEventListener("pointerleave", () => { btip.hidden = true; document.querySelectorAll(`#${id} .on`).forEach(x => x.classList.remove("on")); });
-fetch("transferencias.json?v=988f5e9177").then(r => r.json()).then(d => {
+fetch("transferencias.json?v=d7883b58ef").then(r => r.json()).then(d => {
   TW = d; origenDerecha(); sumarVoto();
   window.__tw = () => ({TW, odPNG, svPNG, svMapasPNG});   // para las pruebas automáticas
 }).catch(() => { $("od-g").innerHTML = $("sv-g").innerHTML = '<p class="nota">No se han podido cargar los datos.</p>'; });
@@ -1752,20 +1753,21 @@ function odPNG() {
   return miPie(L, `Votos a PP (con UPN), Vox y SALF en 2026 según el voto de 2023; % de los electores de 2023 de cada origen. Encuestas: recuerdo de voto (CIS 3584, 7-30 oct.; 40dB, 10-21 nov. 2026), ponderadas al resultado del 29N y al voto del 23J. Secciones censales: inferencia ecológica nslphom (Pavía y Romero) por provincia y comunidad, con los resultados por sección de elDiario.es.`);
 }
 function svPNG() {
-  const L = miLienzo(), {x, T} = L, S = TW.sumar;
+  const L = miLienzo(), {x, T, parte} = L, S = TW.sumar;
   let y = twCabecera(L, "sumarvoto.titulo", "Adónde fue el voto de Sumar", $("sv-h2").textContent);
   y = twLeyenda(L, y, TW.destinos.map(d => [d.n, d.c]));
   // filas que llenan el alto: 3 de España y 4 por zona, más 5 títulos (22-30 px) y los lemas
-  const nz = Object.keys(TW.zonas).length, rh = Math.max(25, Math.min(48, (1350 - 96 - 130 - y - 28 - 40 - nz * 30) / (3 + 4 * nz))), bh = rh - 6;
+  const nz = Object.keys(TW.zonas).length, rh = Math.max(25, Math.min(48, (1350 - 96 - 130 - y - 28 - 40 - nz * 30) / (3 + S.cuadricula.length))), bh = rh - 6;
   const barra = (yy, p, h) => { let bx = 196; for (const d of TW.destinos) { const w = 828 * p[d.k] / 100; x.fillStyle = d.c; x.fillRect(bx, yy, w, h); if (p[d.k] >= 7) T(`${fmt(p[d.k], 0)} %`, bx + 4, yy + (h - 12) / 2, 12, 700, svClaro(d.k) ? "#111" : "#fff"); bx += w; } };
   T("España", 56, y, 17, 800); y += 28;
   for (const f of TW_F) { T(TW_FN[f], 56, y + (bh - 13) / 2, 13, 400, "#444"); barra(y, S.espana[f], bh); y += rh; }
   y += 10; T("Por zona y tamaño de provincia (secciones censales)", 56, y, 17, 800); y += 30;
   for (const z of Object.keys(TW.zonas)) {
     T(TW.zonas[z][0], 56, y, 15, 800); y += 22;
-    for (const t of ["todas", ...Object.keys(TW.tams)]) {
-      const c = svQ(z, t); if (!c) continue;
-      T(t === "todas" ? "Todas" : TW.tams[t][1], 56, y + (bh - 13) / 2, 13, t === "todas" ? 800 : 400, t === "todas" ? "#111" : "#444"); barra(y, c.pct, bh); y += rh;
+    for (const c of S.cuadricula.filter(c => c.zona === z)) {
+      const tot = c.tam === "todas";
+      const ls = parte(c.et, 132, 13, tot ? 800 : 400);   // etiquetas largas («Grandes: Málaga y Sevilla»), en dos líneas
+      ls.forEach((l, i) => T(l, 56, y + (bh - 13) / 2 + (i - (ls.length - 1) / 2) * 15, 13, tot ? 800 : 400, tot ? "#111" : "#444")); barra(y, c.pct, bh); y += rh;
     }
     y += 8;
   }

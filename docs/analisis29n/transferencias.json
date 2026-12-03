@@ -258,194 +258,8 @@
   "cuadricula": [
    {
     "zona": "encabeza",
-    "tam": "grandes",
-    "provs": [
-     "Alicante / Alacant",
-     "Madrid",
-     "Valencia / València"
-    ],
-    "sumar23": 875753,
-    "pct": {
-     "FA": 75.22,
-     "PSOE": 5.29,
-     "SOB": 0.0,
-     "DER": 5.16,
-     "ABST": 5.56,
-     "OTROS": 8.77
-    }
-   },
-   {
-    "zona": "encabeza",
-    "tam": "medianas",
-    "provs": [
-     "Illes Balears",
-     "Zaragoza"
-    ],
-    "sumar23": 148410,
-    "pct": {
-     "FA": 73.46,
-     "PSOE": 8.32,
-     "SOB": 0.0,
-     "DER": 9.86,
-     "ABST": 4.82,
-     "OTROS": 3.54
-    }
-   },
-   {
-    "zona": "encabeza",
-    "tam": "pequenas",
-    "provs": [
-     "Castellón / Castelló",
-     "Huesca",
-     "Teruel"
-    ],
-    "sumar23": 60050,
-    "pct": {
-     "FA": 60.27,
-     "PSOE": 19.89,
-     "SOB": 0.0,
-     "DER": 6.78,
-     "ABST": 7.1,
-     "OTROS": 5.96
-    }
-   },
-   {
-    "zona": "resto",
-    "tam": "grandes",
-    "provs": [
-     "Murcia"
-    ],
-    "sumar23": 69279,
-    "pct": {
-     "FA": 30.59,
-     "PSOE": 28.81,
-     "SOB": 0.0,
-     "DER": 27.05,
-     "ABST": 5.09,
-     "OTROS": 8.46
-    }
-   },
-   {
-    "zona": "resto",
-    "tam": "medianas",
-    "provs": [
-     "Asturias",
-     "Las Palmas",
-     "Santa Cruz de Tenerife",
-     "Toledo"
-    ],
-    "sumar23": 263818,
-    "pct": {
-     "FA": 41.96,
-     "PSOE": 20.98,
-     "SOB": 0.0,
-     "DER": 17.67,
-     "ABST": 1.65,
-     "OTROS": 17.75
-    }
-   },
-   {
-    "zona": "resto",
-    "tam": "pequenas",
-    "provs": [
-     "Albacete",
-     "Badajoz",
-     "Burgos",
-     "Cantabria",
-     "Ceuta",
-     "Ciudad Real",
-     "Cuenca",
-     "Cáceres",
-     "Guadalajara",
-     "La Rioja",
-     "León",
-     "Melilla",
-     "Palencia",
-     "Salamanca",
-     "Segovia",
-     "Soria",
-     "Valladolid",
-     "Zamora",
-     "Ávila"
-    ],
-    "sumar23": 226724,
-    "pct": {
-     "FA": 16.46,
-     "PSOE": 51.07,
-     "SOB": 0.0,
-     "DER": 21.36,
-     "ABST": 2.18,
-     "OTROS": 8.93
-    }
-   },
-   {
-    "zona": "compite",
-    "tam": "grandes",
-    "provs": [
-     "Barcelona",
-     "Málaga",
-     "Sevilla"
-    ],
-    "sumar23": 635484,
-    "pct": {
-     "FA": 41.58,
-     "PSOE": 5.18,
-     "SOB": 35.11,
-     "DER": 9.36,
-     "ABST": 3.58,
-     "OTROS": 5.2
-    }
-   },
-   {
-    "zona": "compite",
-    "tam": "medianas",
-    "provs": [
-     "A Coruña",
-     "Almería",
-     "Bizkaia",
-     "Cádiz",
-     "Córdoba",
-     "Gipuzkoa",
-     "Girona",
-     "Granada",
-     "Pontevedra",
-     "Tarragona"
-    ],
-    "sumar23": 543548,
-    "pct": {
-     "FA": 15.96,
-     "PSOE": 20.44,
-     "SOB": 42.4,
-     "DER": 10.99,
-     "ABST": 3.89,
-     "OTROS": 6.32
-    }
-   },
-   {
-    "zona": "compite",
-    "tam": "pequenas",
-    "provs": [
-     "Araba / Álava",
-     "Huelva",
-     "Jaén",
-     "Lleida",
-     "Lugo",
-     "Navarra",
-     "Ourense"
-    ],
-    "sumar23": 148669,
-    "pct": {
-     "FA": 14.69,
-     "PSOE": 28.24,
-     "SOB": 32.98,
-     "DER": 12.81,
-     "ABST": 3.23,
-     "OTROS": 8.05
-    }
-   },
-   {
-    "zona": "encabeza",
     "tam": "todas",
+    "et": "Todas",
     "provs": [
      "Alicante / Alacant",
      "Castellón / Castelló",
@@ -467,8 +281,65 @@
     }
    },
    {
+    "zona": "encabeza",
+    "tam": "grandes",
+    "et": "Grandes",
+    "provs": [
+     "Alicante / Alacant",
+     "Madrid",
+     "Valencia / València"
+    ],
+    "sumar23": 875753,
+    "pct": {
+     "FA": 75.22,
+     "PSOE": 5.29,
+     "SOB": 0.0,
+     "DER": 5.16,
+     "ABST": 5.56,
+     "OTROS": 8.77
+    }
+   },
+   {
+    "zona": "encabeza",
+    "tam": "medianas",
+    "et": "Medianas",
+    "provs": [
+     "Illes Balears",
+     "Zaragoza"
+    ],
+    "sumar23": 148410,
+    "pct": {
+     "FA": 73.46,
+     "PSOE": 8.32,
+     "SOB": 0.0,
+     "DER": 9.86,
+     "ABST": 4.82,
+     "OTROS": 3.54
+    }
+   },
+   {
+    "zona": "encabeza",
+    "tam": "pequenas",
+    "et": "Pequeñas",
+    "provs": [
+     "Castellón / Castelló",
+     "Huesca",
+     "Teruel"
+    ],
+    "sumar23": 60050,
+    "pct": {
+     "FA": 60.27,
+     "PSOE": 19.89,
+     "SOB": 0.0,
+     "DER": 6.78,
+     "ABST": 7.1,
+     "OTROS": 5.96
+    }
+   },
+   {
     "zona": "resto",
     "tam": "todas",
+    "et": "Todas",
     "provs": [
      "Albacete",
      "Asturias",
@@ -506,8 +377,81 @@
     }
    },
    {
+    "zona": "resto",
+    "tam": "grandes",
+    "et": "Grandes",
+    "provs": [
+     "Murcia"
+    ],
+    "sumar23": 69279,
+    "pct": {
+     "FA": 30.59,
+     "PSOE": 28.81,
+     "SOB": 0.0,
+     "DER": 27.05,
+     "ABST": 5.09,
+     "OTROS": 8.46
+    }
+   },
+   {
+    "zona": "resto",
+    "tam": "medianas",
+    "et": "Medianas",
+    "provs": [
+     "Asturias",
+     "Las Palmas",
+     "Santa Cruz de Tenerife",
+     "Toledo"
+    ],
+    "sumar23": 263818,
+    "pct": {
+     "FA": 41.96,
+     "PSOE": 20.98,
+     "SOB": 0.0,
+     "DER": 17.67,
+     "ABST": 1.65,
+     "OTROS": 17.75
+    }
+   },
+   {
+    "zona": "resto",
+    "tam": "pequenas",
+    "et": "Pequeñas",
+    "provs": [
+     "Albacete",
+     "Badajoz",
+     "Burgos",
+     "Cantabria",
+     "Ceuta",
+     "Ciudad Real",
+     "Cuenca",
+     "Cáceres",
+     "Guadalajara",
+     "La Rioja",
+     "León",
+     "Melilla",
+     "Palencia",
+     "Salamanca",
+     "Segovia",
+     "Soria",
+     "Valladolid",
+     "Zamora",
+     "Ávila"
+    ],
+    "sumar23": 226724,
+    "pct": {
+     "FA": 16.46,
+     "PSOE": 51.07,
+     "SOB": 0.0,
+     "DER": 21.36,
+     "ABST": 2.18,
+     "OTROS": 8.93
+    }
+   },
+   {
     "zona": "compite",
     "tam": "todas",
+    "et": "Todas",
     "provs": [
      "A Coruña",
      "Almería",
@@ -538,6 +482,90 @@
      "DER": 10.41,
      "ABST": 3.67,
      "OTROS": 5.98
+    }
+   },
+   {
+    "zona": "compite",
+    "tam": "grandes:Barcelona",
+    "et": "Grandes: Barcelona",
+    "provs": [
+     "Barcelona"
+    ],
+    "sumar23": 397791,
+    "pct": {
+     "FA": 55.09,
+     "PSOE": 3.61,
+     "SOB": 25.53,
+     "DER": 8.28,
+     "ABST": 3.52,
+     "OTROS": 3.97
+    }
+   },
+   {
+    "zona": "compite",
+    "tam": "grandes:Málaga y Sevilla",
+    "et": "Grandes: Málaga y Sevilla",
+    "provs": [
+     "Málaga",
+     "Sevilla"
+    ],
+    "sumar23": 237693,
+    "pct": {
+     "FA": 18.97,
+     "PSOE": 7.8,
+     "SOB": 51.14,
+     "DER": 11.16,
+     "ABST": 3.67,
+     "OTROS": 7.25
+    }
+   },
+   {
+    "zona": "compite",
+    "tam": "medianas",
+    "et": "Medianas",
+    "provs": [
+     "A Coruña",
+     "Almería",
+     "Bizkaia",
+     "Cádiz",
+     "Córdoba",
+     "Gipuzkoa",
+     "Girona",
+     "Granada",
+     "Pontevedra",
+     "Tarragona"
+    ],
+    "sumar23": 543548,
+    "pct": {
+     "FA": 15.96,
+     "PSOE": 20.44,
+     "SOB": 42.4,
+     "DER": 10.99,
+     "ABST": 3.89,
+     "OTROS": 6.32
+    }
+   },
+   {
+    "zona": "compite",
+    "tam": "pequenas",
+    "et": "Pequeñas",
+    "provs": [
+     "Araba / Álava",
+     "Huelva",
+     "Jaén",
+     "Lleida",
+     "Lugo",
+     "Navarra",
+     "Ourense"
+    ],
+    "sumar23": 148669,
+    "pct": {
+     "FA": 14.69,
+     "PSOE": 28.24,
+     "SOB": 32.98,
+     "DER": 12.81,
+     "ABST": 3.23,
+     "OTROS": 8.05
     }
    }
   ],
