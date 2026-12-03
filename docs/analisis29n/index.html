@@ -1641,11 +1641,12 @@ function odLemas() {
   const [a1, b1] = twRango(r("INV")), [a2, b2] = twRango(r("PSOE")), [a3, b3] = twRango(r("ABST"));
   const n = odM === "neto";
   if (n) {   // REQ-12: cuánto va al PP y a Vox desde la investidura y, con la abstención, quién saca más en cada fuente
-    const i = r("INV"), a = r("ABST"), rg = k => { const v = TW_F.map(f => i[f].neto[k]); return `entre ${fmt(Math.min(...v) / 1e6, 2)} y ${fmt(Math.max(...v) / 1e6, 2)}`; };
+    const i = r("INV"), a = r("ABST"), m = v => fmt(v / 1e6, 2);
+    const enc = k => { const v = ["cis", "40db"].map(f => i[f].neto[k]), lo = m(Math.min(...v)), hi = m(Math.max(...v)); return lo === hi ? lo : `entre ${lo} y ${hi}`; };
     const gana = f => a[f].neto.pp >= a[f].neto.vox ? "el PP" : "Vox", fs = TW_F.map(f => [f, gana(f)]);
     const ab = [...new Set(fs.map(([, g]) => g))].length === 1 ? `${fs[0][1]} saca más en las tres fuentes`
       : ["el PP", "Vox"].map(g => `${g} saca más según ${fs.filter(([, x]) => x === g).map(([f]) => f === "secciones" ? "las secciones censales" : f === "cis" ? "el CIS" : "40dB").join(" y ")}`).filter(t => !t.endsWith("según ")).join("; ");
-    return [`Del bloque de investidura de 2023 pasan a la derecha en neto entre ${fmt(a1 / 1e6, 2)} y ${fmt(b1 / 1e6, 2)} millones de votos: al PP, ${rg("pp")} millones; a Vox, ${rg("vox")}.`,
+    return [`Del bloque de investidura de 2023 pasan a la derecha en neto entre ${fmt(a1 / 1e6, 2)} y ${fmt(b1 / 1e6, 2)} millones de votos. Según las encuestas, al PP van ${enc("pp")} millones y a Vox, ${enc("vox")}; según las secciones censales, ${m(i.secciones.neto.pp)} al PP y ${m(i.secciones.neto.vox)} a Vox.`,
             `Con la abstención de 2023, la derecha gana en neto entre ${fmt(a3 / 1e6, 2)} y ${fmt(b3 / 1e6, 2)} millones: ${ab}.`];
   }
   return [`Del bloque de investidura de 2023 pasan a la derecha${n ? " en neto" : ""} entre ${fmt(a1 / 1e6, 2)} y ${fmt(b1 / 1e6, 2)} millones de votos, según la fuente; del PSOE, entre ${fmt(a2 / 1e6, 2)} y ${fmt(b2 / 1e6, 2)} millones.`,
