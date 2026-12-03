@@ -1455,5 +1455,4324 @@
     }
    }
   ]
+ },
+ "saldos": {
+  "flujos": [
+   [
+    "ABST",
+    "ABST",
+    6257979
+   ],
+   [
+    "ABST",
+    "ADEAND",
+    130013
+   ],
+   [
+    "ABST",
+    "BILDU",
+    96032
+   ],
+   [
+    "ABST",
+    "BLANCO_NULO",
+    126465
+   ],
+   [
+    "ABST",
+    "BNG",
+    18333
+   ],
+   [
+    "ABST",
+    "CC",
+    17120
+   ],
+   [
+    "ABST",
+    "COMPROMIS",
+    25238
+   ],
+   [
+    "ABST",
+    "ERC",
+    85274
+   ],
+   [
+    "ABST",
+    "FA",
+    164962
+   ],
+   [
+    "ABST",
+    "GBAI",
+    713
+   ],
+   [
+    "ABST",
+    "JUNTS",
+    60394
+   ],
+   [
+    "ABST",
+    "OTRO",
+    88959
+   ],
+   [
+    "ABST",
+    "PNV",
+    15908
+   ],
+   [
+    "ABST",
+    "PP",
+    698536
+   ],
+   [
+    "ABST",
+    "PSOE",
+    1242956
+   ],
+   [
+    "ABST",
+    "SALF",
+    147489
+   ],
+   [
+    "ABST",
+    "SALIDAS",
+    176770
+   ],
+   [
+    "ABST",
+    "UPC",
+    10749
+   ],
+   [
+    "ABST",
+    "UPN",
+    6466
+   ],
+   [
+    "ABST",
+    "VOX",
+    896256
+   ],
+   [
+    "BILDU",
+    "ABST",
+    3593
+   ],
+   [
+    "BILDU",
+    "BILDU",
+    309424
+   ],
+   [
+    "BILDU",
+    "BLANCO_NULO",
+    209
+   ],
+   [
+    "BILDU",
+    "FA",
+    887
+   ],
+   [
+    "BILDU",
+    "GBAI",
+    649
+   ],
+   [
+    "BILDU",
+    "OTRO",
+    758
+   ],
+   [
+    "BILDU",
+    "PNV",
+    3752
+   ],
+   [
+    "BILDU",
+    "PP",
+    1501
+   ],
+   [
+    "BILDU",
+    "PSOE",
+    1813
+   ],
+   [
+    "BILDU",
+    "SALIDAS",
+    5333
+   ],
+   [
+    "BILDU",
+    "UPN",
+    343
+   ],
+   [
+    "BILDU",
+    "VOX",
+    266
+   ],
+   [
+    "BLANCO_NULO",
+    "ABST",
+    8643
+   ],
+   [
+    "BLANCO_NULO",
+    "ADEAND",
+    5715
+   ],
+   [
+    "BLANCO_NULO",
+    "BILDU",
+    1043
+   ],
+   [
+    "BLANCO_NULO",
+    "BLANCO_NULO",
+    143308
+   ],
+   [
+    "BLANCO_NULO",
+    "BNG",
+    1542
+   ],
+   [
+    "BLANCO_NULO",
+    "CC",
+    4179
+   ],
+   [
+    "BLANCO_NULO",
+    "COMPROMIS",
+    659
+   ],
+   [
+    "BLANCO_NULO",
+    "ERC",
+    30821
+   ],
+   [
+    "BLANCO_NULO",
+    "FA",
+    5357
+   ],
+   [
+    "BLANCO_NULO",
+    "GBAI",
+    24
+   ],
+   [
+    "BLANCO_NULO",
+    "JUNTS",
+    219
+   ],
+   [
+    "BLANCO_NULO",
+    "OTRO",
+    16965
+   ],
+   [
+    "BLANCO_NULO",
+    "PNV",
+    733
+   ],
+   [
+    "BLANCO_NULO",
+    "PP",
+    79050
+   ],
+   [
+    "BLANCO_NULO",
+    "PSOE",
+    11533
+   ],
+   [
+    "BLANCO_NULO",
+    "SALF",
+    22313
+   ],
+   [
+    "BLANCO_NULO",
+    "SALIDAS",
+    8193
+   ],
+   [
+    "BLANCO_NULO",
+    "UPC",
+    227
+   ],
+   [
+    "BLANCO_NULO",
+    "UPN",
+    228
+   ],
+   [
+    "BLANCO_NULO",
+    "VOX",
+    113480
+   ],
+   [
+    "BNG",
+    "ABST",
+    2268
+   ],
+   [
+    "BNG",
+    "BLANCO_NULO",
+    2373
+   ],
+   [
+    "BNG",
+    "BNG",
+    128621
+   ],
+   [
+    "BNG",
+    "FA",
+    1092
+   ],
+   [
+    "BNG",
+    "OTRO",
+    1774
+   ],
+   [
+    "BNG",
+    "PP",
+    1111
+   ],
+   [
+    "BNG",
+    "PSOE",
+    8321
+   ],
+   [
+    "BNG",
+    "SALIDAS",
+    2388
+   ],
+   [
+    "BNG",
+    "VOX",
+    2121
+   ],
+   [
+    "CC",
+    "ABST",
+    2644
+   ],
+   [
+    "CC",
+    "BLANCO_NULO",
+    2463
+   ],
+   [
+    "CC",
+    "CC",
+    57690
+   ],
+   [
+    "CC",
+    "OTRO",
+    675
+   ],
+   [
+    "CC",
+    "PP",
+    16694
+   ],
+   [
+    "CC",
+    "PSOE",
+    2988
+   ],
+   [
+    "CC",
+    "SALF",
+    2977
+   ],
+   [
+    "CC",
+    "SALIDAS",
+    2465
+   ],
+   [
+    "CC",
+    "UPC",
+    1654
+   ],
+   [
+    "CC",
+    "VOX",
+    23396
+   ],
+   [
+    "CUP",
+    "ABST",
+    1773
+   ],
+   [
+    "CUP",
+    "BLANCO_NULO",
+    628
+   ],
+   [
+    "CUP",
+    "ERC",
+    34615
+   ],
+   [
+    "CUP",
+    "FA",
+    21943
+   ],
+   [
+    "CUP",
+    "JUNTS",
+    8574
+   ],
+   [
+    "CUP",
+    "OTRO",
+    26698
+   ],
+   [
+    "CUP",
+    "PP",
+    737
+   ],
+   [
+    "CUP",
+    "PSOE",
+    1384
+   ],
+   [
+    "CUP",
+    "SALF",
+    262
+   ],
+   [
+    "CUP",
+    "SALIDAS",
+    944
+   ],
+   [
+    "CUP",
+    "VOX",
+    554
+   ],
+   [
+    "ERC",
+    "ABST",
+    10490
+   ],
+   [
+    "ERC",
+    "BLANCO_NULO",
+    7554
+   ],
+   [
+    "ERC",
+    "ERC",
+    390353
+   ],
+   [
+    "ERC",
+    "FA",
+    1316
+   ],
+   [
+    "ERC",
+    "JUNTS",
+    8158
+   ],
+   [
+    "ERC",
+    "OTRO",
+    8789
+   ],
+   [
+    "ERC",
+    "PP",
+    6359
+   ],
+   [
+    "ERC",
+    "PSOE",
+    14862
+   ],
+   [
+    "ERC",
+    "SALF",
+    1758
+   ],
+   [
+    "ERC",
+    "SALIDAS",
+    5196
+   ],
+   [
+    "ERC",
+    "VOX",
+    3509
+   ],
+   [
+    "GBAI",
+    "ABST",
+    113
+   ],
+   [
+    "GBAI",
+    "BILDU",
+    4879
+   ],
+   [
+    "GBAI",
+    "BLANCO_NULO",
+    46
+   ],
+   [
+    "GBAI",
+    "FA",
+    100
+   ],
+   [
+    "GBAI",
+    "GBAI",
+    3281
+   ],
+   [
+    "GBAI",
+    "OTRO",
+    248
+   ],
+   [
+    "GBAI",
+    "PSOE",
+    426
+   ],
+   [
+    "GBAI",
+    "SALIDAS",
+    209
+   ],
+   [
+    "GBAI",
+    "UPN",
+    146
+   ],
+   [
+    "GBAI",
+    "VOX",
+    68
+   ],
+   [
+    "JUNTS",
+    "ABST",
+    13950
+   ],
+   [
+    "JUNTS",
+    "BLANCO_NULO",
+    7102
+   ],
+   [
+    "JUNTS",
+    "ERC",
+    10019
+   ],
+   [
+    "JUNTS",
+    "FA",
+    6759
+   ],
+   [
+    "JUNTS",
+    "JUNTS",
+    306719
+   ],
+   [
+    "JUNTS",
+    "OTRO",
+    10980
+   ],
+   [
+    "JUNTS",
+    "PP",
+    7588
+   ],
+   [
+    "JUNTS",
+    "PSOE",
+    14002
+   ],
+   [
+    "JUNTS",
+    "SALF",
+    3483
+   ],
+   [
+    "JUNTS",
+    "SALIDAS",
+    4150
+   ],
+   [
+    "JUNTS",
+    "VOX",
+    4474
+   ],
+   [
+    "NC",
+    "ABST",
+    870
+   ],
+   [
+    "NC",
+    "BLANCO_NULO",
+    181
+   ],
+   [
+    "NC",
+    "CC",
+    31666
+   ],
+   [
+    "NC",
+    "OTRO",
+    216
+   ],
+   [
+    "NC",
+    "PP",
+    2615
+   ],
+   [
+    "NC",
+    "PSOE",
+    1466
+   ],
+   [
+    "NC",
+    "SALF",
+    633
+   ],
+   [
+    "NC",
+    "SALIDAS",
+    827
+   ],
+   [
+    "NC",
+    "UPC",
+    2327
+   ],
+   [
+    "NC",
+    "VOX",
+    4256
+   ],
+   [
+    "NUEVOS",
+    "ABST",
+    167789
+   ],
+   [
+    "NUEVOS",
+    "ADEAND",
+    20822
+   ],
+   [
+    "NUEVOS",
+    "BILDU",
+    11631
+   ],
+   [
+    "NUEVOS",
+    "BLANCO_NULO",
+    19931
+   ],
+   [
+    "NUEVOS",
+    "BNG",
+    5035
+   ],
+   [
+    "NUEVOS",
+    "CC",
+    1256
+   ],
+   [
+    "NUEVOS",
+    "COMPROMIS",
+    7416
+   ],
+   [
+    "NUEVOS",
+    "ERC",
+    33400
+   ],
+   [
+    "NUEVOS",
+    "FA",
+    30168
+   ],
+   [
+    "NUEVOS",
+    "GBAI",
+    29
+   ],
+   [
+    "NUEVOS",
+    "JUNTS",
+    4211
+   ],
+   [
+    "NUEVOS",
+    "OTRO",
+    22169
+   ],
+   [
+    "NUEVOS",
+    "PNV",
+    4473
+   ],
+   [
+    "NUEVOS",
+    "PP",
+    283249
+   ],
+   [
+    "NUEVOS",
+    "PSOE",
+    156983
+   ],
+   [
+    "NUEVOS",
+    "SALF",
+    34196
+   ],
+   [
+    "NUEVOS",
+    "UPC",
+    1119
+   ],
+   [
+    "NUEVOS",
+    "UPN",
+    4116
+   ],
+   [
+    "NUEVOS",
+    "VOX",
+    213295
+   ],
+   [
+    "OTRO",
+    "ABST",
+    5428
+   ],
+   [
+    "OTRO",
+    "ADEAND",
+    44187
+   ],
+   [
+    "OTRO",
+    "BILDU",
+    180
+   ],
+   [
+    "OTRO",
+    "BLANCO_NULO",
+    16761
+   ],
+   [
+    "OTRO",
+    "BNG",
+    4167
+   ],
+   [
+    "OTRO",
+    "CC",
+    284
+   ],
+   [
+    "OTRO",
+    "COMPROMIS",
+    764
+   ],
+   [
+    "OTRO",
+    "ERC",
+    1377
+   ],
+   [
+    "OTRO",
+    "FA",
+    21623
+   ],
+   [
+    "OTRO",
+    "GBAI",
+    59
+   ],
+   [
+    "OTRO",
+    "JUNTS",
+    16284
+   ],
+   [
+    "OTRO",
+    "OTRO",
+    65109
+   ],
+   [
+    "OTRO",
+    "PNV",
+    319
+   ],
+   [
+    "OTRO",
+    "PP",
+    136758
+   ],
+   [
+    "OTRO",
+    "PSOE",
+    29490
+   ],
+   [
+    "OTRO",
+    "SALF",
+    24242
+   ],
+   [
+    "OTRO",
+    "SALIDAS",
+    7855
+   ],
+   [
+    "OTRO",
+    "UPC",
+    1128
+   ],
+   [
+    "OTRO",
+    "UPN",
+    2167
+   ],
+   [
+    "OTRO",
+    "VOX",
+    37638
+   ],
+   [
+    "PNV",
+    "ABST",
+    11246
+   ],
+   [
+    "PNV",
+    "BILDU",
+    18212
+   ],
+   [
+    "PNV",
+    "BLANCO_NULO",
+    2149
+   ],
+   [
+    "PNV",
+    "FA",
+    806
+   ],
+   [
+    "PNV",
+    "OTRO",
+    1146
+   ],
+   [
+    "PNV",
+    "PNV",
+    219527
+   ],
+   [
+    "PNV",
+    "PP",
+    4021
+   ],
+   [
+    "PNV",
+    "PSOE",
+    8797
+   ],
+   [
+    "PNV",
+    "SALIDAS",
+    4256
+   ],
+   [
+    "PNV",
+    "VOX",
+    2035
+   ],
+   [
+    "PP",
+    "ABST",
+    208557
+   ],
+   [
+    "PP",
+    "ADEAND",
+    25022
+   ],
+   [
+    "PP",
+    "BILDU",
+    1001
+   ],
+   [
+    "PP",
+    "BLANCO_NULO",
+    55750
+   ],
+   [
+    "PP",
+    "BNG",
+    12591
+   ],
+   [
+    "PP",
+    "CC",
+    5812
+   ],
+   [
+    "PP",
+    "COMPROMIS",
+    11146
+   ],
+   [
+    "PP",
+    "ERC",
+    1995
+   ],
+   [
+    "PP",
+    "FA",
+    45896
+   ],
+   [
+    "PP",
+    "GBAI",
+    72
+   ],
+   [
+    "PP",
+    "JUNTS",
+    1215
+   ],
+   [
+    "PP",
+    "OTRO",
+    38362
+   ],
+   [
+    "PP",
+    "PNV",
+    3126
+   ],
+   [
+    "PP",
+    "PP",
+    6960274
+   ],
+   [
+    "PP",
+    "PSOE",
+    185758
+   ],
+   [
+    "PP",
+    "SALF",
+    22740
+   ],
+   [
+    "PP",
+    "SALIDAS",
+    157600
+   ],
+   [
+    "PP",
+    "UPC",
+    4616
+   ],
+   [
+    "PP",
+    "UPN",
+    48278
+   ],
+   [
+    "PP",
+    "VOX",
+    199999
+   ],
+   [
+    "PSOE",
+    "ABST",
+    318315
+   ],
+   [
+    "PSOE",
+    "ADEAND",
+    78280
+   ],
+   [
+    "PSOE",
+    "BILDU",
+    3919
+   ],
+   [
+    "PSOE",
+    "BLANCO_NULO",
+    161158
+   ],
+   [
+    "PSOE",
+    "BNG",
+    27666
+   ],
+   [
+    "PSOE",
+    "CC",
+    6111
+   ],
+   [
+    "PSOE",
+    "COMPROMIS",
+    31280
+   ],
+   [
+    "PSOE",
+    "ERC",
+    102731
+   ],
+   [
+    "PSOE",
+    "FA",
+    80895
+   ],
+   [
+    "PSOE",
+    "GBAI",
+    232
+   ],
+   [
+    "PSOE",
+    "JUNTS",
+    13772
+   ],
+   [
+    "PSOE",
+    "OTRO",
+    85905
+   ],
+   [
+    "PSOE",
+    "PNV",
+    1948
+   ],
+   [
+    "PSOE",
+    "PP",
+    408975
+   ],
+   [
+    "PSOE",
+    "PSOE",
+    5818795
+   ],
+   [
+    "PSOE",
+    "SALF",
+    71005
+   ],
+   [
+    "PSOE",
+    "SALIDAS",
+    133050
+   ],
+   [
+    "PSOE",
+    "UPC",
+    2974
+   ],
+   [
+    "PSOE",
+    "UPN",
+    1459
+   ],
+   [
+    "PSOE",
+    "VOX",
+    322951
+   ],
+   [
+    "SUMAR",
+    "ABST",
+    120705
+   ],
+   [
+    "SUMAR",
+    "ADEAND",
+    222793
+   ],
+   [
+    "SUMAR",
+    "BILDU",
+    55048
+   ],
+   [
+    "SUMAR",
+    "BLANCO_NULO",
+    75051
+   ],
+   [
+    "SUMAR",
+    "BNG",
+    84174
+   ],
+   [
+    "SUMAR",
+    "CC",
+    403
+   ],
+   [
+    "SUMAR",
+    "COMPROMIS",
+    301014
+   ],
+   [
+    "SUMAR",
+    "ERC",
+    140596
+   ],
+   [
+    "SUMAR",
+    "FA",
+    992428
+   ],
+   [
+    "SUMAR",
+    "GBAI",
+    374
+   ],
+   [
+    "SUMAR",
+    "JUNTS",
+    2720
+   ],
+   [
+    "SUMAR",
+    "OTRO",
+    125334
+   ],
+   [
+    "SUMAR",
+    "PNV",
+    2054
+   ],
+   [
+    "SUMAR",
+    "PP",
+    195870
+   ],
+   [
+    "SUMAR",
+    "PSOE",
+    446223
+   ],
+   [
+    "SUMAR",
+    "SALF",
+    19282
+   ],
+   [
+    "SUMAR",
+    "SALIDAS",
+    51700
+   ],
+   [
+    "SUMAR",
+    "UPC",
+    50179
+   ],
+   [
+    "SUMAR",
+    "UPN",
+    3770
+   ],
+   [
+    "SUMAR",
+    "VOX",
+    89488
+   ],
+   [
+    "TE",
+    "ABST",
+    974
+   ],
+   [
+    "TE",
+    "BLANCO_NULO",
+    691
+   ],
+   [
+    "TE",
+    "FA",
+    2652
+   ],
+   [
+    "TE",
+    "OTRO",
+    6009
+   ],
+   [
+    "TE",
+    "PP",
+    3889
+   ],
+   [
+    "TE",
+    "PSOE",
+    2012
+   ],
+   [
+    "TE",
+    "SALF",
+    499
+   ],
+   [
+    "TE",
+    "SALIDAS",
+    519
+   ],
+   [
+    "TE",
+    "VOX",
+    2979
+   ],
+   [
+    "UPN",
+    "ABST",
+    871
+   ],
+   [
+    "UPN",
+    "BILDU",
+    476
+   ],
+   [
+    "UPN",
+    "BLANCO_NULO",
+    713
+   ],
+   [
+    "UPN",
+    "FA",
+    474
+   ],
+   [
+    "UPN",
+    "GBAI",
+    305
+   ],
+   [
+    "UPN",
+    "OTRO",
+    702
+   ],
+   [
+    "UPN",
+    "PSOE",
+    929
+   ],
+   [
+    "UPN",
+    "SALIDAS",
+    1277
+   ],
+   [
+    "UPN",
+    "UPN",
+    43800
+   ],
+   [
+    "UPN",
+    "VOX",
+    511
+   ],
+   [
+    "VOX",
+    "ABST",
+    60633
+   ],
+   [
+    "VOX",
+    "ADEAND",
+    3967
+   ],
+   [
+    "VOX",
+    "BILDU",
+    460
+   ],
+   [
+    "VOX",
+    "BLANCO_NULO",
+    23927
+   ],
+   [
+    "VOX",
+    "BNG",
+    806
+   ],
+   [
+    "VOX",
+    "CC",
+    1305
+   ],
+   [
+    "VOX",
+    "COMPROMIS",
+    7648
+   ],
+   [
+    "VOX",
+    "ERC",
+    3213
+   ],
+   [
+    "VOX",
+    "FA",
+    22535
+   ],
+   [
+    "VOX",
+    "GBAI",
+    37
+   ],
+   [
+    "VOX",
+    "JUNTS",
+    272
+   ],
+   [
+    "VOX",
+    "OTRO",
+    45910
+   ],
+   [
+    "VOX",
+    "PNV",
+    304
+   ],
+   [
+    "VOX",
+    "PP",
+    164589
+   ],
+   [
+    "VOX",
+    "PSOE",
+    47607
+   ],
+   [
+    "VOX",
+    "SALF",
+    39354
+   ],
+   [
+    "VOX",
+    "SALIDAS",
+    57964
+   ],
+   [
+    "VOX",
+    "UPC",
+    177
+   ],
+   [
+    "VOX",
+    "UPN",
+    837
+   ],
+   [
+    "VOX",
+    "VOX",
+    2512312
+   ]
+  ],
+  "resumen": {
+   "bloques": [
+    {
+     "k": "INV",
+     "n": "Bloque de investidura",
+     "c": "#9B1F45",
+     "entra": 1203707,
+     "sale": 388766,
+     "neta": 814941,
+     "origen": 12515321
+    },
+    {
+     "k": "ABST",
+     "n": "Abstención",
+     "c": "#8A8A8A",
+     "entra": 1748747,
+     "sale": 270062,
+     "neta": 1478685,
+     "origen": 10266615
+    },
+    {
+     "k": "NUEVOS",
+     "n": "Electores nuevos (y salidas del censo)",
+     "c": "#BDBDBD",
+     "entra": 534857,
+     "sale": 216841,
+     "neta": 318015,
+     "origen": 1021287
+    }
+   ],
+   "espacios": [
+    {
+     "k": "PSOE",
+     "n": "PSOE",
+     "c": "#D8231F",
+     "entra": 804390,
+     "sale": 234294,
+     "neta": 570096,
+     "origen": 7671422
+    },
+    {
+     "k": "SUMAR",
+     "n": "Sumar / Frente Amplio",
+     "c": "#EF4F23",
+     "entra": 315914,
+     "sale": 92492,
+     "neta": 223422,
+     "origen": 3024261
+    },
+    {
+     "k": "SOB",
+     "n": "Izquierdas soberanistas",
+     "c": "#0E8A73",
+     "entra": 18520,
+     "sale": 49532,
+     "neta": -31011,
+     "origen": 1035053
+    },
+    {
+     "k": "NAC",
+     "n": "Derecha regionalista",
+     "c": "#8C6A3F",
+     "entra": 64883,
+     "sale": 12448,
+     "neta": 52435,
+     "origen": 784585
+    },
+    {
+     "k": "ABST",
+     "n": "Abstención",
+     "c": "#8A8A8A",
+     "entra": 1748747,
+     "sale": 270062,
+     "neta": 1478685,
+     "origen": 10266615
+    },
+    {
+     "k": "NUEVOS",
+     "n": "Electores nuevos (y salidas del censo)",
+     "c": "#BDBDBD",
+     "entra": 534857,
+     "sale": 216841,
+     "neta": 318015,
+     "origen": 1021287
+    }
+   ],
+   "partidos": [
+    {
+     "k": "PSOE",
+     "n": "PSOE",
+     "c": "#D8231F",
+     "entra": 804390,
+     "sale": 234294,
+     "neta": 570096,
+     "origen": 7671422
+    },
+    {
+     "k": "SUMAR",
+     "n": "Sumar / Frente Amplio",
+     "c": "#EF4F23",
+     "entra": 315914,
+     "sale": 92492,
+     "neta": 223422,
+     "origen": 3024261
+    },
+    {
+     "k": "ERC",
+     "n": "ERC",
+     "c": "#E09A00",
+     "entra": 11626,
+     "sale": 5208,
+     "neta": 6419,
+     "origen": 458345
+    },
+    {
+     "k": "BILDU",
+     "n": "EH Bildu",
+     "c": "#00B59D",
+     "entra": 2109,
+     "sale": 1937,
+     "neta": 172,
+     "origen": 328529
+    },
+    {
+     "k": "BNG",
+     "n": "BNG",
+     "c": "#8EC3EC",
+     "entra": 3232,
+     "sale": 13397,
+     "neta": -10165,
+     "origen": 150068
+    },
+    {
+     "k": "ADEAND",
+     "n": "Adelante Andalucía",
+     "c": "#24C87F",
+     "entra": 0,
+     "sale": 28990,
+     "neta": -28990,
+     "origen": 0
+    },
+    {
+     "k": "JUNTS",
+     "n": "Junts",
+     "c": "#00C3B2",
+     "entra": 15544,
+     "sale": 1487,
+     "neta": 14058,
+     "origen": 389226
+    },
+    {
+     "k": "PNV",
+     "n": "PNV",
+     "c": "#2C8A3B",
+     "entra": 6056,
+     "sale": 3430,
+     "neta": 2627,
+     "origen": 272195
+    },
+    {
+     "k": "CC",
+     "n": "CC",
+     "c": "#F2C200",
+     "entra": 43067,
+     "sale": 7117,
+     "neta": 35950,
+     "origen": 113646
+    },
+    {
+     "k": "ABST",
+     "n": "Abstención",
+     "c": "#8A8A8A",
+     "entra": 1748747,
+     "sale": 270062,
+     "neta": 1478685,
+     "origen": 10266615
+    },
+    {
+     "k": "NUEVOS",
+     "n": "Electores nuevos (y salidas del censo)",
+     "c": "#BDBDBD",
+     "entra": 534857,
+     "sale": 216841,
+     "neta": 318015,
+     "origen": 1021287
+    }
+   ]
+  },
+  "grupos": {
+   "INV": [
+    "Bloque de investidura",
+    "#9B1F45"
+   ],
+   "PSOE": [
+    "PSOE",
+    "#D8231F"
+   ],
+   "SUMAR": [
+    "Sumar / Frente Amplio",
+    "#EF4F23"
+   ],
+   "SOB": [
+    "Izquierdas soberanistas",
+    "#0E8A73"
+   ],
+   "NAC": [
+    "Derecha regionalista",
+    "#8C6A3F"
+   ],
+   "ERC": [
+    "ERC",
+    "#E09A00"
+   ],
+   "BILDU": [
+    "EH Bildu",
+    "#00B59D"
+   ],
+   "BNG": [
+    "BNG",
+    "#8EC3EC"
+   ],
+   "ADEAND": [
+    "Adelante Andalucía",
+    "#24C87F"
+   ],
+   "JUNTS": [
+    "Junts",
+    "#00C3B2"
+   ],
+   "PNV": [
+    "PNV",
+    "#2C8A3B"
+   ],
+   "CC": [
+    "CC",
+    "#F2C200"
+   ],
+   "ABST": [
+    "Abstención",
+    "#8A8A8A"
+   ],
+   "NUEVOS": [
+    "Electores nuevos (y salidas del censo)",
+    "#BDBDBD"
+   ],
+   "OTROS": [
+    "Otros, blanco y nulo",
+    "#D9D9D9"
+   ]
+  },
+  "mapa": {
+   "grupos": [
+    "INV",
+    "PSOE",
+    "SUMAR",
+    "NAC",
+    "SOB",
+    "ABST",
+    "NUEVOS"
+   ],
+   "provincias": {
+    "15": {
+     "n": "A Coruña",
+     "ccaa": "Galicia",
+     "INV": {
+      "entra": 22259,
+      "sale": 13671,
+      "neta": 8588,
+      "origen": 330724
+     },
+     "PSOE": {
+      "entra": 16312,
+      "sale": 5815,
+      "neta": 10497,
+      "origen": 184934
+     },
+     "SUMAR": {
+      "entra": 4646,
+      "sale": 1446,
+      "neta": 3200,
+      "origen": 80376
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 1302,
+      "sale": 6411,
+      "neta": -5108,
+      "origen": 65414
+     },
+     "ABST": {
+      "entra": 35996,
+      "sale": 10007,
+      "neta": 25989,
+      "origen": 244401
+     },
+     "NUEVOS": {
+      "entra": 9989,
+      "sale": 5337,
+      "neta": 4651,
+      "origen": 16569
+     }
+    },
+    "2": {
+     "n": "Albacete",
+     "ccaa": "Castilla La Mancha",
+     "INV": {
+      "entra": 10308,
+      "sale": 4803,
+      "neta": 5506,
+      "origen": 91677
+     },
+     "PSOE": {
+      "entra": 5682,
+      "sale": 3771,
+      "neta": 1911,
+      "origen": 75985
+     },
+     "SUMAR": {
+      "entra": 4627,
+      "sale": 1032,
+      "neta": 3595,
+      "origen": 15692
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 21237,
+      "sale": 3121,
+      "neta": 18116,
+      "origen": 76867
+     },
+     "NUEVOS": {
+      "entra": 2880,
+      "sale": 2078,
+      "neta": 802,
+      "origen": 4790
+     }
+    },
+    "3": {
+     "n": "Alicante / Alacant",
+     "ccaa": "Comunitat Valenciana",
+     "INV": {
+      "entra": 52789,
+      "sale": 16902,
+      "neta": 35887,
+      "origen": 398672
+     },
+     "PSOE": {
+      "entra": 42249,
+      "sale": 12357,
+      "neta": 29892,
+      "origen": 284347
+     },
+     "SUMAR": {
+      "entra": 10540,
+      "sale": 4545,
+      "neta": 5995,
+      "origen": 114325
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 69791,
+      "sale": 9205,
+      "neta": 60586,
+      "origen": 354390
+     },
+     "NUEVOS": {
+      "entra": 28289,
+      "sale": 5891,
+      "neta": 22398,
+      "origen": 45055
+     }
+    },
+    "4": {
+     "n": "Almería",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 20387,
+      "sale": 7746,
+      "neta": 12641,
+      "origen": 111653
+     },
+     "PSOE": {
+      "entra": 11753,
+      "sale": 5872,
+      "neta": 5881,
+      "origen": 90846
+     },
+     "SUMAR": {
+      "entra": 8634,
+      "sale": 923,
+      "neta": 7710,
+      "origen": 20807
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 950,
+      "neta": -950,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 28783,
+      "sale": 3551,
+      "neta": 25232,
+      "origen": 147588
+     },
+     "NUEVOS": {
+      "entra": 11473,
+      "sale": 4135,
+      "neta": 7338,
+      "origen": 18203
+     }
+    },
+    "1": {
+     "n": "Araba / Álava",
+     "ccaa": "País Vasco",
+     "INV": {
+      "entra": 6305,
+      "sale": 1966,
+      "neta": 4339,
+      "origen": 128339
+     },
+     "PSOE": {
+      "entra": 1467,
+      "sale": 584,
+      "neta": 883,
+      "origen": 46350
+     },
+     "SUMAR": {
+      "entra": 3139,
+      "sale": 106,
+      "neta": 3033,
+      "origen": 21347
+     },
+     "NAC": {
+      "entra": 1192,
+      "sale": 949,
+      "neta": 244,
+      "origen": 27916
+     },
+     "SOB": {
+      "entra": 507,
+      "sale": 327,
+      "neta": 180,
+      "origen": 32726
+     },
+     "ABST": {
+      "entra": 8291,
+      "sale": 806,
+      "neta": 7485,
+      "origen": 82297
+     },
+     "NUEVOS": {
+      "entra": 1684,
+      "sale": 1134,
+      "neta": 550,
+      "origen": 6212
+     }
+    },
+    "33": {
+     "n": "Asturias",
+     "ccaa": "Principado de Asturias",
+     "INV": {
+      "entra": 22080,
+      "sale": 10399,
+      "neta": 11680,
+      "origen": 286267
+     },
+     "PSOE": {
+      "entra": 11094,
+      "sale": 6002,
+      "neta": 5092,
+      "origen": 199656
+     },
+     "SUMAR": {
+      "entra": 10986,
+      "sale": 4397,
+      "neta": 6589,
+      "origen": 86611
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 42814,
+      "sale": 7424,
+      "neta": 35390,
+      "origen": 237885
+     },
+     "NUEVOS": {
+      "entra": 7407,
+      "sale": 5031,
+      "neta": 2376,
+      "origen": 12651
+     }
+    },
+    "6": {
+     "n": "Badajoz",
+     "ccaa": "Extremadura",
+     "INV": {
+      "entra": 13957,
+      "sale": 6696,
+      "neta": 7261,
+      "origen": 178917
+     },
+     "PSOE": {
+      "entra": 10980,
+      "sale": 5729,
+      "neta": 5251,
+      "origen": 152465
+     },
+     "SUMAR": {
+      "entra": 2977,
+      "sale": 967,
+      "neta": 2010,
+      "origen": 26452
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 28019,
+      "sale": 5157,
+      "neta": 22862,
+      "origen": 141338
+     },
+     "NUEVOS": {
+      "entra": 6463,
+      "sale": 3244,
+      "neta": 3219,
+      "origen": 8085
+     }
+    },
+    "8": {
+     "n": "Barcelona",
+     "ccaa": "Catalunya",
+     "INV": {
+      "entra": 123632,
+      "sale": 6169,
+      "neta": 117463,
+      "origen": 1990025
+     },
+     "PSOE": {
+      "entra": 73608,
+      "sale": 3075,
+      "neta": 70533,
+      "origen": 942150
+     },
+     "SUMAR": {
+      "entra": 32957,
+      "sale": 567,
+      "neta": 32390,
+      "origen": 400798
+     },
+     "NAC": {
+      "entra": 10329,
+      "sale": 405,
+      "neta": 9924,
+      "origen": 255335
+     },
+     "SOB": {
+      "entra": 6739,
+      "sale": 2122,
+      "neta": 4617,
+      "origen": 391742
+     },
+     "ABST": {
+      "entra": 166137,
+      "sale": 1995,
+      "neta": 164142,
+      "origen": 1353062
+     },
+     "NUEVOS": {
+      "entra": 41571,
+      "sale": 4326,
+      "neta": 37244,
+      "origen": 124135
+     }
+    },
+    "48": {
+     "n": "Bizkaia",
+     "ccaa": "País Vasco",
+     "INV": {
+      "entra": 13366,
+      "sale": 2557,
+      "neta": 10809,
+      "origen": 500867
+     },
+     "PSOE": {
+      "entra": 2857,
+      "sale": 374,
+      "neta": 2482,
+      "origen": 153063
+     },
+     "SUMAR": {
+      "entra": 6153,
+      "sale": 209,
+      "neta": 5944,
+      "origen": 64722
+     },
+     "NAC": {
+      "entra": 3619,
+      "sale": 1659,
+      "neta": 1960,
+      "origen": 160406
+     },
+     "SOB": {
+      "entra": 737,
+      "sale": 314,
+      "neta": 423,
+      "origen": 122676
+     },
+     "ABST": {
+      "entra": 25155,
+      "sale": 671,
+      "neta": 24484,
+      "origen": 282500
+     },
+     "NUEVOS": {
+      "entra": 2903,
+      "sale": 1274,
+      "neta": 1629,
+      "origen": 18926
+     }
+    },
+    "9": {
+     "n": "Burgos",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 10637,
+      "sale": 4749,
+      "neta": 5889,
+      "origen": 82183
+     },
+     "PSOE": {
+      "entra": 8469,
+      "sale": 3424,
+      "neta": 5045,
+      "origen": 65720
+     },
+     "SUMAR": {
+      "entra": 2168,
+      "sale": 1324,
+      "neta": 844,
+      "origen": 16463
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 15887,
+      "sale": 5097,
+      "neta": 10790,
+      "origen": 70639
+     },
+     "NUEVOS": {
+      "entra": 2865,
+      "sale": 3418,
+      "neta": -553,
+      "origen": 5994
+     }
+    },
+    "39": {
+     "n": "Cantabria",
+     "ccaa": "Cantabria",
+     "INV": {
+      "entra": 18084,
+      "sale": 6710,
+      "neta": 11374,
+      "origen": 143772
+     },
+     "PSOE": {
+      "entra": 11886,
+      "sale": 5294,
+      "neta": 6592,
+      "origen": 114701
+     },
+     "SUMAR": {
+      "entra": 6198,
+      "sale": 1416,
+      "neta": 4782,
+      "origen": 29071
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 21929,
+      "sale": 6721,
+      "neta": 15208,
+      "origen": 114020
+     },
+     "NUEVOS": {
+      "entra": 6576,
+      "sale": 3017,
+      "neta": 3559,
+      "origen": 13148
+     }
+    },
+    "12": {
+     "n": "Castellón / Castelló",
+     "ccaa": "Comunitat Valenciana",
+     "INV": {
+      "entra": 14047,
+      "sale": 8363,
+      "neta": 5684,
+      "origen": 143359
+     },
+     "PSOE": {
+      "entra": 12146,
+      "sale": 5822,
+      "neta": 6325,
+      "origen": 99698
+     },
+     "SUMAR": {
+      "entra": 1901,
+      "sale": 2541,
+      "neta": -640,
+      "origen": 43661
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 26464,
+      "sale": 5071,
+      "neta": 21394,
+      "origen": 109463
+     },
+     "NUEVOS": {
+      "entra": 8539,
+      "sale": 2475,
+      "neta": 6064,
+      "origen": 15294
+     }
+    },
+    "51": {
+     "n": "Ceuta",
+     "ccaa": "Ciudad de Ceuta",
+     "INV": {
+      "entra": 1403,
+      "sale": 208,
+      "neta": 1195,
+      "origen": 11856
+     },
+     "PSOE": {
+      "entra": 798,
+      "sale": 208,
+      "neta": 591,
+      "origen": 11070
+     },
+     "SUMAR": {
+      "entra": 604,
+      "sale": 0,
+      "neta": 604,
+      "origen": 786
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 5164,
+      "sale": 104,
+      "neta": 5060,
+      "origen": 25946
+     },
+     "NUEVOS": {
+      "entra": 0,
+      "sale": 144,
+      "neta": -144,
+      "origen": 2351
+     }
+    },
+    "13": {
+     "n": "Ciudad Real",
+     "ccaa": "Castilla La Mancha",
+     "INV": {
+      "entra": 14159,
+      "sale": 5275,
+      "neta": 8884,
+      "origen": 116292
+     },
+     "PSOE": {
+      "entra": 8954,
+      "sale": 3919,
+      "neta": 5035,
+      "origen": 99089
+     },
+     "SUMAR": {
+      "entra": 5204,
+      "sale": 1355,
+      "neta": 3849,
+      "origen": 17203
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 22647,
+      "sale": 4343,
+      "neta": 18304,
+      "origen": 98128
+     },
+     "NUEVOS": {
+      "entra": 4474,
+      "sale": 2468,
+      "neta": 2006,
+      "origen": 7014
+     }
+    },
+    "16": {
+     "n": "Cuenca",
+     "ccaa": "Castilla La Mancha",
+     "INV": {
+      "entra": 6825,
+      "sale": 2755,
+      "neta": 4070,
+      "origen": 48640
+     },
+     "PSOE": {
+      "entra": 5523,
+      "sale": 2221,
+      "neta": 3302,
+      "origen": 42358
+     },
+     "SUMAR": {
+      "entra": 1302,
+      "sale": 533,
+      "neta": 769,
+      "origen": 6282
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 8177,
+      "sale": 3450,
+      "neta": 4727,
+      "origen": 34528
+     },
+     "NUEVOS": {
+      "entra": 1165,
+      "sale": 1719,
+      "neta": -554,
+      "origen": 2250
+     }
+    },
+    "10": {
+     "n": "Cáceres",
+     "ccaa": "Extremadura",
+     "INV": {
+      "entra": 8614,
+      "sale": 4548,
+      "neta": 4066,
+      "origen": 106734
+     },
+     "PSOE": {
+      "entra": 6620,
+      "sale": 3931,
+      "neta": 2689,
+      "origen": 90648
+     },
+     "SUMAR": {
+      "entra": 1995,
+      "sale": 617,
+      "neta": 1377,
+      "origen": 16086
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 16990,
+      "sale": 4194,
+      "neta": 12796,
+      "origen": 84053
+     },
+     "NUEVOS": {
+      "entra": 2919,
+      "sale": 3375,
+      "neta": -456,
+      "origen": 4725
+     }
+    },
+    "11": {
+     "n": "Cádiz",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 25326,
+      "sale": 7718,
+      "neta": 17608,
+      "origen": 289304
+     },
+     "PSOE": {
+      "entra": 19968,
+      "sale": 2440,
+      "neta": 17528,
+      "origen": 208497
+     },
+     "SUMAR": {
+      "entra": 5358,
+      "sale": 767,
+      "neta": 4591,
+      "origen": 80807
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 4511,
+      "neta": -4511,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 60932,
+      "sale": 2979,
+      "neta": 57953,
+      "origen": 341382
+     },
+     "NUEVOS": {
+      "entra": 15382,
+      "sale": 4764,
+      "neta": 10618,
+      "origen": 29744
+     }
+    },
+    "14": {
+     "n": "Córdoba",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 22188,
+      "sale": 8184,
+      "neta": 14004,
+      "origen": 204068
+     },
+     "PSOE": {
+      "entra": 13734,
+      "sale": 3270,
+      "neta": 10463,
+      "origen": 143144
+     },
+     "SUMAR": {
+      "entra": 8454,
+      "sale": 812,
+      "neta": 7643,
+      "origen": 60924
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 4102,
+      "neta": -4102,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 32358,
+      "sale": 2146,
+      "neta": 30212,
+      "origen": 172253
+     },
+     "NUEVOS": {
+      "entra": 6291,
+      "sale": 4951,
+      "neta": 1340,
+      "origen": 8378
+     }
+    },
+    "20": {
+     "n": "Gipuzkoa",
+     "ccaa": "País Vasco",
+     "INV": {
+      "entra": 10475,
+      "sale": 1488,
+      "neta": 8987,
+      "origen": 324067
+     },
+     "PSOE": {
+      "entra": 3544,
+      "sale": 316,
+      "neta": 3228,
+      "origen": 85461
+     },
+     "SUMAR": {
+      "entra": 5241,
+      "sale": 104,
+      "neta": 5137,
+      "origen": 39041
+     },
+     "NAC": {
+      "entra": 1245,
+      "sale": 822,
+      "neta": 423,
+      "origen": 83873
+     },
+     "SOB": {
+      "entra": 445,
+      "sale": 246,
+      "neta": 199,
+      "origen": 115692
+     },
+     "ABST": {
+      "entra": 8855,
+      "sale": 658,
+      "neta": 8197,
+      "origen": 179527
+     },
+     "NUEVOS": {
+      "entra": 1379,
+      "sale": 765,
+      "neta": 614,
+      "origen": 12052
+     }
+    },
+    "17": {
+     "n": "Girona",
+     "ccaa": "Catalunya",
+     "INV": {
+      "entra": 20413,
+      "sale": 1561,
+      "neta": 18852,
+      "origen": 253526
+     },
+     "PSOE": {
+      "entra": 13917,
+      "sale": 561,
+      "neta": 13355,
+      "origen": 91631
+     },
+     "SUMAR": {
+      "entra": 2064,
+      "sale": 187,
+      "neta": 1877,
+      "origen": 34676
+     },
+     "NAC": {
+      "entra": 1847,
+      "sale": 353,
+      "neta": 1494,
+      "origen": 62435
+     },
+     "SOB": {
+      "entra": 2585,
+      "sale": 460,
+      "neta": 2125,
+      "origen": 64784
+     },
+     "ABST": {
+      "entra": 16682,
+      "sale": 1709,
+      "neta": 14972,
+      "origen": 195058
+     },
+     "NUEVOS": {
+      "entra": 6293,
+      "sale": 663,
+      "neta": 5630,
+      "origen": 22267
+     }
+    },
+    "18": {
+     "n": "Granada",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 25216,
+      "sale": 8695,
+      "neta": 16521,
+      "origen": 221066
+     },
+     "PSOE": {
+      "entra": 16730,
+      "sale": 3774,
+      "neta": 12956,
+      "origen": 163638
+     },
+     "SUMAR": {
+      "entra": 8485,
+      "sale": 886,
+      "neta": 7599,
+      "origen": 57428
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 4035,
+      "neta": -4035,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 36493,
+      "sale": 3031,
+      "neta": 33462,
+      "origen": 206545
+     },
+     "NUEVOS": {
+      "entra": 14098,
+      "sale": 3176,
+      "neta": 10922,
+      "origen": 20633
+     }
+    },
+    "19": {
+     "n": "Guadalajara",
+     "ccaa": "Castilla La Mancha",
+     "INV": {
+      "entra": 9426,
+      "sale": 5164,
+      "neta": 4263,
+      "origen": 56833
+     },
+     "PSOE": {
+      "entra": 5779,
+      "sale": 4215,
+      "neta": 1564,
+      "origen": 44629
+     },
+     "SUMAR": {
+      "entra": 3647,
+      "sale": 948,
+      "neta": 2699,
+      "origen": 12204
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 11248,
+      "sale": 3167,
+      "neta": 8081,
+      "origen": 47838
+     },
+     "NUEVOS": {
+      "entra": 4964,
+      "sale": 2492,
+      "neta": 2471,
+      "origen": 8214
+     }
+    },
+    "21": {
+     "n": "Huelva",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 12319,
+      "sale": 4207,
+      "neta": 8112,
+      "origen": 118047
+     },
+     "PSOE": {
+      "entra": 8400,
+      "sale": 2312,
+      "neta": 6088,
+      "origen": 91604
+     },
+     "SUMAR": {
+      "entra": 3919,
+      "sale": 491,
+      "neta": 3428,
+      "origen": 26443
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 1404,
+      "neta": -1404,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 27772,
+      "sale": 1455,
+      "neta": 26317,
+      "origen": 133587
+     },
+     "NUEVOS": {
+      "entra": 5566,
+      "sale": 2594,
+      "neta": 2972,
+      "origen": 8590
+     }
+    },
+    "22": {
+     "n": "Huesca",
+     "ccaa": "Aragón",
+     "INV": {
+      "entra": 6314,
+      "sale": 2104,
+      "neta": 4210,
+      "origen": 52741
+     },
+     "PSOE": {
+      "entra": 4491,
+      "sale": 1514,
+      "neta": 2977,
+      "origen": 39391
+     },
+     "SUMAR": {
+      "entra": 1823,
+      "sale": 590,
+      "neta": 1233,
+      "origen": 13350
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 6858,
+      "sale": 2071,
+      "neta": 4788,
+      "origen": 44370
+     },
+     "NUEVOS": {
+      "entra": 1623,
+      "sale": 1150,
+      "neta": 473,
+      "origen": 3431
+     }
+    },
+    "7": {
+     "n": "Illes Balears",
+     "ccaa": "Illes Balears",
+     "INV": {
+      "entra": 30618,
+      "sale": 9887,
+      "neta": 20732,
+      "origen": 231704
+     },
+     "PSOE": {
+      "entra": 26360,
+      "sale": 7469,
+      "neta": 18891,
+      "origen": 149413
+     },
+     "SUMAR": {
+      "entra": 4258,
+      "sale": 2417,
+      "neta": 1841,
+      "origen": 82291
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 49585,
+      "sale": 6155,
+      "neta": 43431,
+      "origen": 286857
+     },
+     "NUEVOS": {
+      "entra": 15027,
+      "sale": 4136,
+      "neta": 10891,
+      "origen": 32456
+     }
+    },
+    "23": {
+     "n": "Jaén",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 18357,
+      "sale": 5930,
+      "neta": 12427,
+      "origen": 159073
+     },
+     "PSOE": {
+      "entra": 12720,
+      "sale": 3658,
+      "neta": 9062,
+      "origen": 130268
+     },
+     "SUMAR": {
+      "entra": 5637,
+      "sale": 922,
+      "neta": 4715,
+      "origen": 28805
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 1350,
+      "neta": -1350,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 22828,
+      "sale": 2566,
+      "neta": 20262,
+      "origen": 130276
+     },
+     "NUEVOS": {
+      "entra": 2297,
+      "sale": 3724,
+      "neta": -1427,
+      "origen": 5790
+     }
+    },
+    "26": {
+     "n": "La Rioja",
+     "ccaa": "La Rioja",
+     "INV": {
+      "entra": 7695,
+      "sale": 4200,
+      "neta": 3495,
+      "origen": 69564
+     },
+     "PSOE": {
+      "entra": 6924,
+      "sale": 3477,
+      "neta": 3447,
+      "origen": 58829
+     },
+     "SUMAR": {
+      "entra": 771,
+      "sale": 723,
+      "neta": 48,
+      "origen": 10735
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 9180,
+      "sale": 3169,
+      "neta": 6011,
+      "origen": 56281
+     },
+     "NUEVOS": {
+      "entra": 3595,
+      "sale": 1467,
+      "neta": 2129,
+      "origen": 5695
+     }
+    },
+    "35": {
+     "n": "Las Palmas",
+     "ccaa": "Canarias",
+     "INV": {
+      "entra": 58796,
+      "sale": 12793,
+      "neta": 46003,
+      "origen": 301042
+     },
+     "PSOE": {
+      "entra": 25465,
+      "sale": 3881,
+      "neta": 21584,
+      "origen": 172958
+     },
+     "SUMAR": {
+      "entra": 18633,
+      "sale": 3019,
+      "neta": 15614,
+      "origen": 95310
+     },
+     "NAC": {
+      "entra": 14698,
+      "sale": 5893,
+      "neta": 8805,
+      "origen": 32774
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 45943,
+      "sale": 6570,
+      "neta": 39372,
+      "origen": 306186
+     },
+     "NUEVOS": {
+      "entra": 14114,
+      "sale": 5648,
+      "neta": 8466,
+      "origen": 30928
+     }
+    },
+    "24": {
+     "n": "León",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 7104,
+      "sale": 4692,
+      "neta": 2412,
+      "origen": 106866
+     },
+     "PSOE": {
+      "entra": 5096,
+      "sale": 3706,
+      "neta": 1391,
+      "origen": 89095
+     },
+     "SUMAR": {
+      "entra": 2008,
+      "sale": 986,
+      "neta": 1022,
+      "origen": 17771
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 18357,
+      "sale": 5859,
+      "neta": 12498,
+      "origen": 98482
+     },
+     "NUEVOS": {
+      "entra": 2528,
+      "sale": 3103,
+      "neta": -575,
+      "origen": 3638
+     }
+    },
+    "25": {
+     "n": "Lleida",
+     "ccaa": "Catalunya",
+     "INV": {
+      "entra": 10028,
+      "sale": 1619,
+      "neta": 8409,
+      "origen": 137864
+     },
+     "PSOE": {
+      "entra": 6646,
+      "sale": 503,
+      "neta": 6143,
+      "origen": 52531
+     },
+     "SUMAR": {
+      "entra": 832,
+      "sale": 160,
+      "neta": 673,
+      "origen": 14086
+     },
+     "NAC": {
+      "entra": 1105,
+      "sale": 356,
+      "neta": 749,
+      "origen": 32443
+     },
+     "SOB": {
+      "entra": 1445,
+      "sale": 601,
+      "neta": 845,
+      "origen": 38804
+     },
+     "ABST": {
+      "entra": 11592,
+      "sale": 1339,
+      "neta": 10253,
+      "origen": 111239
+     },
+     "NUEVOS": {
+      "entra": 2509,
+      "sale": 793,
+      "neta": 1716,
+      "origen": 8625
+     }
+    },
+    "27": {
+     "n": "Lugo",
+     "ccaa": "Galicia",
+     "INV": {
+      "entra": 4194,
+      "sale": 5295,
+      "neta": -1101,
+      "origen": 83865
+     },
+     "PSOE": {
+      "entra": 3387,
+      "sale": 3127,
+      "neta": 259,
+      "origen": 57456
+     },
+     "SUMAR": {
+      "entra": 607,
+      "sale": 422,
+      "neta": 186,
+      "origen": 9818
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 200,
+      "sale": 1746,
+      "neta": -1546,
+      "origen": 16591
+     },
+     "ABST": {
+      "entra": 17013,
+      "sale": 5873,
+      "neta": 11140,
+      "origen": 69687
+     },
+     "NUEVOS": {
+      "entra": 1238,
+      "sale": 3075,
+      "neta": -1837,
+      "origen": 3486
+     }
+    },
+    "28": {
+     "n": "Madrid",
+     "ccaa": "Comunidad de Madrid",
+     "INV": {
+      "entra": 156959,
+      "sale": 57019,
+      "neta": 99940,
+      "origen": 1521412
+     },
+     "PSOE": {
+      "entra": 131004,
+      "sale": 33131,
+      "neta": 97873,
+      "origen": 979474
+     },
+     "SUMAR": {
+      "entra": 25955,
+      "sale": 23888,
+      "neta": 2067,
+      "origen": 541938
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 227085,
+      "sale": 39178,
+      "neta": 187907,
+      "origen": 1233539
+     },
+     "NUEVOS": {
+      "entra": 110327,
+      "sale": 44501,
+      "neta": 65826,
+      "origen": 175577
+     }
+    },
+    "52": {
+     "n": "Melilla",
+     "ccaa": "Ciudad de Melilla",
+     "INV": {
+      "entra": 1001,
+      "sale": 503,
+      "neta": 498,
+      "origen": 7599
+     },
+     "PSOE": {
+      "entra": 397,
+      "sale": 503,
+      "neta": -106,
+      "origen": 6790
+     },
+     "SUMAR": {
+      "entra": 604,
+      "sale": 0,
+      "neta": 604,
+      "origen": 809
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 845,
+      "sale": 200,
+      "neta": 645,
+      "origen": 27172
+     },
+     "NUEVOS": {
+      "entra": 95,
+      "sale": 172,
+      "neta": -78,
+      "origen": 2028
+     }
+    },
+    "30": {
+     "n": "Murcia",
+     "ccaa": "Región de Murcia",
+     "INV": {
+      "entra": 41514,
+      "sale": 18542,
+      "neta": 22972,
+      "origen": 257055
+     },
+     "PSOE": {
+      "entra": 22772,
+      "sale": 14696,
+      "neta": 8076,
+      "origen": 186566
+     },
+     "SUMAR": {
+      "entra": 18742,
+      "sale": 3846,
+      "neta": 14896,
+      "origen": 70489
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 72497,
+      "sale": 12515,
+      "neta": 59982,
+      "origen": 307486
+     },
+     "NUEVOS": {
+      "entra": 27298,
+      "sale": 7599,
+      "neta": 19700,
+      "origen": 43681
+     }
+    },
+    "29": {
+     "n": "Málaga",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 47972,
+      "sale": 16269,
+      "neta": 31703,
+      "origen": 331185
+     },
+     "PSOE": {
+      "entra": 33894,
+      "sale": 8237,
+      "neta": 25657,
+      "origen": 236044
+     },
+     "SUMAR": {
+      "entra": 14079,
+      "sale": 1902,
+      "neta": 12177,
+      "origen": 95141
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 6131,
+      "neta": -6131,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 70341,
+      "sale": 5479,
+      "neta": 64862,
+      "origen": 383303
+     },
+     "NUEVOS": {
+      "entra": 28017,
+      "sale": 9219,
+      "neta": 18797,
+      "origen": 41905
+     }
+    },
+    "31": {
+     "n": "Navarra",
+     "ccaa": "Comunidad Foral de Navarra",
+     "INV": {
+      "entra": 9612,
+      "sale": 4169,
+      "neta": 5443,
+      "origen": 199047
+     },
+     "PSOE": {
+      "entra": 4492,
+      "sale": 1776,
+      "neta": 2716,
+      "origen": 90121
+     },
+     "SUMAR": {
+      "entra": 4485,
+      "sale": 929,
+      "neta": 3557,
+      "origen": 41973
+     },
+     "NAC": {
+      "entra": 215,
+      "sale": 415,
+      "neta": -200,
+      "origen": 9518
+     },
+     "SOB": {
+      "entra": 420,
+      "sale": 1050,
+      "neta": -630,
+      "origen": 57435
+     },
+     "ABST": {
+      "entra": 12081,
+      "sale": 3119,
+      "neta": 8963,
+      "origen": 143314
+     },
+     "NUEVOS": {
+      "entra": 5368,
+      "sale": 3267,
+      "neta": 2101,
+      "origen": 12266
+     }
+    },
+    "32": {
+     "n": "Ourense",
+     "ccaa": "Galicia",
+     "INV": {
+      "entra": 4983,
+      "sale": 3679,
+      "neta": 1304,
+      "origen": 79077
+     },
+     "PSOE": {
+      "entra": 3973,
+      "sale": 1666,
+      "neta": 2307,
+      "origen": 54386
+     },
+     "SUMAR": {
+      "entra": 430,
+      "sale": 263,
+      "neta": 167,
+      "origen": 9729
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 581,
+      "sale": 1750,
+      "neta": -1170,
+      "origen": 14962
+     },
+     "ABST": {
+      "entra": 16513,
+      "sale": 8038,
+      "neta": 8475,
+      "origen": 70022
+     },
+     "NUEVOS": {
+      "entra": 1729,
+      "sale": 2673,
+      "neta": -945,
+      "origen": 2591
+     }
+    },
+    "34": {
+     "n": "Palencia",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 4591,
+      "sale": 2236,
+      "neta": 2355,
+      "origen": 36825
+     },
+     "PSOE": {
+      "entra": 3214,
+      "sale": 1758,
+      "neta": 1456,
+      "origen": 31363
+     },
+     "SUMAR": {
+      "entra": 1377,
+      "sale": 478,
+      "neta": 899,
+      "origen": 5462
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 6355,
+      "sale": 2688,
+      "neta": 3667,
+      "origen": 30847
+     },
+     "NUEVOS": {
+      "entra": 1393,
+      "sale": 1550,
+      "neta": -156,
+      "origen": 1862
+     }
+    },
+    "36": {
+     "n": "Pontevedra",
+     "ccaa": "Galicia",
+     "INV": {
+      "entra": 14561,
+      "sale": 7909,
+      "neta": 6652,
+      "origen": 304521
+     },
+     "PSOE": {
+      "entra": 10797,
+      "sale": 3661,
+      "neta": 7137,
+      "origen": 176996
+     },
+     "SUMAR": {
+      "entra": 2614,
+      "sale": 758,
+      "neta": 1856,
+      "origen": 74424
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 1149,
+      "sale": 3490,
+      "neta": -2341,
+      "origen": 53101
+     },
+     "ABST": {
+      "entra": 31209,
+      "sale": 8793,
+      "neta": 22416,
+      "origen": 202514
+     },
+     "NUEVOS": {
+      "entra": 5290,
+      "sale": 2967,
+      "neta": 2323,
+      "origen": 12640
+     }
+    },
+    "37": {
+     "n": "Salamanca",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 10361,
+      "sale": 5902,
+      "neta": 4459,
+      "origen": 69484
+     },
+     "PSOE": {
+      "entra": 7191,
+      "sale": 4761,
+      "neta": 2431,
+      "origen": 58872
+     },
+     "SUMAR": {
+      "entra": 3170,
+      "sale": 1142,
+      "neta": 2028,
+      "origen": 10612
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 17580,
+      "sale": 6204,
+      "neta": 11376,
+      "origen": 68801
+     },
+     "NUEVOS": {
+      "entra": 3201,
+      "sale": 3793,
+      "neta": -592,
+      "origen": 5641
+     }
+    },
+    "38": {
+     "n": "Santa Cruz de Tenerife",
+     "ccaa": "Canarias",
+     "INV": {
+      "entra": 55745,
+      "sale": 4551,
+      "neta": 51194,
+      "origen": 300585
+     },
+     "PSOE": {
+      "entra": 19055,
+      "sale": 1553,
+      "neta": 17502,
+      "origen": 163577
+     },
+     "SUMAR": {
+      "entra": 8321,
+      "sale": 1774,
+      "neta": 6547,
+      "origen": 56136
+     },
+     "NAC": {
+      "entra": 28369,
+      "sale": 1224,
+      "neta": 27145,
+      "origen": 80872
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 58461,
+      "sale": 6711,
+      "neta": 51750,
+      "origen": 276143
+     },
+     "NUEVOS": {
+      "entra": 16588,
+      "sale": 2990,
+      "neta": 13597,
+      "origen": 28347
+     }
+    },
+    "40": {
+     "n": "Segovia",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 5695,
+      "sale": 3763,
+      "neta": 1933,
+      "origen": 33416
+     },
+     "PSOE": {
+      "entra": 4385,
+      "sale": 3073,
+      "neta": 1312,
+      "origen": 26509
+     },
+     "SUMAR": {
+      "entra": 1310,
+      "sale": 689,
+      "neta": 621,
+      "origen": 6907
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 7314,
+      "sale": 3849,
+      "neta": 3464,
+      "origen": 25919
+     },
+     "NUEVOS": {
+      "entra": 1499,
+      "sale": 1939,
+      "neta": -440,
+      "origen": 3601
+     }
+    },
+    "41": {
+     "n": "Sevilla",
+     "ccaa": "Andalucía",
+     "INV": {
+      "entra": 51902,
+      "sale": 11853,
+      "neta": 40049,
+      "origen": 530925
+     },
+     "PSOE": {
+      "entra": 39450,
+      "sale": 3501,
+      "neta": 35950,
+      "origen": 384282
+     },
+     "SUMAR": {
+      "entra": 12452,
+      "sale": 1846,
+      "neta": 10606,
+      "origen": 146643
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 6506,
+      "neta": -6506,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 72360,
+      "sale": 3984,
+      "neta": 68376,
+      "origen": 451637
+     },
+     "NUEVOS": {
+      "entra": 21863,
+      "sale": 6828,
+      "neta": 15035,
+      "origen": 39077
+     }
+    },
+    "42": {
+     "n": "Soria",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 2257,
+      "sale": 1284,
+      "neta": 973,
+      "origen": 15984
+     },
+     "PSOE": {
+      "entra": 1851,
+      "sale": 1101,
+      "neta": 750,
+      "origen": 14369
+     },
+     "SUMAR": {
+      "entra": 406,
+      "sale": 183,
+      "neta": 224,
+      "origen": 1615
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 3082,
+      "sale": 1775,
+      "neta": 1307,
+      "origen": 17465
+     },
+     "NUEVOS": {
+      "entra": 306,
+      "sale": 1039,
+      "neta": -733,
+      "origen": 551
+     }
+    },
+    "43": {
+     "n": "Tarragona",
+     "ccaa": "Catalunya",
+     "INV": {
+      "entra": 23473,
+      "sale": 4886,
+      "neta": 18587,
+      "origen": 255865
+     },
+     "PSOE": {
+      "entra": 10703,
+      "sale": 2215,
+      "neta": 8488,
+      "origen": 115859
+     },
+     "SUMAR": {
+      "entra": 8097,
+      "sale": 273,
+      "neta": 7824,
+      "origen": 39867
+     },
+     "NAC": {
+      "entra": 2263,
+      "sale": 373,
+      "neta": 1890,
+      "origen": 39013
+     },
+     "SOB": {
+      "entra": 2410,
+      "sale": 2025,
+      "neta": 385,
+      "origen": 61126
+     },
+     "ABST": {
+      "entra": 24979,
+      "sale": 2744,
+      "neta": 22234,
+      "origen": 195934
+     },
+     "NUEVOS": {
+      "entra": 7453,
+      "sale": 4263,
+      "neta": 3191,
+      "origen": 19952
+     }
+    },
+    "44": {
+     "n": "Teruel",
+     "ccaa": "Aragón",
+     "INV": {
+      "entra": 2237,
+      "sale": 1481,
+      "neta": 757,
+      "origen": 26129
+     },
+     "PSOE": {
+      "entra": 1887,
+      "sale": 1481,
+      "neta": 407,
+      "origen": 22048
+     },
+     "SUMAR": {
+      "entra": 350,
+      "sale": 0,
+      "neta": 350,
+      "origen": 4081
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 5348,
+      "sale": 1730,
+      "neta": 3618,
+      "origen": 25131
+     },
+     "NUEVOS": {
+      "entra": 1160,
+      "sale": 1043,
+      "neta": 117,
+      "origen": 1938
+     }
+    },
+    "45": {
+     "n": "Toledo",
+     "ccaa": "Castilla La Mancha",
+     "INV": {
+      "entra": 22172,
+      "sale": 10810,
+      "neta": 11362,
+      "origen": 154654
+     },
+     "PSOE": {
+      "entra": 13505,
+      "sale": 9073,
+      "neta": 4433,
+      "origen": 123711
+     },
+     "SUMAR": {
+      "entra": 8666,
+      "sale": 1737,
+      "neta": 6930,
+      "origen": 30943
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 30863,
+      "sale": 6555,
+      "neta": 24308,
+      "origen": 135573
+     },
+     "NUEVOS": {
+      "entra": 11977,
+      "sale": 4025,
+      "neta": 7952,
+      "origen": 24844
+     }
+    },
+    "46": {
+     "n": "Valencia / València",
+     "ccaa": "Comunitat Valenciana",
+     "INV": {
+      "entra": 69615,
+      "sale": 28414,
+      "neta": 41201,
+      "origen": 688041
+     },
+     "PSOE": {
+      "entra": 60957,
+      "sale": 16706,
+      "neta": 44251,
+      "origen": 451628
+     },
+     "SUMAR": {
+      "entra": 8659,
+      "sale": 11708,
+      "neta": -3049,
+      "origen": 236413
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 106870,
+      "sale": 16856,
+      "neta": 90014,
+      "origen": 476435
+     },
+     "NUEVOS": {
+      "entra": 33570,
+      "sale": 12237,
+      "neta": 21333,
+      "origen": 61959
+     }
+    },
+    "47": {
+     "n": "Valladolid",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 17147,
+      "sale": 6614,
+      "neta": 10532,
+      "origen": 129569
+     },
+     "PSOE": {
+      "entra": 9197,
+      "sale": 4901,
+      "neta": 4296,
+      "origen": 102048
+     },
+     "SUMAR": {
+      "entra": 7950,
+      "sale": 1714,
+      "neta": 6236,
+      "origen": 27521
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 19347,
+      "sale": 5001,
+      "neta": 14346,
+      "origen": 98802
+     },
+     "NUEVOS": {
+      "entra": 6066,
+      "sale": 5115,
+      "neta": 951,
+      "origen": 9290
+     }
+    },
+    "49": {
+     "n": "Zamora",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 4073,
+      "sale": 2917,
+      "neta": 1156,
+      "origen": 37522
+     },
+     "PSOE": {
+      "entra": 2459,
+      "sale": 2366,
+      "neta": 93,
+      "origen": 31990
+     },
+     "SUMAR": {
+      "entra": 1614,
+      "sale": 551,
+      "neta": 1063,
+      "origen": 5532
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 9346,
+      "sale": 3660,
+      "neta": 5686,
+      "origen": 37712
+     },
+     "NUEVOS": {
+      "entra": 570,
+      "sale": 2177,
+      "neta": -1607,
+      "origen": 1462
+     }
+    },
+    "50": {
+     "n": "Zaragoza",
+     "ccaa": "Aragón",
+     "INV": {
+      "entra": 26928,
+      "sale": 6106,
+      "neta": 20822,
+      "origen": 226208
+     },
+     "PSOE": {
+      "entra": 16562,
+      "sale": 3224,
+      "neta": 13338,
+      "origen": 157406
+     },
+     "SUMAR": {
+      "entra": 10366,
+      "sale": 2882,
+      "neta": 7484,
+      "origen": 68802
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 30976,
+      "sale": 8356,
+      "neta": 22620,
+      "origen": 192744
+     },
+     "NUEVOS": {
+      "entra": 13482,
+      "sale": 6229,
+      "neta": 7253,
+      "origen": 20567
+     }
+    },
+    "5": {
+     "n": "Ávila",
+     "ccaa": "Castilla y León",
+     "INV": {
+      "entra": 3587,
+      "sale": 2809,
+      "neta": 778,
+      "origen": 30611
+     },
+     "PSOE": {
+      "entra": 3088,
+      "sale": 2292,
+      "neta": 796,
+      "origen": 25758
+     },
+     "SUMAR": {
+      "entra": 498,
+      "sale": 517,
+      "neta": -18,
+      "origen": 4853
+     },
+     "NAC": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "SOB": {
+      "entra": 0,
+      "sale": 0,
+      "neta": 0,
+      "origen": 0
+     },
+     "ABST": {
+      "entra": 6120,
+      "sale": 2963,
+      "neta": 3156,
+      "origen": 29449
+     },
+     "NUEVOS": {
+      "entra": 1506,
+      "sale": 1646,
+      "neta": -140,
+      "origen": 2179
+     }
+    }
+   }
+  },
+  "territorio": [
+   {
+    "ccaa": "Andalucía",
+    "origen": {
+     "INV": 153065,
+     "ABST": 326675,
+     "NUEVOS": 65595,
+     "OTROS": 49858
+    },
+    "destino": {
+     "PP": 182737,
+     "VOX": 316978,
+     "SALF": 95477
+    },
+    "neta": 595193
+   },
+   {
+    "ccaa": "Catalunya",
+    "origen": {
+     "INV": 163311,
+     "ABST": 211601,
+     "NUEVOS": 47781,
+     "OTROS": 53777
+    },
+    "destino": {
+     "PP": 225163,
+     "VOX": 197780,
+     "SALF": 53528
+    },
+    "neta": 476470
+   },
+   {
+    "ccaa": "Comunidad de Madrid",
+    "origen": {
+     "INV": 99940,
+     "ABST": 187907,
+     "NUEVOS": 65826,
+     "OTROS": 24891
+    },
+    "destino": {
+     "PP": 153391,
+     "VOX": 174878,
+     "SALF": 50295
+    },
+    "neta": 378564
+   },
+   {
+    "ccaa": "Comunitat Valenciana",
+    "origen": {
+     "INV": 82773,
+     "ABST": 171994,
+     "NUEVOS": 49795,
+     "OTROS": 28112
+    },
+    "destino": {
+     "PP": 97639,
+     "VOX": 178924,
+     "SALF": 56110
+    },
+    "neta": 332674
+   },
+   {
+    "ccaa": "Canarias",
+    "origen": {
+     "INV": 97197,
+     "ABST": 91122,
+     "NUEVOS": 22063,
+     "OTROS": 10407
+    },
+    "destino": {
+     "PP": 56953,
+     "VOX": 136978,
+     "SALF": 26858
+    },
+    "neta": 220789
+   },
+   {
+    "ccaa": "Castilla y León",
+    "origen": {
+     "INV": 30487,
+     "ABST": 66292,
+     "NUEVOS": -3845,
+     "OTROS": 28272
+    },
+    "destino": {
+     "PP": 68512,
+     "VOX": 52694,
+     "SALF": 0
+    },
+    "neta": 121206
+   },
+   {
+    "ccaa": "Castilla La Mancha",
+    "origen": {
+     "INV": 34085,
+     "ABST": 73536,
+     "NUEVOS": 12676,
+     "OTROS": 496
+    },
+    "destino": {
+     "PP": 52109,
+     "VOX": 68684,
+     "SALF": 0
+    },
+    "neta": 120793
+   },
+   {
+    "ccaa": "Región de Murcia",
+    "origen": {
+     "INV": 22972,
+     "ABST": 59982,
+     "NUEVOS": 19700,
+     "OTROS": 9848
+    },
+    "destino": {
+     "PP": 41967,
+     "VOX": 55416,
+     "SALF": 15118
+    },
+    "neta": 112502
+   },
+   {
+    "ccaa": "Galicia",
+    "origen": {
+     "INV": 15443,
+     "ABST": 68020,
+     "NUEVOS": 4192,
+     "OTROS": 3438
+    },
+    "destino": {
+     "PP": 45931,
+     "VOX": 45162,
+     "SALF": 0
+    },
+    "neta": 91093
+   },
+   {
+    "ccaa": "Aragón",
+    "origen": {
+     "INV": 25789,
+     "ABST": 31026,
+     "NUEVOS": 7843,
+     "OTROS": 16643
+    },
+    "destino": {
+     "PP": 36538,
+     "VOX": 35625,
+     "SALF": 9137
+    },
+    "neta": 81301
+   },
+   {
+    "ccaa": "Illes Balears",
+    "origen": {
+     "INV": 20732,
+     "ABST": 43431,
+     "NUEVOS": 10891,
+     "OTROS": 6150
+    },
+    "destino": {
+     "PP": 25681,
+     "VOX": 42065,
+     "SALF": 13458
+    },
+    "neta": 81204
+   },
+   {
+    "ccaa": "País Vasco",
+    "origen": {
+     "INV": 24135,
+     "ABST": 40166,
+     "NUEVOS": 2793,
+     "OTROS": 8183
+    },
+    "destino": {
+     "PP": 40944,
+     "VOX": 34333,
+     "SALF": 0
+    },
+    "neta": 75277
+   },
+   {
+    "ccaa": "Extremadura",
+    "origen": {
+     "INV": 11327,
+     "ABST": 35658,
+     "NUEVOS": 2762,
+     "OTROS": 10634
+    },
+    "destino": {
+     "PP": 20062,
+     "VOX": 32161,
+     "SALF": 8159
+    },
+    "neta": 60381
+   },
+   {
+    "ccaa": "Principado de Asturias",
+    "origen": {
+     "INV": 11680,
+     "ABST": 35390,
+     "NUEVOS": 2376,
+     "OTROS": 2623
+    },
+    "destino": {
+     "PP": 17983,
+     "VOX": 34086,
+     "SALF": 0
+    },
+    "neta": 52069
+   },
+   {
+    "ccaa": "Cantabria",
+    "origen": {
+     "INV": 11374,
+     "ABST": 15208,
+     "NUEVOS": 3559,
+     "OTROS": 1466
+    },
+    "destino": {
+     "PP": 18751,
+     "VOX": 12856,
+     "SALF": 0
+    },
+    "neta": 31607
+   },
+   {
+    "ccaa": "Comunidad Foral de Navarra",
+    "origen": {
+     "INV": 5443,
+     "ABST": 8963,
+     "NUEVOS": 2101,
+     "OTROS": 2074
+    },
+    "destino": {
+     "PP": 7674,
+     "VOX": 10906,
+     "SALF": 0
+    },
+    "neta": 18581
+   },
+   {
+    "ccaa": "La Rioja",
+    "origen": {
+     "INV": 3495,
+     "ABST": 6011,
+     "NUEVOS": 2129,
+     "OTROS": 584
+    },
+    "destino": {
+     "PP": 4660,
+     "VOX": 7559,
+     "SALF": 0
+    },
+    "neta": 12219
+   },
+   {
+    "ccaa": "Ciudad de Ceuta",
+    "origen": {
+     "INV": 1195,
+     "ABST": 5060,
+     "NUEVOS": -144,
+     "OTROS": 316
+    },
+    "destino": {
+     "PP": 4119,
+     "VOX": 2309,
+     "SALF": 0
+    },
+    "neta": 6427
+   },
+   {
+    "ccaa": "Ciudad de Melilla",
+    "origen": {
+     "INV": 498,
+     "ABST": 645,
+     "NUEVOS": -78,
+     "OTROS": 107
+    },
+    "destino": {
+     "PP": 566,
+     "VOX": 607,
+     "SALF": 0
+    },
+    "neta": 1172
+   }
+  ],
+  "espana": {
+   "origen": {
+    "INV": 814941,
+    "ABST": 1478685,
+    "NUEVOS": 318015,
+    "OTROS": 257880
+   },
+   "destino": {
+    "PP": 1101378,
+    "VOX": 1440003,
+    "SALF": 328140
+   }
+  }
  }
 }
