@@ -5890,7 +5890,12 @@
     "abstencion": {
      "inv_a_abst": 485968,
      "abst_a_inv": 1867694,
-     "neta_para_inv": 1381726
+     "neta_para_inv": 1381726,
+     "neta_para_derecha": 1478685
+    },
+    "nuevos": {
+     "neta_para_inv": 66023,
+     "neta_para_derecha": 318016
     }
    },
    "cis": {
@@ -5903,7 +5908,12 @@
     "abstencion": {
      "inv_a_abst": 780832,
      "abst_a_inv": 1051277,
-     "neta_para_inv": 270445
+     "neta_para_inv": 270445,
+     "neta_para_derecha": 811834
+    },
+    "nuevos": {
+     "neta_para_inv": 756842,
+     "neta_para_derecha": 666509
     }
    },
    "40db": {
@@ -5916,7 +5926,12 @@
     "abstencion": {
      "inv_a_abst": 312541,
      "abst_a_inv": 935480,
-     "neta_para_inv": 622939
+     "neta_para_inv": 622939,
+     "neta_para_derecha": 1034434
+    },
+    "nuevos": {
+     "neta_para_inv": 897306,
+     "neta_para_derecha": 829248
     }
    }
   }
