@@ -1,0 +1,256 @@
+{
+ "cis": {
+  "cats": [
+   "La vivienda",
+   "La inmigración",
+   "La crisis económica, los problemas de índole económica",
+   "Los problemas relacionados con la calidad del empleo",
+   "Los problemas políticos en general",
+   "El Gobierno y partidos o políticos/as concretos/as",
+   "La sanidad",
+   "La corrupción y el fraude",
+   "El paro",
+   "El mal comportamiento de los/as políticos/as",
+   "Los extremismos"
+  ],
+  "cambian": {
+   "n": 673,
+   "pct": [
+    33.1,
+    32.5,
+    23.0,
+    17.4,
+    14.3,
+    19.8,
+    11.2,
+    15.8,
+    12.9,
+    7.3,
+    2.0
+   ]
+  },
+  "abst_der": {
+   "n": 620,
+   "pct": [
+    29.1,
+    30.0,
+    28.5,
+    15.6,
+    19.7,
+    21.3,
+    9.4,
+    14.1,
+    12.6,
+    6.9,
+    0.9
+   ]
+  },
+  "quedan": {
+   "n": 9006,
+   "pct": [
+    48.1,
+    8.2,
+    14.9,
+    17.1,
+    12.0,
+    1.5,
+    17.9,
+    8.1,
+    12.1,
+    11.2,
+    16.5
+   ]
+  },
+  "olas": {
+   "3546": 1594,
+   "3557": 1822,
+   "3562": 1759,
+   "3567": 1727,
+   "3571": 1748,
+   "3577": 1649
+  },
+  "titulo": "Los que se pasan a la derecha señalan más la inmigración y al Gobierno; los que se quedan, la vivienda",
+  "sub": "% de cada grupo que menciona el problema entre los tres principales de España",
+  "fuente": "CIS, barómetros de marzo a septiembre de 2026, ponderación del CIS",
+  "nota": "CIS 3546, 3557, 3562, 3567, 3571 y 3577 (mar.-sep. 2026), agrupados; pregunta abierta, hasta tres respuestas. El voto de 2026 es la intención de entonces, antes de la convocatoria.",
+  "aviso": null
+ },
+ "juego": {
+  "cats": [
+   "La cuestión de la inmigración",
+   "El acceso a la vivienda",
+   "La mejora de la economía y el empleo",
+   "La lucha contra la corrupción",
+   "Las pensiones y los servicios públicos",
+   "La democracia",
+   "La seguridad y el mantenimiento de las infraestructuras (trenes, carreteras…)",
+   "Los derechos de las mujeres y de las personas LGTBI",
+   "La lucha contra el cambio climático"
+  ],
+  "cambian": {
+   "n": 206,
+   "pct": [
+    45.1,
+    30.8,
+    24.4,
+    35.2,
+    12.7,
+    13.3,
+    18.0,
+    1.8,
+    2.1
+   ]
+  },
+  "abst_der": {
+   "n": 97,
+   "pct": [
+    43.8,
+    26.9,
+    33.5,
+    28.8,
+    5.7,
+    20.9,
+    13.0,
+    3.2,
+    1.7
+   ]
+  },
+  "quedan": {
+   "n": 1549,
+   "pct": [
+    14.6,
+    40.0,
+    20.1,
+    8.8,
+    42.3,
+    24.7,
+    8.7,
+    15.6,
+    6.8
+   ]
+  },
+  "titulo": "En juego el 29N: inmigración y corrupción para los que se pasan a la derecha; vivienda y pensiones para los que se quedan",
+  "sub": "% de cada grupo que marca el asunto (hasta dos)",
+  "fuente": "40dB, preelectorales I (2 nov.) y II (10-21 nov. 2026), ponderación de 40dB",
+  "nota": "40dB para EL PAÍS y la SER: preelectoral I (2.000 entrevistas) y submuestra de campaña del preelectoral II (2.000), agrupadas con la ponderación de cada ola normalizada.",
+  "aviso": "Muestras pequeñas en los grupos que pasan a la derecha: margen de unos ±7-10 puntos"
+ },
+ "preocupa": {
+  "cats": [
+   "La inflación y el coste de la vida",
+   "El coste de la vivienda y las dificultades para acceder a ella",
+   "La inmigración",
+   "La situación económica general del país",
+   "Las desigualdades sociales y la pobreza",
+   "Los conflictos bélicos",
+   "El cambio climático",
+   "El paro",
+   "El desarrollo e impacto de la Inteligencia Artificial"
+  ],
+  "cambian": {
+   "n": 88,
+   "pct": [
+    74.4,
+    67.8,
+    67.6,
+    61.7,
+    33.6,
+    39.6,
+    27.3,
+    38.5,
+    25.6
+   ]
+  },
+  "abst_der": {
+   "n": 51,
+   "pct": [
+    69.4,
+    59.7,
+    64.5,
+    57.8,
+    38.8,
+    31.3,
+    25.0,
+    19.8,
+    25.5
+   ]
+  },
+  "quedan": {
+   "n": 714,
+   "pct": [
+    50.5,
+    57.2,
+    28.0,
+    33.6,
+    44.3,
+    39.3,
+    46.3,
+    28.3,
+    30.8
+   ]
+  },
+  "titulo": "A los que se pasan a la derecha les preocupan más el coste de la vida, la inmigración y la economía",
+  "sub": "% de cada grupo al que le preocupa mucho el asunto",
+  "fuente": "40dB, barómetro de octubre de 2026, ponderación de 40dB",
+  "nota": "40dB para EL PAÍS y la SER, barómetro de octubre de 2026 (2.000 entrevistas).",
+  "aviso": "Muestras pequeñas en los grupos que pasan a la derecha: margen de unos ±10-15 puntos"
+ },
+ "cruce": {
+  "tramos": [
+   {
+    "clave": "suspenden_sin_inmigracion",
+    "nombre": "Suspenden a Sánchez sin citar la inmigración",
+    "color": "#1F5FBF",
+    "texto": "white"
+   },
+   {
+    "clave": "suspenden_e_inmigracion",
+    "nombre": "Suspenden a Sánchez y citan la inmigración",
+    "color": "#6A4C9C",
+    "texto": "white"
+   },
+   {
+    "clave": "aprueban_e_inmigracion",
+    "nombre": "Citan la inmigración y aprueban a Sánchez",
+    "color": "#C9861C",
+    "texto": "#111"
+   },
+   {
+    "clave": "aprueban_sin_inmigracion",
+    "nombre": "Ni una cosa ni otra",
+    "color": "#D9D9D9",
+    "texto": "#111"
+   }
+  ],
+  "grupos": [
+   {
+    "grupo": "cambian",
+    "n": 670,
+    "suspenden_e_inmigracion": 25.1,
+    "suspenden_sin_inmigracion": 51.9,
+    "aprueban_e_inmigracion": 7.7,
+    "aprueban_sin_inmigracion": 15.3
+   },
+   {
+    "grupo": "abst_der",
+    "n": 617,
+    "suspenden_e_inmigracion": 26.5,
+    "suspenden_sin_inmigracion": 60.9,
+    "aprueban_e_inmigracion": 3.8,
+    "aprueban_sin_inmigracion": 8.9
+   },
+   {
+    "grupo": "quedan",
+    "n": 8996,
+    "suspenden_e_inmigracion": 1.3,
+    "suspenden_sin_inmigracion": 7.1,
+    "aprueban_e_inmigracion": 7.1,
+    "aprueban_sin_inmigracion": 84.5
+   }
+  ],
+  "titulo": "La mitad de los que se pasan a la derecha suspende a Sánchez sin citar la inmigración; solo el 8 % la cita y le aprueba",
+  "sub": "% de cada grupo según su nota a Sánchez y si cita la inmigración entre los tres principales problemas · CIS, barómetros de marzo a septiembre de 2026, ponderación del CIS",
+  "nota": "CIS 3546, 3557, 3562, 3567, 3571 y 3577 (mar.-sep. 2026), agrupados. Suspenden: nota de 1 a 4 a Sánchez (sin «no sabe»); inmigración: entre los tres principales problemas de España (pregunta abierta)."
+ },
+ "definicion": "Voto 2023: recuerdo; 2026: intención más simpatía. Investidura 2023: PSOE, Sumar, ERC, Junts, Bildu, PNV, BNG, CC; derecha 2026: PP, Vox, SALF, UPN-PP."
+}
