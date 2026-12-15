@@ -1,0 +1,126 @@
+{
+ "metodo": "nslphom",
+ "n_zonas": 35811,
+ "origenes": [
+  {
+   "k": "ABST",
+   "n": "Abstención, blanco y nulo",
+   "c": "#6E6E6E"
+  },
+  {
+   "k": "NUEVOS",
+   "n": "Electores nuevos − salidas del censo",
+   "c": "#D9A441"
+  },
+  {
+   "k": "OTRO_BLOQUE",
+   "n": "El otro bloque",
+   "c": null
+  },
+  {
+   "k": "OTROS",
+   "n": "Otros partidos",
+   "c": "#4FA3A5"
+  }
+ ],
+ "bloques": {
+  "DER": {
+   "n": "Derecha",
+   "c": "#1F5FBF",
+   "origen": {
+    "ABST": {
+     "entra": 1895039,
+     "sale": 285738,
+     "neto": 1609301
+    },
+    "NUEVOS": {
+     "entra": 591147,
+     "sale": 130038,
+     "neto": 461109
+    },
+    "OTRO_BLOQUE": {
+     "entra": 1158699,
+     "sale": 322697,
+     "neto": 836002
+    },
+    "OTROS": {
+     "entra": 213945,
+     "sale": 63984,
+     "neto": 149962
+    }
+   },
+   "contraste": {
+    "tslphom": {
+     "ABST": 1490865,
+     "NUEVOS": 489514,
+     "OTRO_BLOQUE": 893206,
+     "OTROS": 182788
+    }
+   },
+   "total": 3056373,
+   "votos_2023": 11135810,
+   "votos_2026": 14192183,
+   "blanco_nulo": {
+    "entra": 212716,
+    "sale": 78944,
+    "neto": 133772
+   },
+   "total_secciones": 3160570
+  },
+  "INV": {
+   "n": "Bloque de investidura",
+   "c": "#9B1F45",
+   "origen": {
+    "ABST": {
+     "entra": 1977504,
+     "sale": 739920,
+     "neto": 1237584
+    },
+    "NUEVOS": {
+     "entra": 287306,
+     "sale": 129237,
+     "neto": 158069
+    },
+    "OTRO_BLOQUE": {
+     "entra": 322697,
+     "sale": 1158699,
+     "neto": -836002
+    },
+    "OTROS": {
+     "entra": 129774,
+     "sale": 199987,
+     "neto": -70213
+    }
+   },
+   "contraste": {
+    "tslphom": {
+     "ABST": 1292471,
+     "NUEVOS": 147670,
+     "OTRO_BLOQUE": -893206,
+     "OTROS": -57497
+    }
+   },
+   "total": 489438,
+   "votos_2023": 12621226,
+   "votos_2026": 13110664,
+   "blanco_nulo": {
+    "entra": 62406,
+    "sale": 265861,
+    "neto": -203455
+   },
+   "total_secciones": 510074
+  }
+ },
+ "encuestas": {
+  "cis": {
+   "abst_inv": 275128,
+   "abst_der": 811834,
+   "inv_der": 913914
+  },
+  "40db": {
+   "abst_inv": 623322,
+   "abst_der": 1034434,
+   "inv_der": 945510
+  }
+ }
+}

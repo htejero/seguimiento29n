@@ -572,6 +572,18 @@ footer .cred{margin:10px 0 0}
   <p data-txt="trasvases.nota" class="nota">Resto de investidura 2023: ERC, Junts, Bildu, PNV, BNG, CC y CUP. Derecha regionalista e independentista 2026: Junts, PNV, CC y Geroa Bai; izquierdas soberanistas: ERC, Bildu, BNG y Adelante. El voto de 2023 es el que recuerda cada entrevistado, y el recuerdo tiende a acercarse al voto actual: los cambios reales pueden ser algo mayores. Incluye a quien dice que no votará (abstención) o que votará nulo; sin indecisos. Ponderación: la muestra reproduce el reparto real del censo del 29N en cada provincia (partidos, blanco, nulo y abstención), y las cifras estimadas reparten el censo; las encuestas tienen pocos abstencionistas, así que su peso es alto. Abstención de la muestra ponderada: CIS, 20,5 %; 40dB, 19,2 % (real, 20,5 %). Bloque de investidura 2023: PSOE, Sumar, ERC, Junts, Bildu, PNV, BNG, CC y CUP; derecha: PP, Vox y UPN. En tono claro, comunidades con menos de 50 entrevistas. Microdatos: CIS 3584 (7-30 de octubre de 2026) y 40dB preelectoral II (10-21 de noviembre).</p></details>
 
 
+  <h3 class="mtit" data-txt="trasvases.balance" id="tb-h">Saldo de cada bloque según el origen de sus votos</h3>
+  <p class="nota" id="tb-h2">Votos netos ganados (+) o perdidos (−) por cada bloque entre 2023 y 2026 según su origen, en millones · secciones censales unidas en zonas (inferencia ecológica nslphom)</p>
+  <div class="ctrl">
+    <div class="seg" role="group" aria-label="Medida"><button id="tb-neto" aria-pressed="true">Saldo neto</button><button id="tb-bruto" aria-pressed="false">Entra y sale</button></div>
+    <div class="dl"><button class="btn dlb" id="dl-tb" type="button" hidden>Descargar imagen</button><span class="msg" id="msg-tb" role="status"></span></div>
+  </div>
+  <div class="gley" id="tb-ley"></div>
+  <div class="trw"><svg id="tb" class="trsvg" role="img" aria-label="Votos netos ganados o perdidos por la derecha y por el bloque de investidura según su origen"></svg></div>
+  <p class="lemas" id="tb-l"></p>
+  <details class="tecd"><summary>Nota técnica</summary><p data-txt="trasvases.balance.nota" class="tec">Derecha = PP, UPN, Vox y SALF. Bloque de investidura = PSOE, Sumar/FA (con Ara Més), Compromís, UPC, Podemos, ERC, Junts, Bildu, PNV, BNG, CC, Adelante, Geroa Bai y CUP. Neto con cada origen = votos que llegan de él menos votos que se van a él; la abstención incluye a quien vota en blanco o nulo; en electores nuevos, lo que sale es el voto de 2023 que deja el censo. La raya negra marca el cambio total del bloque. En «Entra y sale», lo que llega desde cada origen va a la derecha del cero y lo que se va hacia él, a la izquierda. Pasa el cursor por un tramo para ver el detalle.</p>
+  <p class="nota" id="tb-n"></p></details>
+
   <h3 class="mtit" data-txt="trasvases.resumen" id="tr-rzh">De dónde viene el voto a la derecha: lo que entra, lo que sale y el saldo neto</h3>
   <p class="nota">Secciones censales (inferencia ecológica nslphom) · votos de 2023 a 2026</p>
   <div class="ctrl">
@@ -755,6 +767,10 @@ footer .cred{margin:10px 0 0}
     <button id="ap-cis" aria-pressed="true">CIS: principales problemas (mar.-sep.)</button>
     <button id="ap-juego" aria-pressed="false">40dB: qué está en juego (nov.)</button>
     <button id="ap-preocupa" aria-pressed="false">40dB: le preocupa mucho (oct.)</button>
+  </div><div class="seg" role="group" aria-label="Los que se quedan en la derecha">
+    <button id="ap-dno" aria-pressed="true">Sin derecha fiel</button>
+    <button id="ap-dbloque" aria-pressed="false">Derecha fiel</button>
+    <button id="ap-dpartidos" aria-pressed="false">Por partido</button>
   </div><div class="dl"><button class="btn dlb" id="dl-an-pro" type="button" hidden>Descargar imagen</button><span class="msg" id="msg-an-pro" role="status"></span></div></div>
   <p class="nota" id="ap-sub"></p>
   <div class="gley an-ley3" id="ap-ley"></div>
@@ -2030,7 +2046,7 @@ $("sv-g").addEventListener("pointermove", ev => {
 });
 for (const id of ["sv-m", "sv-g"]) $(id).addEventListener("pointerleave", () => { btip.hidden = true; document.querySelectorAll(`#${id} .on`).forEach(x => x.classList.remove("on")); });
 fetch("transferencias.json?v=2e7296a700").then(r => r.json()).then(d => {
-  TW = d; origenDerecha(); sumarVoto(); trResumen(); trTerritorio(); if (MI) { trSankey(); trMapa(); }
+  TW = d; if (TB) tbNota(); origenDerecha(); sumarVoto(); trResumen(); trTerritorio(); if (MI) { trSankey(); trMapa(); }
   window.__tw = () => ({TW, odPNG, svPNG, svMapasPNG});   // para las pruebas automáticas
 }).catch(() => { $("od-g").innerHTML = $("sv-g").innerHTML = '<p class="nota">No se han podido cargar los datos.</p>'; });
 
@@ -2196,6 +2212,113 @@ function trResumen(png = false) {
   $("tr-rzl").innerHTML = trRzLemas().map(esc).join("<br>");
 }
 
+/* REQ-17 (spec 057): saldo de cada bloque según el origen de sus votos (figura 4 del post, spec 059; nslphom en zonas) */
+let TB = null, tbM = "neto";
+const TB_ORD = ["ABST", "NUEVOS", "OTRO_BLOQUE", "OTROS"];
+const tbSg = v => (v > 0 ? "+" : v < 0 ? "−" : "") + fmt(Math.abs(v) / 1e6, 2);
+const tbCol = (b, k) => k === "OTRO_BLOQUE" ? TB.bloques[b === "DER" ? "INV" : "DER"].c : TB.origenes.find(o => o.k === k).c;
+const tbNom = k => TB.origenes.find(o => o.k === k).n;
+function tbLemas() {
+  const D = TB.bloques.DER, I = TB.bloques.INV, m = v => fmt(Math.abs(v) / 1e6, 2), o = (B, k) => B.origen[k];
+  if (tbM === "neto") return [
+    `La derecha gana ${m(D.total)} millones de votos netos: ${m(o(D, "ABST").neto)} de la abstención (con blanco y nulo), ${m(o(D, "OTRO_BLOQUE").neto)} del bloque de investidura y ${m(o(D, "NUEVOS").neto)} de los electores nuevos.`,
+    `El bloque de investidura gana ${m(I.total)}: ${m(o(I, "ABST").neto)} de la abstención, que compensan los ${m(-o(I, "OTRO_BLOQUE").neto)} que pierde hacia la derecha.`];
+  const e = B => TB_ORD.reduce((t, k) => t + B.origen[k].entra, 0), s_ = B => TB_ORD.reduce((t, k) => t + B.origen[k].sale, 0);
+  return [`A la derecha llegan ${m(e(D))} millones de votos de fuera y se le van ${m(s_(D))}; al bloque de investidura llegan ${m(e(I))} y se le van ${m(s_(I))}.`,
+          `De la abstención (con blanco y nulo) llegan ${m(o(D, "ABST").entra)} millones a la derecha y ${m(o(I, "ABST").entra)} al bloque de investidura; hacia ella se van ${m(o(I, "ABST").sale)} del bloque y ${m(o(D, "ABST").sale)} de la derecha.`];
+}
+function tbNota() {
+  const D = TB.bloques.DER, I = TB.bloques.INV, ts = (B, k) => tbSg(B.contraste.tslphom[k]), E = Object.values(TB.encuestas).map(e => e.abst_inv);
+  const sec = TW ? Object.values(TW.saldos.espana.origen).reduce((t, v) => t + v, 0) : null;
+  $("tb-n").textContent = `Inferencia ecológica nslphom (Pavía y Romero) en ${fmt(TB.n_zonas, 0)} zonas: secciones del 23J y del 29N unidas por el callejero del INE, para que los cambios de seccionado no cuenten como votos que van y vienen. `
+    + `Con todas las secciones (sin voto exterior), el cambio real es de ${tbSg(D.total_secciones)} M en la derecha y ${tbSg(I.total_secciones)} M en la investidura. `
+    + `Con la variante tslphom: derecha ${ts(D, "ABST")} de la abstención con blanco y nulo y ${ts(D, "OTRO_BLOQUE")} del otro bloque; investidura ${ts(I, "ABST")} de la abstención. `
+    + `Encuestas (CIS, 40dB): investidura entre ${tbSg(Math.min(...E))} y ${tbSg(Math.max(...E))} con la abstención. `
+    + (sec != null ? `Los gráficos que siguen usan las secciones sin agrupar en zonas (la derecha gana ${tbSg(sec)} M en neto) y separan blanco y nulo de la abstención. ` : "")
+    + "Fuente: resultados por sección censal del 23J y del 29N (elDiario.es; Ministerio del Interior, provisional del 29-11-2026).";
+}
+function tbPie() {   // pie de la imagen: lo esencial de la nota técnica
+  const D = TB.bloques.DER, I = TB.bloques.INV, ts = (B, k) => tbSg(B.contraste.tslphom[k]);
+  return `Neto con cada origen = votos que llegan de él menos los que se van a él; la abstención incluye blanco y nulo. Derecha: PP, UPN, Vox y SALF. `
+    + `Inferencia ecológica nslphom en ${fmt(TB.n_zonas, 0)} zonas; con tslphom, derecha ${ts(D, "ABST")} de la abstención y ${ts(D, "OTRO_BLOQUE")} del otro bloque, investidura ${ts(I, "ABST")} de la abstención. Fuente: secciones del 23J y del 29N (elDiario.es; Interior, provisional).`;
+}
+function tbDibuja(png = false) {
+  if (!TB) return;
+  const svg = $("tb"), W = png ? 1000 : Math.max(340, Math.min(1000, svg.clientWidth || 1000)), estrecho = W < 640;
+  const xl = estrecho ? 4 : Math.round(W * 0.2), xr = estrecho ? 46 : 70, fs = estrecho ? 13 : 15, bruto = tbM === "bruto";
+  const bh = png ? (bruto ? 175 : 300) : bruto ? (estrecho ? 30 : 36) : (estrecho ? 44 : 60);
+  const claro = c => { const n = i => parseInt(c.slice(i, i + 2), 16); return 0.299 * n(1) + 0.587 * n(3) + 0.114 * n(5) > 150; };
+  // filas: por bloque, una barra (neto) o dos (entra a la derecha del cero, sale a la izquierda)
+  const filas = [];
+  for (const b of ["DER", "INV"]) {
+    const B = TB.bloques[b];
+    if (!bruto) filas.push({b, seg: TB_ORD.map(k => [k, B.origen[k].neto]), tot: B.total});
+    else { filas.push({b, et: "Entra", seg: TB_ORD.map(k => [k, B.origen[k].entra])}); filas.push({b, et: "Sale", seg: TB_ORD.map(k => [k, -B.origen[k].sale])}); }
+  }
+  const pos = f => f.seg.reduce((t, [, v]) => t + Math.max(0, v), 0), neg = f => f.seg.reduce((t, [, v]) => t + Math.min(0, v), 0);
+  const lo = Math.min(0, ...filas.map(neg)), hi = Math.max(...filas.map(pos)), paso = 5e5;
+  const pl = bruto ? 78 : 0, pr = bruto ? 90 : xr;   // en «Entra y sale», sitio para «Sale …» y «Entra …»
+  const x0 = Math.floor(lo / paso) * paso, x1 = Math.ceil(hi / paso) * paso, k = (W - xl - pl - pr) / (x1 - x0), X = v => xl + pl + (v - x0) * k;
+  let h = "", y = 8;
+  const cab = estrecho ? 26 : 0, sepB = bruto ? 30 : 44;
+  filas.forEach((f, i) => {
+    const B = TB.bloques[f.b], primera = !bruto || f.et === "Entra";
+    if (primera && i) y += sepB;
+    if (primera) {
+      if (estrecho) { h += `<text x="0" y="${y + 17}" font-size="17" font-weight="800" fill="${B.c}" paint-order="stroke" stroke="var(--bg)" stroke-width="5">${esc(B.n)}</text>`; y += cab; }
+      else { const ls = B.n === "Bloque de investidura" ? ["Bloque", "de investidura"] : [B.n], alto = bruto ? 2 * bh + 10 : bh;
+             ls.forEach((l, j) => h += `<text x="0" y="${y + alto / 2 + 7 - 11 * (ls.length - 1) + 22 * j}" font-size="20" font-weight="800" fill="${B.c}">${esc(l)}</text>`); }
+      if (!bruto) y += 30;   // espacio para «Cambio total»
+    }
+    let xp = X(0), xn = X(0);
+    for (const [kk, v] of f.seg) {
+      if (!v) continue;
+      const w = Math.abs(v) * k, xa = v >= 0 ? xp : xn - w; if (v >= 0) xp += w; else xn -= w;
+      const c = tbCol(f.b, kk), et = bruto ? fmt(Math.abs(v) / 1e6, 2) : tbSg(v);
+      h += `<rect data-tb="${f.b},${kk}" x="${xa.toFixed(1)}" y="${y}" width="${Math.max(0.8, w - 1.5).toFixed(1)}" height="${bh}" fill="${c}"/>`;
+      const lw = et.length * fs * 0.62, mt = f.tot != null ? X(f.tot) : -1e9;
+      const cand = [xa + w / 2, xa + w - lw / 2 - 6, xa + lw / 2 + 6], lejos = c => Math.abs(c - mt) - lw / 2 - 6;   // la cifra no pisa la raya del total
+      const xc = cand.find(c => lejos(c) >= 0) ?? cand.reduce((a, c) => lejos(c) > lejos(a) ? c : a);
+      if (w > lw + 10) h += `<text x="${xc.toFixed(1)}" y="${y + bh / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="${claro(c) ? "#111" : "#fff"}" pointer-events="none">${et}</text>`;
+      else if (!bruto) h += `<text x="${(xa + w / 2).toFixed(1)}" y="${y + bh + 16}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--mute)" pointer-events="none">${et}</text>`;
+    }
+    if (bruto) {
+      const tot = f.seg.reduce((t, [, v]) => t + v, 0), xt = f.et === "Entra" ? xp + 6 : xn - 6;
+      h += `<text x="${xt}" y="${y + bh / 2 + 5}" text-anchor="${f.et === "Entra" ? "start" : "end"}" font-size="${fs - 1}" font-weight="700" fill="var(--ink)">${f.et} ${fmt(Math.abs(tot) / 1e6, 2)}</text>`;
+    } else {
+      const xt = X(f.tot), der = xt > W * 0.62;
+      h += `<line x1="${xt}" y1="${y - 8}" x2="${xt}" y2="${y + bh + 8}" stroke="var(--ink)" stroke-width="3"/>`;
+      h += `<text x="${der ? xt + 2 : xt + 6}" y="${y - 12}" text-anchor="${der ? "end" : "start"}" font-size="${fs + 1}" font-weight="800" fill="${B.c}">Cambio total: ${tbSg(f.tot)} M</text>`;
+    }
+    y += bh + (bruto ? 10 : 24);
+  });
+  // eje
+  const ya = y + 4;
+  h = `<line x1="${X(0)}" y1="4" x2="${X(0)}" y2="${ya}" stroke="var(--ink)" stroke-width="1.2"/>` + h;   // el cero, debajo de los nombres
+  h += `<line x1="${xl}" y1="${ya}" x2="${W - xr + 30}" y2="${ya}" stroke="var(--mute)" stroke-width="0.8"/>`;
+  const salto = Math.ceil(46 / (paso * k));   // marcas del eje a 46 px como mínimo
+  for (let v = Math.ceil(x0 / (paso * salto)) * paso * salto; v <= x1 + 1; v += paso * salto)   // las marcas pasan por el 0
+    h += `<text x="${X(v)}" y="${ya + 20}" text-anchor="${X(v) < 16 ? "start" : "middle"}" font-size="13" fill="var(--mute)">${v ? (v > 0 ? "+" : "−") + fmt(Math.abs(v) / 1e6, 1) : "0"}</text>`;
+  svg.setAttribute("viewBox", `0 0 ${W} ${ya + 30}`); svg.style.minWidth = ""; svg.innerHTML = h;
+  $("tb-ley").innerHTML = TB_ORD.map(k => `<span><i style="background:${k === "OTRO_BLOQUE" ? `linear-gradient(90deg,${TB.bloques.INV.c} 50%,${TB.bloques.DER.c} 50%)` : tbCol("DER", k)}"></i>${esc(tbNom(k))}</span>`).join("");
+  $("tb-l").innerHTML = tbLemas().map(esc).join("<br>");
+}
+$("tb").addEventListener("pointermove", ev => {
+  const el = ev.target.closest && ev.target.closest("[data-tb]"); if (!el || !TB) { btip.hidden = true; return; }
+  const [b, kk] = el.dataset.tb.split(","), B = TB.bloques[b], o = B.origen[kk], otro = TB.bloques[b === "DER" ? "INV" : "DER"].n.toLowerCase();
+  const nom = kk === "OTRO_BLOQUE" ? (b === "DER" ? "Bloque de investidura" : "Derecha") : tbNom(kk), mm = v => fmt(Math.abs(v) / 1e6, 2) + " M";
+  const hacia = kk === "NUEVOS" ? "Sale del censo (votantes de 2023)" : "Se va a ese origen";
+  let t = `<b>${esc(B.n)} · ${esc(nom)}</b><table class="tmt"><tr><td>Llega de ese origen</td><td class="b">${mm(o.entra)}</td></tr><tr><td>${hacia}</td><td class="b">${mm(o.sale)}</td></tr><tr class="tot"><td>Saldo neto</td><td class="b">${tbSg(o.neto)} M</td></tr></table>`;
+  if (kk === "ABST") t += `<div>De ese saldo, blanco y nulo: <b>${tbSg(B.blanco_nulo.neto)} M</b>; abstención: <b>${tbSg(o.neto - B.blanco_nulo.neto)} M</b>.</div>`;
+  if (kk === "OTRO_BLOQUE") t += `<div>Lo que gana uno lo pierde el otro: es el intercambio entre la derecha y el bloque de investidura.</div>`;
+  t += `<div class="cmp">Con tslphom: ${tbSg(B.contraste.tslphom[kk])} M. Inferencia ecológica nslphom en ${fmt(TB.n_zonas, 0)} zonas.</div>`;
+  twTip(ev, t);
+});
+$("tb").addEventListener("pointerleave", () => { btip.hidden = true; });
+for (const m of ["neto", "bruto"]) $("tb-" + m).onclick = () => { tbM = m; pulsado(["tb-neto", "tb-bruto"], "tb-" + m); tbDibuja(); };
+const tbRO = new ResizeObserver(() => tbDibuja()); tbRO.observe($("tb"));
+fetch("balance_bloques.json?v=3189fc75a2").then(r => r.json()).then(d => { TB = d; tbDibuja(); tbNota(); }).catch(() => { $("tb-l").textContent = "No se han podido cargar los datos de este gráfico."; });
+
 /* mapa: saldo neto hacia la derecha por provincia, en votos (círculos) o en % de los electores de 2023 de ese origen */
 const trMix = (hex, f) => { const n = i => parseInt(hex.slice(i, i + 2), 16), b = [244, 244, 244]; return `rgb(${[1, 3, 5].map((i, j) => Math.round(b[j] + (n(i) - b[j]) * f)).join(",")})`; };
 // REQ-14: sin selectores; el color es el saldo neto total (investidura + abstención + electores nuevos, como la barra
@@ -2302,6 +2425,8 @@ function trSvgPNG(clave, def, sub, svgId, lemasId, ley, pie) {
 }
 const trRzPNG = () => { trResumen(true); try { return trSvgPNG("trasvases.resumen", "De dónde viene el voto a la derecha", `Secciones censales · ${{bloques: "por bloques", espacios: "por espacios políticos", partidos: "por partidos"}[trZ]} · votos de 2023 a 2026`, "tr-rz", "tr-rzl", TW.saldos.resumen[trZ].map(r => [r.n, r.c]),
   `Entra: votos de 2023 de cada origen que en 2026 van a PP (con UPN), Vox o SALF. Sale: votos de PP, UPN o Vox de 2023 que van a ese origen en 2026 (para los electores nuevos, los de la derecha que salen del censo). Neto: entra − sale. ${trSecTxt}`); } finally { trResumen(); } };
+const tbPNG = () => { tbDibuja(true); try { return trSvgPNG("trasvases.balance", "Saldo de cada bloque según el origen de sus votos", `${tbM === "neto" ? "Votos netos ganados (+) o perdidos (−)" : "Votos que llegan (+) y que se van (−)"} por cada bloque entre 2023 y 2026 según su origen, en millones · secciones censales unidas en zonas (nslphom)`, "tb", "tb-l",
+  TB_ORD.flatMap(k => k === "OTRO_BLOQUE" ? [["Del bloque de investidura (o hacia él)", TB.bloques.INV.c], ["De la derecha (o hacia ella)", TB.bloques.DER.c]] : [[tbNom(k), tbCol("DER", k)]]), tbPie()); } finally { tbDibuja(); } };
 const trMapaPNG = () => trSvgPNG("trasvases.mapa", "Dónde gana votos la derecha", "Saldo neto hacia la derecha por provincia (bloque de investidura, abstención y electores nuevos), en % de los electores de 2023 · secciones censales", "tr-mp", "tr-mpl", null,
   `Saldo neto: votos de 2023 del bloque de investidura, la abstención y los electores nuevos que pasan a PP (con UPN), Vox o SALF menos votos de PP, UPN o Vox de 2023 que pasan a ellos (o salen del censo). ${trSecTxt}`);
 const trTerrPNG = () => trSvgPNG("trasvases.territorio", "El nuevo voto a la derecha por territorio", `Saldo neto de la derecha (PP, UPN, Vox y SALF) por comunidad, ${trTV === "origen" ? "según de dónde viene" : "según a qué partido va"} · secciones censales`, "tr-tt", "tr-ttl", TR_TERR[trTV].map(([, n, c]) => [n, c]),
@@ -3018,9 +3143,10 @@ function trPNG(cual) {
 
 /* ---------- voto anti-incumbente (apartado 9): perfil de quienes pasan del bloque de investidura a la derecha (CIS) ---------- */
 let AN = null;
-const AN_C = {cambian: "#1F5FBF", quedan: "#9B1F45", abst_der: "#7FA9DB"};
+const AN_C = {cambian: "#1F5FBF", quedan: "#9B1F45", abst_der: "#7FA9DB", der_der: "#0E2A55", der_pp: "#1D84CE", der_vox: "#3E9B1E", der_salf: "#555555"};   // der_*: spec 051 REQ-17
 // burbujas del apartado 7: grupo (o partido/espacio), respuesta, % y N de entrevistas
-const AN_GN = {cambian: "Se van a la derecha", quedan: "Se quedan en el bloque de investidura", abst_der: "Pasan de la abstención a la derecha"};
+const AN_GN = {cambian: "Se van a la derecha", quedan: "Se quedan en el bloque de investidura", abst_der: "Pasan de la abstención a la derecha",
+  der_der: "Se quedan en la derecha (2023 y 2026)", der_pp: "Se quedan en la derecha: PP en 2026", der_vox: "Se quedan en la derecha: Vox en 2026", der_salf: "Se quedan en la derecha: SALF en 2026"};
 const anNb = (g, k, i) => Object.values(AN.compo.origen.partidos.grupos[g]["n_" + k]).reduce((t, a) => t + a[i], 0);
 function anTipB(g, preg, pct, n, base) {
   return esc(`<b style="color:${AN_C[g]}">${AN_GN[g]}</b><div class="cmp" style="color:var(--ink);font-size:13px">${esc(preg)}</div><table>`
@@ -3090,7 +3216,8 @@ $("anti").addEventListener("pointermove", ev => {
   const el = ev.target.closest && ev.target.closest("#anti [data-tip]");
   document.querySelectorAll("#anti [data-tip].on").forEach(x => x !== el && x.classList.remove("on"));
   if (!el) { btip.hidden = true; return; }
-  el.classList.add("on"); btip.innerHTML = el.dataset.tip + miFuente(el.closest("#an-cua") || (el.closest("#an-pro") && apF !== "cis") ? "40db" : "cis", "p"); btip.hidden = false;
+  // spec 051 REQ-17: en el gráfico de problemas, la fuente es la de la vista (los barómetros del CIS son de mar.-sep., no el preelectoral)
+  el.classList.add("on"); btip.innerHTML = el.dataset.tip + (el.closest("#an-pro") && AP ? `<div class="cmp">${esc(AP[apF].fuente)}.</div>` : miFuente(el.closest("#an-cua") ? "40db" : "cis", "p")); btip.hidden = false;
   btip.style.left = Math.max(8, Math.min(ev.clientX + 14, innerWidth - btip.offsetWidth - 8)) + "px";
   btip.style.top = (ev.clientY - btip.offsetHeight - 14 < 8 ? ev.clientY + 18 : ev.clientY - btip.offsetHeight - 14) + "px";
 });
@@ -3098,22 +3225,26 @@ $("anti").addEventListener("pointerleave", () => { btip.hidden = true; document.
 fetch("anti.json?v=6b97b560df").then(r => r.json()).then(d => { AN = d; anti(); }).catch(() => { $("an-san").innerHTML = '<p class="nota">No se han podido cargar los datos.</p>'; });
 
 /* ---------- apartado 9: problemas por grupo y cruce con la nota a Sánchez (spec 051, REQ-5, REQ-9 y REQ-10) ---------- */
-let AP = null, apF = "cis";
+let AP = null, apF = "cis", apD = "no";
 const AP_G = [["cambian", "Pasan del bloque de investidura a la derecha"], ["abst_der", "Pasan de la abstención a la derecha"], ["quedan", "Se quedan en el bloque de investidura"]];
 const AP_IMG = {cis: "anti_problemas_cis", juego: "anti_problemas_juego", preocupa: "anti_problemas_preocupa"};
+// REQ-17 (spec 051): los fieles de la derecha (PP, Vox o UPN en 2023 → PP, UPN, Vox o SALF en 2026), en bloque o por partido de 2026
+const AP_GD = {no: [], bloque: [["der_der", AN_GN.der_der]], partidos: ["der_pp", "der_vox", "der_salf"].map(g => [g, AN_GN[g]])};
+const apGrupos = () => AP_G.concat(AP_GD[apD]);
 function apLeyenda(D) {
-  return AP_G.map(([g, n]) => `<span><i style="background:${AN_C[g]}"></i>${n} (N = ${fmt(D[g].n, 0)})</span>`).join("");
+  return apGrupos().map(([g, n]) => `<span><i style="background:${AN_C[g]}"></i>${n} (N = ${fmt(D[g].n, 0)})</span>`).join("");
 }
 function problemas() {
   const D = AP[apF];
   $("ap-h").textContent = tx(`anti.problemas.${apF}.titulo`, null) ?? D.titulo;
   $("ap-sub").textContent = `${D.sub} · ${D.fuente}`;
   $("ap-ley").innerHTML = apLeyenda(D);
-  $("ap-aviso").textContent = D.aviso || "";
-  const mx = Math.max(...AP_G.flatMap(([g]) => D[g].pct));
-  $("an-pro").innerHTML = D.cats.map((c, i) => `<div class="anf"><b>${esc(c)}</b>` + AP_G.map(([g]) =>
+  $("ap-aviso").textContent = [D.aviso, apD === "partidos" ? `SALF: muy pocas entrevistas (N = ${fmt(D.der_salf.n, 0)})` : ""].filter(Boolean).join(" · ");
+  const G = apGrupos(), mx = Math.max(...G.flatMap(([g]) => D[g].pct));
+  $("an-pro").innerHTML = D.cats.map((c, i) => `<div class="anf"><b>${esc(c)}</b>` + G.map(([g]) =>
     `<div class="anb"><i data-tip="${anTipB(g, c, D[g].pct[i], D[g].n)}" style="width:${(D[g].pct[i] / mx * 82).toFixed(1)}%;background:${AN_C[g]}"></i><span style="color:${AN_C[g]}">${fmt(D[g].pct[i], 0)} %</span></div>`).join("") + `</div>`).join("");
   for (const f of ["cis", "juego", "preocupa"]) $("ap-" + f).setAttribute("aria-pressed", f === apF);
+  for (const v of ["no", "bloque", "partidos"]) $("ap-d" + v).setAttribute("aria-pressed", v === apD);
 }
 function cruce() {
   const C = AP.cruce;
@@ -3125,7 +3256,8 @@ function cruce() {
     + `</div></div>`).join("");
 }
 for (const f of ["cis", "juego", "preocupa"]) $("ap-" + f).onclick = () => { apF = f; if (AP) problemas(); };
-fetch("anti_problemas.json?v=3f7320d7de").then(r => r.json()).then(d => { AP = d; problemas(); cruce(); }).catch(() => { $("an-pro").innerHTML = '<p class="nota">No se han podido cargar los datos.</p>'; });
+for (const v of ["no", "bloque", "partidos"]) $("ap-d" + v).onclick = () => { apD = v; if (AP) problemas(); };
+fetch("anti_problemas.json?v=71a0baed36").then(r => r.json()).then(d => { AP = d; problemas(); cruce(); }).catch(() => { $("an-pro").innerHTML = '<p class="nota">No se han podido cargar los datos.</p>'; });
 
 /* ---------- textos por vista (spec 031): clave general > clave de la vista > texto calculado ---------- */
 function txEl(id, clave, general) {
@@ -3167,12 +3299,14 @@ const IMGS = {duelo_pct: "2_derecha_investidura_porcentaje.png", duelo_votos: "2
   
   error: "15_error_encuestas.png", error_escanos: "15_error_encuestas_escanos.png",
   anti_sanchez: "9_1_voto_anti_incumbente_nota_sanchez.png", anti_fidelidad: "9_2_voto_anti_incumbente_fidelidad.png", anti_razon: "9_3_voto_anti_incumbente_razon.png", anti_cuarenta: "9_4_voto_anti_incumbente_40db.png",
-  anti_problemas_cis: "9_5_problemas_cis.png", anti_problemas_juego: "9_5_problemas_40db_en_juego.png", anti_problemas_preocupa: "9_5_problemas_40db_preocupa.png", anti_cruce: "9_6_sanchez_e_inmigracion.png",
+  anti_problemas_cis: "9_5_problemas_cis.png", anti_problemas_juego: "9_5_problemas_40db_en_juego.png", anti_problemas_preocupa: "9_5_problemas_40db_preocupa.png",
+  anti_problemas_cis_bloque: "9_5_problemas_cis_derecha_fiel.png", anti_problemas_juego_bloque: "9_5_problemas_40db_en_juego_derecha_fiel.png", anti_problemas_preocupa_bloque: "9_5_problemas_40db_preocupa_derecha_fiel.png",
+  anti_problemas_cis_partidos: "9_5_problemas_cis_derecha_fiel_partidos.png", anti_problemas_juego_partidos: "9_5_problemas_40db_en_juego_derecha_fiel_partidos.png", anti_problemas_preocupa_partidos: "9_5_problemas_40db_preocupa_derecha_fiel_partidos.png", anti_cruce: "9_6_sanchez_e_inmigracion.png",
   sumar_zonas_zona: "11_espacio_sumar_fa_por_zona.png", sumar_zonas_tamano: "11_espacio_sumar_fa_por_tamano.png",
   cascada_escanos: "5_derecha_por_comunidad_escanos.png", cascada_votos: "5_derecha_por_comunidad_votos.png", cascada_escanos_todas: "5_derecha_por_comunidad_escanos_todas.png", cascada_votos_todas: "5_derecha_por_comunidad_votos_todas.png", cascada_pp: "5_derecha_por_comunidad_puntos.png", cascada_pp_todas: "5_derecha_por_comunidad_puntos_todas.png"};
 // imágenes descargables: se piden al pulsar, no al cargar la página (blobs[k] es una promesa)
 const blobs = new Proxy({}, {get: (o, k) => typeof k !== "string" ? undefined
-  : (o[k] = o[k] || fetch(k + ".png?v=c4bab8f789").then(r => r.ok ? r.blob() : null).catch(() => null))});
+  : (o[k] = o[k] || fetch(k + ".png?v=3c48a1603c").then(r => r.ok ? r.blob() : null).catch(() => null))});
 // fuera de Claude (Cloudflare, GitHub Pages…) se descarga con un enlace normal del navegador
 const descargaNavegador = {save: async ({filename, data}) => {
   const u = URL.createObjectURL(data), a = document.createElement("a");
@@ -3241,7 +3375,7 @@ $("dl-duelo").onclick = e => {
   const k = "duelo_" + mDuelo + (cDuelo === "partidos" ? "_partidos" : "");
   if (dTer === "es") return guardar(e.currentTarget, "msg-duelo", () => blobs[k], IMGS[k]);
   const f = `duelo_${dTer}_${mDuelo}${cDuelo === "partidos" ? "_partidos" : ""}`;   // las comunidades se piden al pulsar
-  guardar(e.currentTarget, "msg-duelo", () => fetch(`ccaa/${f}.png?v=c4bab8f789`).then(r => r.ok ? r.blob() : null), IMGS[k].replace("2_", `2_${dTer}_`));
+  guardar(e.currentTarget, "msg-duelo", () => fetch(`ccaa/${f}.png?v=3c48a1603c`).then(r => r.ok ? r.blob() : null), IMGS[k].replace("2_", `2_${dTer}_`));
 };
 $("dl-flechas").onclick = e => guardar(e.currentTarget, "msg-flechas", () => blobs.flechas, IMGS.flechas);
 $("dl-vista").onclick = e => guardar(e.currentTarget, "msg-flechas", vistaPNG, `4_mapa_giro_${{muni: "municipios", hex: "hexagonos", hexp: "hexagonos_poblacion_vista", prov: "provincias"}[vista]}.png`);
@@ -3258,6 +3392,7 @@ $("dl-error").onclick = e => guardar(e.currentTarget, "msg-error", () => blobs.e
 $("dl-error-esc").onclick = e => guardar(e.currentTarget, "msg-error-esc", () => blobs.error_escanos, IMGS.error_escanos);
 $("dl-od").onclick = e => guardar(e.currentTarget, "msg-od", odPNG, `7_origen_votos_derecha_${odM}_${TW_F.filter(f => ODS.has(f)).join("_")}.png`);
 for (const m of ["bruto", "neto"]) $("ob-" + m).onclick = () => { odM = m; pulsado(["ob-bruto", "ob-neto"], "ob-" + m); TW && origenDerecha(); };
+$("dl-tb").onclick = e => guardar(e.currentTarget, "msg-tb", tbPNG, `7_saldo_bloques_${tbM === "neto" ? "neto" : "entra_y_sale"}.png`);
 $("dl-trz").onclick = e => guardar(e.currentTarget, "msg-trz", trRzPNG, `7_saldo_derecha_${trZ}.png`);
 $("dl-trm").onclick = e => guardar(e.currentTarget, "msg-trm", trMapaPNG, "7_mapa_saldo_derecha.png");
 $("dl-trt").onclick = e => guardar(e.currentTarget, "msg-trt", trTerrPNG, `7_saldo_derecha_por_comunidad_${trTV}.png`);
@@ -3283,7 +3418,7 @@ for (const [id, fn] of [["tr-sk", trFicha], ["tr-id", trIdFicha]]) {
 $("dl-trsk").onclick = e => guardar(e.currentTarget, "msg-trsk", () => trPNG("sk"), `7_de_2023_a_2026_flujos_${trD}_${{sec: "secciones", cis: "cis", "40db": "40db"}[trSk]}.png`);
 $("dl-trid").onclick = e => guardar(e.currentTarget, "msg-trid", () => trPNG("id"), `9_de_2023_a_2026_${{ide: "ideologia", partidos: "partidos", espacios: "espacios"}[trG]}_${trU}${trR === "partido" ? "_derecha_por_partido" : ""}_${trF}.png`);
 for (const [b, k] of [["fid", "anti_fidelidad"], ["raz", "anti_razon"], ["san", "anti_sanchez"], ["cua", "anti_cuarenta"], ["cru", "anti_cruce"]]) $("dl-an-" + b).onclick = e => guardar(e.currentTarget, "msg-an-" + b, () => blobs[k], IMGS[k]);
-$("dl-an-pro").onclick = e => guardar(e.currentTarget, "msg-an-pro", () => blobs[AP_IMG[apF]], IMGS[AP_IMG[apF]]);
+$("dl-an-pro").onclick = e => { const k = AP_IMG[apF] + (apD === "no" ? "" : "_" + apD); guardar(e.currentTarget, "msg-an-pro", () => blobs[k], IMGS[k]); };
 $("dl-gr").onclick = e => guardar(e.currentTarget, "msg-gr", () => gruposPNG("gr"), `13_grupos_${GP.gr.V}_${GP.gr.R}${["", "_abst", "_indecisos"][GP.gr.A]}_${GP.gr.F}.png`);
 $("dl-gi").onclick = e => guardar(e.currentTarget, "msg-gi", () => gruposPNG("gi"), `8_ingresos_cis_${GP.gi.R}${GP.gi.V === "renta3" ? "_3tramos" : ""}${["", "_abst", "_indecisos"][GP.gi.A]}.png`);
 $("dl-solo").onclick = e => guardar(e.currentTarget, "msg-solo", soloPNG, `14_si_solo_votase_${[soA, soB].filter(Boolean).join("_").replace(/:/g, "") || "todos"}_${soC}_${soF}.png`);
